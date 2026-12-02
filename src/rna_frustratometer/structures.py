@@ -12,8 +12,6 @@ from gemmi import (
 
 from .formats import SupportedFormats
 
-BASES = ["A", "C", "G", "U"]
-
 
 def load_structure_from_file_path(path: str | Path) -> Structure:
     return read_structure(str(path))

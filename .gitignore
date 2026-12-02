@@ -16,3 +16,4 @@ node_modules/
 !.env.example
 docs/
 results/
+tools/
