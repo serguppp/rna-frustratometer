@@ -4,11 +4,9 @@ from pathlib import Path
 
 from gemmi import Structure
 
-from rna_frustratometer.frustration import MutationalFrustration, MutationalWeights, StructureScan
-
-from .structures import (
-    load_structure_from_file_path,
-)
+from .frustration import MutationalFrustration, MutationalWeights
+from .scan import StructureScan
+from .structures import load_structure_from_file_path
 
 
 @dataclass(frozen=True)
