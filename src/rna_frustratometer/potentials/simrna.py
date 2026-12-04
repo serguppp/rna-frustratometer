@@ -63,10 +63,10 @@ def scan_simrna(
     structure: Structure,
     engine_dir: Path,
     cutoff: float = 9.5,
-    model_index: int = 0,
+    model_id: int = 0,
     workers: int = 4,
 ) -> StructureScan:
-    reference = prepare_structure(structure)
+    reference = prepare_structure(structure, SIMRNA_BEADS, model_id)
 
     sequence = get_sequence(reference)
     residue_ids = get_residue_ids(reference)
@@ -92,7 +92,7 @@ def scan_simrna(
         contacts=scored_contacts,
         metadata={
             "engine": "SimRNA",
-            "model_index": model_index,
+            "model_id": model_id,
             "mutation_protocol": "renamed beads",
             "contact_definition": "N1_N9",
             "contact_cutoff_angstrom": cutoff,

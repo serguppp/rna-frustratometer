@@ -67,14 +67,17 @@ def retain_rna_only(structure: Structure) -> None:
         raise ValueError("No recognized RNA residues remain.")
 
 
-def prepare_structure(structure: Structure) -> Structure:
-    return structure
+def select_model(structure: Structure, selected_model_id: int = 0) -> Structure:
+    clone = structure.clone()
+    for model in reversed(range(len(structure))):
+        if model != selected_model_id:
+            del clone[model]
+
+    return clone
 
 
 def coarse_grain(structure: Structure, bead_list: Mapping[str, tuple[str, ...]]) -> Structure:
-    clone = structure.clone()
-
-    for model in clone:
+    for model in structure:
         for chain in model:
             for residue in chain:
                 label = f"{chain.name}:{residue.seqid}"
@@ -94,7 +97,19 @@ def coarse_grain(structure: Structure, bead_list: Mapping[str, tuple[str, ...]])
                     if residue[index].name not in names:
                         del residue[index]
 
-    return clone
+    return structure
+
+
+def prepare_structure(
+    structure: Structure,
+    bead_list: Mapping[str, tuple[str, ...]],
+    model_id: int = 0,
+) -> Structure:
+
+    model = select_model(structure, model_id)
+    retain_rna_only(model)
+    coarse_structure = coarse_grain(model, bead_list)
+    return coarse_structure
 
 
 def get_sequence(structure: Structure) -> str:
