@@ -10,8 +10,8 @@ Variant = tuple[str, str]  # Target bases, e.g. ("A", "C"), 16 per contact
 Mutation = tuple[int, str]  # Residue index and new base, e.g. (0, "G")
 Mutations = tuple[Mutation, ...]  # 0-2 mutations required for a given variant
 
-MutationsByVariant = dict[Variant, Mutations]
-MutationsByContact = dict[ContactIndices, MutationsByVariant]
+VariantMutations = dict[Variant, Mutations]
+ContactMutations = dict[ContactIndices, VariantMutations]
 
 
 @dataclass(frozen=True)
@@ -21,9 +21,10 @@ class ScoredContact:
     variant_energies: dict[Variant, float | None]
 
 
-def get_contact_mutations(
-    input_sequence: str, contact: ContactIndices, variant: Variant
-) -> Mutations:
+def find_mutations(input_sequence: str, contact: ContactIndices, variant: Variant) -> Mutations:
+    """
+    Find mutations (residue indexes and new bases) for single contact
+    """
     i, j = contact
     a, b = variant
     mutations = []
@@ -37,50 +38,54 @@ def get_contact_mutations(
     return tuple(sorted(mutations))
 
 
-def get_contacts_mutations_by_variant(
-    input_sequence: str, contacts: list[ContactIndices]
-) -> MutationsByContact:
-    mutations_by_contact: MutationsByContact = {}
+def get_contact_mutations(input_sequence: str, contacts: list[ContactIndices]) -> ContactMutations:
+    """
+    Find all mutations data in all contacts for all 16 variants
+    """
+    contact_mutations: ContactMutations = {}
     for contact in contacts:
-        mutations_by_variant: MutationsByVariant = {}
-
+        variant_mutations: VariantMutations = {}
         for variant in EXPECTED_VARIANTS:
-            mutations_by_variant[variant] = get_contact_mutations(input_sequence, contact, variant)
-        mutations_by_contact[contact] = mutations_by_variant
+            variant_mutations[variant] = find_mutations(input_sequence, contact, variant)
+        contact_mutations[contact] = variant_mutations
 
-    return mutations_by_contact
+    return contact_mutations
 
 
-def get_unique_mutations_by_contact(
-    mutations_by_contact: MutationsByContact,
-) -> set[Mutations]:
+def get_unique_mutations(contact_mutations: ContactMutations) -> set[Mutations]:
+    """
+    Find unique mutations within contact mutations to prevent generating same structures
+    """
     unique_mutations: set[Mutations] = set()
 
-    for mutation_by_variant in mutations_by_contact.values():
-        unique_mutations.update(mutation_by_variant.values())
+    for variant_mutations in contact_mutations.values():
+        unique_mutations.update(variant_mutations.values())
 
     return unique_mutations
 
 
-def get_variant_energies_by_contact(
-    mutations_by_contact: MutationsByContact, energies_by_mutations: dict[Mutations, float | None]
+def get_contact_variant_energies(
+    contact_mutations: ContactMutations, mutations_energies: dict[Mutations, float | None]
 ) -> dict[ContactIndices, dict[Variant, float | None]]:
-    variant_energies_by_contact: dict[ContactIndices, dict[Variant, float | None]] = {}
-    for contact, mutations_by_variant in mutations_by_contact.items():
-        contact_energies: dict[Variant, float | None] = {}
-        for variant, mutations in mutations_by_variant.items():
-            variant_energy = energies_by_mutations[mutations]
-            contact_energies[variant] = variant_energy
-        variant_energies_by_contact[contact] = contact_energies
-    return variant_energies_by_contact
+    """
+    Get energies for all variants in contact
+    """
+    contact_variant_energies: dict[ContactIndices, dict[Variant, float | None]] = {}
+    for contact, variant_mutations in contact_mutations.items():
+        variant_energies: dict[Variant, float | None] = {}
+        for variant, mutations in variant_mutations.items():
+            variant_energy = mutations_energies[mutations]
+            variant_energies[variant] = variant_energy
+        contact_variant_energies[contact] = variant_energies
+    return contact_variant_energies
 
 
 def build_scored_contacts(
     residue_ids: list[ResidueId],
-    variant_energies_by_contact: dict[ContactIndices, dict[Variant, float | None]],
+    contact_variant_energies: dict[ContactIndices, dict[Variant, float | None]],
 ) -> list[ScoredContact]:
     scored_contacts: list[ScoredContact] = []
-    for (i, j), energies in variant_energies_by_contact.items():
+    for (i, j), energies in contact_variant_energies.items():
         residue_i = residue_ids[i]
         residue_j = residue_ids[j]
         contact = ScoredContact(residue_i, residue_j, energies)

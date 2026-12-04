@@ -67,6 +67,10 @@ def retain_rna_only(structure: Structure) -> None:
         raise ValueError("No recognized RNA residues remain.")
 
 
+def prepare_structure(structure: Structure) -> Structure:
+    return structure
+
+
 def coarse_grain(structure: Structure, bead_list: Mapping[str, tuple[str, ...]]) -> Structure:
     clone = structure.clone()
 

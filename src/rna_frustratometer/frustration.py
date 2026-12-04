@@ -4,7 +4,8 @@ from collections import Counter
 from dataclasses import dataclass
 from math import fsum, sqrt
 
-from .contacts import BASES, EXPECTED_VARIANTS, ResidueId, ScoredContact, Variant
+from .contacts import BASES, EXPECTED_VARIANTS, ResidueId, Variant
+from .scan import StructureScan
 
 
 @dataclass(frozen=True)
@@ -12,15 +13,6 @@ class ContactFrustration:
     residue_i: ResidueId
     residue_j: ResidueId
     frustration: float | None
-
-
-@dataclass
-class StructureScan:
-    rna_model_id: str
-    rna_sequence: str
-    native_energy: float
-    contacts: list[ScoredContact]
-    metadata: dict[str, object]
 
 
 @dataclass(frozen=True)
