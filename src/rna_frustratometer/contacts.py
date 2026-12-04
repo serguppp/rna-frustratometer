@@ -15,7 +15,7 @@ MutationsByContact = dict[ContactIndices, MutationsByVariant]
 
 
 @dataclass(frozen=True)
-class Contact:
+class ScoredContact:
     residue_i: ResidueId
     residue_j: ResidueId
     variant_energies: dict[Variant, float | None]
@@ -60,3 +60,30 @@ def get_unique_mutations_by_contact(
         unique_mutations.update(mutation_by_variant.values())
 
     return unique_mutations
+
+
+def get_variant_energies_by_contact(
+    mutations_by_contact: MutationsByContact, energies_by_mutations: dict[Mutations, float | None]
+) -> dict[ContactIndices, dict[Variant, float | None]]:
+    variant_energies_by_contact: dict[ContactIndices, dict[Variant, float | None]] = {}
+    for contact, mutations_by_variant in mutations_by_contact.items():
+        contact_energies: dict[Variant, float | None] = {}
+        for variant, mutations in mutations_by_variant.items():
+            variant_energy = energies_by_mutations[mutations]
+            contact_energies[variant] = variant_energy
+        variant_energies_by_contact[contact] = contact_energies
+    return variant_energies_by_contact
+
+
+def build_scored_contacts(
+    residue_ids: list[ResidueId],
+    variant_energies_by_contact: dict[ContactIndices, dict[Variant, float | None]],
+) -> list[ScoredContact]:
+    scored_contacts: list[ScoredContact] = []
+    for (i, j), energies in variant_energies_by_contact.items():
+        residue_i = residue_ids[i]
+        residue_j = residue_ids[j]
+        contact = ScoredContact(residue_i, residue_j, energies)
+        scored_contacts.append(contact)
+
+    return scored_contacts
