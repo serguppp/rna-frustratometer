@@ -3,6 +3,7 @@ from math import isfinite
 from pathlib import Path
 
 from gemmi import (
+    Position,
     ResidueKind,
     Structure,
     cif,
@@ -12,7 +13,15 @@ from gemmi import (
     read_structure,
 )
 
+from .contacts import ContactIndices, ResidueId
 from .formats import SupportedFormats
+
+BASE_REFERENCE_ATOMS = {
+    "A": "N9",
+    "G": "N9",
+    "C": "N1",
+    "U": "N1",
+}
 
 
 def load_structure_from_file_path(path: str | Path) -> Structure:
@@ -82,3 +91,44 @@ def coarse_grain(structure: Structure, bead_list: Mapping[str, tuple[str, ...]])
                         del residue[index]
 
     return clone
+
+
+def get_sequence(structure: Structure) -> str:
+    sequence = []
+
+    for chain in structure[0]:
+        for residue in chain:
+            sequence.append(residue.name)
+
+    return "".join(sequence)
+
+
+def get_residue_ids(structure: Structure) -> list[ResidueId]:
+    residue_ids: list[ResidueId] = []
+    for chain in structure[0]:
+        for residue in chain:
+            residue_ids.append((chain.name, str(residue.seqid)))
+
+    return residue_ids
+
+
+def get_base_positions(structure: Structure) -> list[Position]:
+    base_positions: list[Position] = []
+    for chain in structure[0]:
+        for residue in chain:
+            reference_atom = BASE_REFERENCE_ATOMS[residue.name]
+            for atom in residue:
+                if atom.name == reference_atom:
+                    base_positions.append(atom.pos)
+                    break
+    return base_positions
+
+
+def get_contact_indices(positions: list[Position], cutoff: float = 9.5) -> list[ContactIndices]:
+    contacts: list[ContactIndices] = []
+    for i_id, _ in enumerate(positions):
+        for j_id in range(i_id + 1, len(positions)):
+            distance = positions[i_id].dist(positions[j_id])
+            if distance <= cutoff:
+                contacts.append((i_id, j_id))
+    return contacts
