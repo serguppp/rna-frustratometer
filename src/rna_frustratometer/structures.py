@@ -1,3 +1,5 @@
+from collections.abc import Mapping
+from math import isfinite
 from pathlib import Path
 
 from gemmi import (
@@ -54,3 +56,29 @@ def retain_rna_only(structure: Structure) -> None:
 
     if not any(len(chain) for model in structure for chain in model):
         raise ValueError("No recognized RNA residues remain.")
+
+
+def coarse_grain(structure: Structure, bead_list: Mapping[str, tuple[str, ...]]) -> Structure:
+    clone = structure.clone()
+
+    for model in clone:
+        for chain in model:
+            for residue in chain:
+                label = f"{chain.name}:{residue.seqid}"
+                if residue.name not in bead_list:
+                    raise ValueError(f"No atom mapping for {residue.name} at {label}")
+                names = bead_list[residue.name]
+                for name in names:
+                    matches = [atom for atom in residue if atom.name == name]
+
+                    atom = matches[0]
+                    if atom.has_altloc() or not isfinite(atom.occ) or atom.occ <= 0:
+                        raise ValueError(f"Expected an occupied {name} without altloc at {label}.")
+
+                    if not all(map(isfinite, atom.pos.tolist())):
+                        raise ValueError(f"Invalid coordinates of {name} at {label}.")
+                for index in reversed(range(len(residue))):
+                    if residue[index].name not in names:
+                        del residue[index]
+
+    return clone

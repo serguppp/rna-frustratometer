@@ -4,11 +4,7 @@ from collections import Counter
 from dataclasses import dataclass
 from math import fsum, sqrt
 
-BASES = "ACGU"
-EXPECTED_VARIANTS = {(a, b) for a in BASES for b in BASES}
-
-ResidueId = tuple[str, str]  # chain, residue id
-Variant = tuple[str, str]
+from .contacts import BASES, EXPECTED_VARIANTS, Contact, ResidueId, Variant
 
 
 @dataclass(frozen=True)
@@ -16,13 +12,6 @@ class ContactFrustration:
     residue_i: ResidueId
     residue_j: ResidueId
     frustration: float | None
-
-
-@dataclass(frozen=True)
-class Contact:
-    residue_i: ResidueId
-    residue_j: ResidueId
-    variant_energies: dict[Variant, float | None]
 
 
 @dataclass
