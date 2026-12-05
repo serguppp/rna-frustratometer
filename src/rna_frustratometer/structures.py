@@ -1,13 +1,9 @@
-from collections.abc import Mapping
-from math import isfinite
 from pathlib import Path
 
 from gemmi import (
     Position,
-    ResidueKind,
     Structure,
     cif,
-    find_tabulated_residue,
     make_structure_from_block,
     read_pdb_string,
     read_structure,
@@ -15,6 +11,7 @@ from gemmi import (
 
 from .contacts import ContactIndices, ResidueId
 from .formats import SupportedFormats
+from .rnagrainy import coarse_grain, complete_terminal_phosphates
 
 BASE_REFERENCE_ATOMS = {
     "A": "N9",
@@ -50,22 +47,6 @@ def remove_water_and_metal_ions(structure: Structure) -> None:
                     del chain[index]
 
 
-def retain_rna_only(structure: Structure) -> None:
-    for model in structure:
-        for chain in model:
-            for index in range(len(chain) - 1, -1, -1):
-                residue = chain[index]
-                info = find_tabulated_residue(residue.name)
-
-                if info.kind != ResidueKind.RNA:
-                    del chain[index]
-
-    structure.remove_empty_chains()
-
-    if not any(len(chain) for model in structure for chain in model):
-        raise ValueError("No recognized RNA residues remain.")
-
-
 def select_model(structure: Structure, selected_model_id: int = 0) -> Structure:
     clone = structure.clone()
     for model in reversed(range(len(structure))):
@@ -75,39 +56,15 @@ def select_model(structure: Structure, selected_model_id: int = 0) -> Structure:
     return clone
 
 
-def coarse_grain(structure: Structure, bead_list: Mapping[str, tuple[str, ...]]) -> Structure:
-    for model in structure:
-        for chain in model:
-            for residue in chain:
-                label = f"{chain.name}:{residue.seqid}"
-                if residue.name not in bead_list:
-                    raise ValueError(f"No atom mapping for {residue.name} at {label}")
-                names = bead_list[residue.name]
-                for name in names:
-                    matches = [atom for atom in residue if atom.name == name]
-
-                    atom = matches[0]
-                    if atom.has_altloc() or not isfinite(atom.occ) or atom.occ <= 0:
-                        raise ValueError(f"Expected an occupied {name} without altloc at {label}.")
-
-                    if not all(map(isfinite, atom.pos.tolist())):
-                        raise ValueError(f"Invalid coordinates of {name} at {label}.")
-                for index in reversed(range(len(residue))):
-                    if residue[index].name not in names:
-                        del residue[index]
-
-    return structure
-
-
 def prepare_structure(
     structure: Structure,
-    bead_list: Mapping[str, tuple[str, ...]],
+    coarse_model: str,
     model_id: int = 0,
 ) -> Structure:
 
-    model = select_model(structure, model_id)
-    retain_rna_only(model)
-    coarse_structure = coarse_grain(model, bead_list)
+    reference = select_model(structure, model_id)
+    reference = complete_terminal_phosphates(reference)
+    coarse_structure = coarse_grain(reference, model=coarse_model)
     return coarse_structure
 
 

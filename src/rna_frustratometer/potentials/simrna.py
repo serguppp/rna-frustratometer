@@ -143,7 +143,7 @@ def scan_simrna(
     model_id: int = 0,
     workers: int = 4,
 ) -> StructureScan:
-    reference = prepare_structure(structure, SIMRNA_BEADS, model_id)
+    reference = prepare_structure(structure, coarse_model="SimModel", model_id=model_id)
 
     sequence = get_sequence(reference)
     residue_ids = get_residue_ids(reference)
