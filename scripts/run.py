@@ -1,9 +1,11 @@
+import json
+from dataclasses import asdict
 from time import perf_counter
 from typing import cast
 
 from rna_frustratometer.contacts import get_contact_mutations, get_unique_mutations
 from rna_frustratometer.pipeline import RNAfrustratometer
-from rna_frustratometer.settings import DATA_PATH
+from rna_frustratometer.settings import DATA_PATH, LINUX_SIMRNA_PATH, WORK_DIR
 
 
 def test() -> None:
@@ -46,11 +48,31 @@ def benchmark() -> None:
 def main() -> None:
     test()
     frustratometer = RNAfrustratometer(DATA_PATH / "2GDI.pdb")
+    result = frustratometer.run_mutational(
+        engine_dir=LINUX_SIMRNA_PATH,
+        work_dir=WORK_DIR,
+        workers=8,
+    )
 
-    result = frustratometer.run_mutational(workers=8)
+    output = {
+        "rna_model_id": result.scan.rna_model_id,
+        "rna_sequence": result.scan.rna_sequence,
+        "native_energy": result.scan.native_energy,
+        "metadata": result.scan.metadata,
+        "weights": {
+            a + b: weight for (a, b), weight in result.frustration.weights.variant_weights.items()
+        },
+        "contact_frustrations": [
+            asdict(contact) for contact in result.frustration.contact_frustrations
+        ],
+    }
 
-    print(result.scan.native_energy)
-    print(result.frustration)
+    path = DATA_PATH / "2GDI_result.json"
+    path.write_text(
+        json.dumps(output, indent=2, ensure_ascii=False, allow_nan=False) + "\n",
+        encoding="utf-8",
+    )
+    print(f"Saved in {path}")
 
 
 if __name__ == "__main__":

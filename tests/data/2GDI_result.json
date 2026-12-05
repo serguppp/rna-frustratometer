@@ -1,0 +1,5754 @@
+{
+  "rna_model_id": "2GDI",
+  "rna_sequence": "GGACUCGGGGUGCCCUUCUGCGUGAAGGCUGAGAAAUACCCGUAUCACCUGAUCUGGAUAAUGCCAGCGUAGGGAAGUUCGGACUCGGGGUGCCCUUCUGCGUGAAGGCUGAGAAAUACCCGUAUCACCUGAUCUGGAUAAUGCCAGCGUAGGGAAGUUC",
+  "native_energy": -1666.952125,
+  "metadata": {
+    "engine": "SimRNA",
+    "model_id": 0,
+    "mutation_protocol": "renamed beads",
+    "contact_definition": "N1_N9",
+    "contact_cutoff_angstrom": 9.5,
+    "engine_calls": 5161,
+    "workers": 8
+  },
+  "weights": {
+    "AA": 0.050625,
+    "AC": 0.0534375,
+    "AG": 0.0703125,
+    "AU": 0.050625,
+    "CA": 0.0534375,
+    "CC": 0.05640625,
+    "CG": 0.07421875,
+    "CU": 0.0534375,
+    "GA": 0.0703125,
+    "GC": 0.07421875,
+    "GG": 0.09765625,
+    "GU": 0.0703125,
+    "UA": 0.050625,
+    "UC": 0.0534375,
+    "UG": 0.0703125,
+    "UU": 0.050625
+  },
+  "contact_frustrations": [
+    {
+      "residue_i": [
+        "X",
+        "10"
+      ],
+      "residue_j": [
+        "X",
+        "11"
+      ],
+      "frustration": 2.012485512938752
+    },
+    {
+      "residue_i": [
+        "X",
+        "10"
+      ],
+      "residue_j": [
+        "X",
+        "12"
+      ],
+      "frustration": 2.0243260905047187
+    },
+    {
+      "residue_i": [
+        "X",
+        "10"
+      ],
+      "residue_j": [
+        "X",
+        "89"
+      ],
+      "frustration": 2.4969592819562174
+    },
+    {
+      "residue_i": [
+        "X",
+        "11"
+      ],
+      "residue_j": [
+        "X",
+        "12"
+      ],
+      "frustration": 1.9075466443185967
+    },
+    {
+      "residue_i": [
+        "X",
+        "11"
+      ],
+      "residue_j": [
+        "X",
+        "13"
+      ],
+      "frustration": 2.2009740787584664
+    },
+    {
+      "residue_i": [
+        "X",
+        "11"
+      ],
+      "residue_j": [
+        "X",
+        "88"
+      ],
+      "frustration": 2.28145574888408
+    },
+    {
+      "residue_i": [
+        "X",
+        "11"
+      ],
+      "residue_j": [
+        "X",
+        "89"
+      ],
+      "frustration": 2.183652368527338
+    },
+    {
+      "residue_i": [
+        "X",
+        "12"
+      ],
+      "residue_j": [
+        "X",
+        "13"
+      ],
+      "frustration": 2.18163758858316
+    },
+    {
+      "residue_i": [
+        "X",
+        "12"
+      ],
+      "residue_j": [
+        "X",
+        "14"
+      ],
+      "frustration": 2.293308608502541
+    },
+    {
+      "residue_i": [
+        "X",
+        "12"
+      ],
+      "residue_j": [
+        "X",
+        "87"
+      ],
+      "frustration": 1.6662118360723142
+    },
+    {
+      "residue_i": [
+        "X",
+        "12"
+      ],
+      "residue_j": [
+        "X",
+        "88"
+      ],
+      "frustration": 2.0754093918627365
+    },
+    {
+      "residue_i": [
+        "X",
+        "12"
+      ],
+      "residue_j": [
+        "X",
+        "89"
+      ],
+      "frustration": 2.1407335409454324
+    },
+    {
+      "residue_i": [
+        "X",
+        "13"
+      ],
+      "residue_j": [
+        "X",
+        "14"
+      ],
+      "frustration": 2.599648479871073
+    },
+    {
+      "residue_i": [
+        "X",
+        "13"
+      ],
+      "residue_j": [
+        "X",
+        "15"
+      ],
+      "frustration": 2.4558229796015927
+    },
+    {
+      "residue_i": [
+        "X",
+        "13"
+      ],
+      "residue_j": [
+        "X",
+        "86"
+      ],
+      "frustration": 2.659252819543079
+    },
+    {
+      "residue_i": [
+        "X",
+        "13"
+      ],
+      "residue_j": [
+        "X",
+        "87"
+      ],
+      "frustration": 2.4947971891918646
+    },
+    {
+      "residue_i": [
+        "X",
+        "13"
+      ],
+      "residue_j": [
+        "X",
+        "88"
+      ],
+      "frustration": 2.266729476730724
+    },
+    {
+      "residue_i": [
+        "X",
+        "14"
+      ],
+      "residue_j": [
+        "X",
+        "15"
+      ],
+      "frustration": 2.5346628174625696
+    },
+    {
+      "residue_i": [
+        "X",
+        "14"
+      ],
+      "residue_j": [
+        "X",
+        "16"
+      ],
+      "frustration": 2.2667773616985083
+    },
+    {
+      "residue_i": [
+        "X",
+        "14"
+      ],
+      "residue_j": [
+        "X",
+        "85"
+      ],
+      "frustration": 2.101303801509682
+    },
+    {
+      "residue_i": [
+        "X",
+        "14"
+      ],
+      "residue_j": [
+        "X",
+        "86"
+      ],
+      "frustration": 2.3388417909532158
+    },
+    {
+      "residue_i": [
+        "X",
+        "14"
+      ],
+      "residue_j": [
+        "X",
+        "87"
+      ],
+      "frustration": 2.4984379907760417
+    },
+    {
+      "residue_i": [
+        "X",
+        "15"
+      ],
+      "residue_j": [
+        "X",
+        "16"
+      ],
+      "frustration": 2.161030375286349
+    },
+    {
+      "residue_i": [
+        "X",
+        "15"
+      ],
+      "residue_j": [
+        "X",
+        "51"
+      ],
+      "frustration": 2.7171207648462645
+    },
+    {
+      "residue_i": [
+        "X",
+        "15"
+      ],
+      "residue_j": [
+        "X",
+        "85"
+      ],
+      "frustration": 2.262307608809275
+    },
+    {
+      "residue_i": [
+        "X",
+        "15"
+      ],
+      "residue_j": [
+        "X",
+        "86"
+      ],
+      "frustration": 2.1649095892044867
+    },
+    {
+      "residue_i": [
+        "X",
+        "16"
+      ],
+      "residue_j": [
+        "X",
+        "17"
+      ],
+      "frustration": 2.072685125271124
+    },
+    {
+      "residue_i": [
+        "X",
+        "16"
+      ],
+      "residue_j": [
+        "X",
+        "50"
+      ],
+      "frustration": 2.4288730766326108
+    },
+    {
+      "residue_i": [
+        "X",
+        "16"
+      ],
+      "residue_j": [
+        "X",
+        "51"
+      ],
+      "frustration": 2.075511707559252
+    },
+    {
+      "residue_i": [
+        "X",
+        "16"
+      ],
+      "residue_j": [
+        "X",
+        "84"
+      ],
+      "frustration": 2.079139733422434
+    },
+    {
+      "residue_i": [
+        "X",
+        "16"
+      ],
+      "residue_j": [
+        "X",
+        "85"
+      ],
+      "frustration": 1.988148731476858
+    },
+    {
+      "residue_i": [
+        "X",
+        "17"
+      ],
+      "residue_j": [
+        "X",
+        "18"
+      ],
+      "frustration": 2.069245888894202
+    },
+    {
+      "residue_i": [
+        "X",
+        "17"
+      ],
+      "residue_j": [
+        "X",
+        "49"
+      ],
+      "frustration": 2.398769344222697
+    },
+    {
+      "residue_i": [
+        "X",
+        "17"
+      ],
+      "residue_j": [
+        "X",
+        "50"
+      ],
+      "frustration": 2.132952640753955
+    },
+    {
+      "residue_i": [
+        "X",
+        "17"
+      ],
+      "residue_j": [
+        "X",
+        "51"
+      ],
+      "frustration": 2.0041361710930405
+    },
+    {
+      "residue_i": [
+        "X",
+        "17"
+      ],
+      "residue_j": [
+        "X",
+        "56"
+      ],
+      "frustration": 2.128786557049338
+    },
+    {
+      "residue_i": [
+        "X",
+        "17"
+      ],
+      "residue_j": [
+        "X",
+        "84"
+      ],
+      "frustration": 1.910106055698142
+    },
+    {
+      "residue_i": [
+        "X",
+        "18"
+      ],
+      "residue_j": [
+        "X",
+        "19"
+      ],
+      "frustration": 1.317066277335054
+    },
+    {
+      "residue_i": [
+        "X",
+        "18"
+      ],
+      "residue_j": [
+        "X",
+        "20"
+      ],
+      "frustration": 2.1455651441533528
+    },
+    {
+      "residue_i": [
+        "X",
+        "18"
+      ],
+      "residue_j": [
+        "X",
+        "48"
+      ],
+      "frustration": 2.40659219139907
+    },
+    {
+      "residue_i": [
+        "X",
+        "18"
+      ],
+      "residue_j": [
+        "X",
+        "49"
+      ],
+      "frustration": 2.239968357547774
+    },
+    {
+      "residue_i": [
+        "X",
+        "18"
+      ],
+      "residue_j": [
+        "X",
+        "50"
+      ],
+      "frustration": 2.118597698408969
+    },
+    {
+      "residue_i": [
+        "X",
+        "18"
+      ],
+      "residue_j": [
+        "X",
+        "56"
+      ],
+      "frustration": 2.1150849091206725
+    },
+    {
+      "residue_i": [
+        "X",
+        "18"
+      ],
+      "residue_j": [
+        "X",
+        "57"
+      ],
+      "frustration": 2.2037993758193752
+    },
+    {
+      "residue_i": [
+        "X",
+        "18"
+      ],
+      "residue_j": [
+        "X",
+        "84"
+      ],
+      "frustration": 2.0075910614005763
+    },
+    {
+      "residue_i": [
+        "X",
+        "19"
+      ],
+      "residue_j": [
+        "X",
+        "20"
+      ],
+      "frustration": 1.5426953505820389
+    },
+    {
+      "residue_i": [
+        "X",
+        "19"
+      ],
+      "residue_j": [
+        "X",
+        "42"
+      ],
+      "frustration": -1.3110502054084647
+    },
+    {
+      "residue_i": [
+        "X",
+        "19"
+      ],
+      "residue_j": [
+        "X",
+        "43"
+      ],
+      "frustration": 1.049668562328813
+    },
+    {
+      "residue_i": [
+        "X",
+        "19"
+      ],
+      "residue_j": [
+        "X",
+        "44"
+      ],
+      "frustration": -0.717336188504008
+    },
+    {
+      "residue_i": [
+        "X",
+        "19"
+      ],
+      "residue_j": [
+        "X",
+        "48"
+      ],
+      "frustration": 1.5292325958328232
+    },
+    {
+      "residue_i": [
+        "X",
+        "19"
+      ],
+      "residue_j": [
+        "X",
+        "49"
+      ],
+      "frustration": 1.5398628888741608
+    },
+    {
+      "residue_i": [
+        "X",
+        "19"
+      ],
+      "residue_j": [
+        "X",
+        "57"
+      ],
+      "frustration": 1.5990000718378194
+    },
+    {
+      "residue_i": [
+        "X",
+        "20"
+      ],
+      "residue_j": [
+        "X",
+        "21"
+      ],
+      "frustration": 2.304913231304774
+    },
+    {
+      "residue_i": [
+        "X",
+        "20"
+      ],
+      "residue_j": [
+        "X",
+        "42"
+      ],
+      "frustration": 1.3677903007025918
+    },
+    {
+      "residue_i": [
+        "X",
+        "20"
+      ],
+      "residue_j": [
+        "X",
+        "43"
+      ],
+      "frustration": 2.208045077450975
+    },
+    {
+      "residue_i": [
+        "X",
+        "20"
+      ],
+      "residue_j": [
+        "X",
+        "44"
+      ],
+      "frustration": 1.7252720835104018
+    },
+    {
+      "residue_i": [
+        "X",
+        "20"
+      ],
+      "residue_j": [
+        "X",
+        "45"
+      ],
+      "frustration": 2.4395765922824277
+    },
+    {
+      "residue_i": [
+        "X",
+        "21"
+      ],
+      "residue_j": [
+        "X",
+        "22"
+      ],
+      "frustration": 2.21775209563866
+    },
+    {
+      "residue_i": [
+        "X",
+        "21"
+      ],
+      "residue_j": [
+        "X",
+        "38"
+      ],
+      "frustration": 2.3128858082282697
+    },
+    {
+      "residue_i": [
+        "X",
+        "21"
+      ],
+      "residue_j": [
+        "X",
+        "39"
+      ],
+      "frustration": 2.2489703763624704
+    },
+    {
+      "residue_i": [
+        "X",
+        "21"
+      ],
+      "residue_j": [
+        "X",
+        "43"
+      ],
+      "frustration": 1.8674856428590005
+    },
+    {
+      "residue_i": [
+        "X",
+        "21"
+      ],
+      "residue_j": [
+        "X",
+        "71"
+      ],
+      "frustration": 1.5350277193636244
+    },
+    {
+      "residue_i": [
+        "X",
+        "21"
+      ],
+      "residue_j": [
+        "X",
+        "72"
+      ],
+      "frustration": 1.6178919887050693
+    },
+    {
+      "residue_i": [
+        "X",
+        "22"
+      ],
+      "residue_j": [
+        "X",
+        "23"
+      ],
+      "frustration": 2.3843039600352722
+    },
+    {
+      "residue_i": [
+        "X",
+        "22"
+      ],
+      "residue_j": [
+        "X",
+        "37"
+      ],
+      "frustration": 2.3552302162987315
+    },
+    {
+      "residue_i": [
+        "X",
+        "22"
+      ],
+      "residue_j": [
+        "X",
+        "38"
+      ],
+      "frustration": 2.1605019468551028
+    },
+    {
+      "residue_i": [
+        "X",
+        "22"
+      ],
+      "residue_j": [
+        "X",
+        "39"
+      ],
+      "frustration": 2.2087486321217042
+    },
+    {
+      "residue_i": [
+        "X",
+        "22"
+      ],
+      "residue_j": [
+        "X",
+        "43"
+      ],
+      "frustration": 2.0239048784408773
+    },
+    {
+      "residue_i": [
+        "X",
+        "22"
+      ],
+      "residue_j": [
+        "X",
+        "70"
+      ],
+      "frustration": 2.1204728596969735
+    },
+    {
+      "residue_i": [
+        "X",
+        "22"
+      ],
+      "residue_j": [
+        "X",
+        "71"
+      ],
+      "frustration": 1.636529099108501
+    },
+    {
+      "residue_i": [
+        "X",
+        "22"
+      ],
+      "residue_j": [
+        "X",
+        "72"
+      ],
+      "frustration": 1.6960404355277894
+    },
+    {
+      "residue_i": [
+        "X",
+        "23"
+      ],
+      "residue_j": [
+        "X",
+        "24"
+      ],
+      "frustration": 1.589916042469395
+    },
+    {
+      "residue_i": [
+        "X",
+        "23"
+      ],
+      "residue_j": [
+        "X",
+        "25"
+      ],
+      "frustration": 2.413879411424716
+    },
+    {
+      "residue_i": [
+        "X",
+        "23"
+      ],
+      "residue_j": [
+        "X",
+        "36"
+      ],
+      "frustration": 2.722414851789093
+    },
+    {
+      "residue_i": [
+        "X",
+        "23"
+      ],
+      "residue_j": [
+        "X",
+        "37"
+      ],
+      "frustration": 2.2181080964309783
+    },
+    {
+      "residue_i": [
+        "X",
+        "23"
+      ],
+      "residue_j": [
+        "X",
+        "38"
+      ],
+      "frustration": 2.2868115871711856
+    },
+    {
+      "residue_i": [
+        "X",
+        "23"
+      ],
+      "residue_j": [
+        "X",
+        "69"
+      ],
+      "frustration": 2.2627718041157996
+    },
+    {
+      "residue_i": [
+        "X",
+        "23"
+      ],
+      "residue_j": [
+        "X",
+        "70"
+      ],
+      "frustration": 2.16013537543266
+    },
+    {
+      "residue_i": [
+        "X",
+        "23"
+      ],
+      "residue_j": [
+        "X",
+        "71"
+      ],
+      "frustration": 1.7208442552184107
+    },
+    {
+      "residue_i": [
+        "X",
+        "24"
+      ],
+      "residue_j": [
+        "X",
+        "25"
+      ],
+      "frustration": 1.6834061751051033
+    },
+    {
+      "residue_i": [
+        "X",
+        "24"
+      ],
+      "residue_j": [
+        "X",
+        "37"
+      ],
+      "frustration": 1.423108843112843
+    },
+    {
+      "residue_i": [
+        "X",
+        "24"
+      ],
+      "residue_j": [
+        "X",
+        "69"
+      ],
+      "frustration": 1.5286132503226337
+    },
+    {
+      "residue_i": [
+        "X",
+        "24"
+      ],
+      "residue_j": [
+        "X",
+        "70"
+      ],
+      "frustration": 1.4164689637789085
+    },
+    {
+      "residue_i": [
+        "X",
+        "25"
+      ],
+      "residue_j": [
+        "X",
+        "26"
+      ],
+      "frustration": 2.4922022877028343
+    },
+    {
+      "residue_i": [
+        "X",
+        "25"
+      ],
+      "residue_j": [
+        "X",
+        "35"
+      ],
+      "frustration": 1.738750456502542
+    },
+    {
+      "residue_i": [
+        "X",
+        "25"
+      ],
+      "residue_j": [
+        "X",
+        "36"
+      ],
+      "frustration": 2.251762558701853
+    },
+    {
+      "residue_i": [
+        "X",
+        "25"
+      ],
+      "residue_j": [
+        "X",
+        "37"
+      ],
+      "frustration": 2.085073826565816
+    },
+    {
+      "residue_i": [
+        "X",
+        "26"
+      ],
+      "residue_j": [
+        "X",
+        "27"
+      ],
+      "frustration": 2.426586446561391
+    },
+    {
+      "residue_i": [
+        "X",
+        "26"
+      ],
+      "residue_j": [
+        "X",
+        "28"
+      ],
+      "frustration": 1.9784232101908983
+    },
+    {
+      "residue_i": [
+        "X",
+        "26"
+      ],
+      "residue_j": [
+        "X",
+        "34"
+      ],
+      "frustration": 1.4183744670557314
+    },
+    {
+      "residue_i": [
+        "X",
+        "26"
+      ],
+      "residue_j": [
+        "X",
+        "35"
+      ],
+      "frustration": 2.1351049001587223
+    },
+    {
+      "residue_i": [
+        "X",
+        "26"
+      ],
+      "residue_j": [
+        "X",
+        "36"
+      ],
+      "frustration": 2.179929746470891
+    },
+    {
+      "residue_i": [
+        "X",
+        "27"
+      ],
+      "residue_j": [
+        "X",
+        "28"
+      ],
+      "frustration": 2.0050638174060116
+    },
+    {
+      "residue_i": [
+        "X",
+        "27"
+      ],
+      "residue_j": [
+        "X",
+        "33"
+      ],
+      "frustration": 2.768883974289936
+    },
+    {
+      "residue_i": [
+        "X",
+        "27"
+      ],
+      "residue_j": [
+        "X",
+        "34"
+      ],
+      "frustration": 2.2052834222262425
+    },
+    {
+      "residue_i": [
+        "X",
+        "27"
+      ],
+      "residue_j": [
+        "X",
+        "35"
+      ],
+      "frustration": 2.2076403893683096
+    },
+    {
+      "residue_i": [
+        "X",
+        "28"
+      ],
+      "residue_j": [
+        "X",
+        "29"
+      ],
+      "frustration": 1.7782934466115172
+    },
+    {
+      "residue_i": [
+        "X",
+        "28"
+      ],
+      "residue_j": [
+        "X",
+        "30"
+      ],
+      "frustration": 2.0369399449714143
+    },
+    {
+      "residue_i": [
+        "X",
+        "28"
+      ],
+      "residue_j": [
+        "X",
+        "31"
+      ],
+      "frustration": 1.6430028597003739
+    },
+    {
+      "residue_i": [
+        "X",
+        "28"
+      ],
+      "residue_j": [
+        "X",
+        "32"
+      ],
+      "frustration": 1.6535381453737454
+    },
+    {
+      "residue_i": [
+        "X",
+        "28"
+      ],
+      "residue_j": [
+        "X",
+        "33"
+      ],
+      "frustration": 1.8327058659516149
+    },
+    {
+      "residue_i": [
+        "X",
+        "29"
+      ],
+      "residue_j": [
+        "X",
+        "30"
+      ],
+      "frustration": 2.1978486683917744
+    },
+    {
+      "residue_i": [
+        "X",
+        "29"
+      ],
+      "residue_j": [
+        "X",
+        "31"
+      ],
+      "frustration": 1.7586609261820587
+    },
+    {
+      "residue_i": [
+        "X",
+        "29"
+      ],
+      "residue_j": [
+        "Y",
+        "30"
+      ],
+      "frustration": 2.642857687008759
+    },
+    {
+      "residue_i": [
+        "X",
+        "29"
+      ],
+      "residue_j": [
+        "Y",
+        "31"
+      ],
+      "frustration": 1.724584520024305
+    },
+    {
+      "residue_i": [
+        "X",
+        "29"
+      ],
+      "residue_j": [
+        "Y",
+        "32"
+      ],
+      "frustration": 1.5759568340169354
+    },
+    {
+      "residue_i": [
+        "X",
+        "30"
+      ],
+      "residue_j": [
+        "X",
+        "31"
+      ],
+      "frustration": 2.0266568891929015
+    },
+    {
+      "residue_i": [
+        "X",
+        "30"
+      ],
+      "residue_j": [
+        "X",
+        "32"
+      ],
+      "frustration": 1.8592608738234346
+    },
+    {
+      "residue_i": [
+        "X",
+        "30"
+      ],
+      "residue_j": [
+        "Y",
+        "29"
+      ],
+      "frustration": 2.8092698032376537
+    },
+    {
+      "residue_i": [
+        "X",
+        "30"
+      ],
+      "residue_j": [
+        "Y",
+        "30"
+      ],
+      "frustration": 2.2937703882609557
+    },
+    {
+      "residue_i": [
+        "X",
+        "30"
+      ],
+      "residue_j": [
+        "Y",
+        "31"
+      ],
+      "frustration": 1.9540880082690342
+    },
+    {
+      "residue_i": [
+        "X",
+        "31"
+      ],
+      "residue_j": [
+        "X",
+        "32"
+      ],
+      "frustration": 1.211298811745982
+    },
+    {
+      "residue_i": [
+        "X",
+        "31"
+      ],
+      "residue_j": [
+        "X",
+        "33"
+      ],
+      "frustration": 1.7657774293016777
+    },
+    {
+      "residue_i": [
+        "X",
+        "31"
+      ],
+      "residue_j": [
+        "Y",
+        "29"
+      ],
+      "frustration": 1.739977638952219
+    },
+    {
+      "residue_i": [
+        "X",
+        "31"
+      ],
+      "residue_j": [
+        "Y",
+        "30"
+      ],
+      "frustration": 1.8971689111664793
+    },
+    {
+      "residue_i": [
+        "X",
+        "32"
+      ],
+      "residue_j": [
+        "X",
+        "33"
+      ],
+      "frustration": 1.6372282662216378
+    },
+    {
+      "residue_i": [
+        "X",
+        "32"
+      ],
+      "residue_j": [
+        "X",
+        "34"
+      ],
+      "frustration": 1.477200516708925
+    },
+    {
+      "residue_i": [
+        "X",
+        "32"
+      ],
+      "residue_j": [
+        "Y",
+        "29"
+      ],
+      "frustration": 1.6327609880964333
+    },
+    {
+      "residue_i": [
+        "X",
+        "33"
+      ],
+      "residue_j": [
+        "X",
+        "34"
+      ],
+      "frustration": 1.9669946578761068
+    },
+    {
+      "residue_i": [
+        "X",
+        "33"
+      ],
+      "residue_j": [
+        "X",
+        "35"
+      ],
+      "frustration": 2.0356429159204517
+    },
+    {
+      "residue_i": [
+        "X",
+        "34"
+      ],
+      "residue_j": [
+        "X",
+        "35"
+      ],
+      "frustration": 1.8542408187701749
+    },
+    {
+      "residue_i": [
+        "X",
+        "34"
+      ],
+      "residue_j": [
+        "X",
+        "36"
+      ],
+      "frustration": 1.9537323421447998
+    },
+    {
+      "residue_i": [
+        "X",
+        "35"
+      ],
+      "residue_j": [
+        "X",
+        "36"
+      ],
+      "frustration": 2.031129870118027
+    },
+    {
+      "residue_i": [
+        "X",
+        "35"
+      ],
+      "residue_j": [
+        "X",
+        "37"
+      ],
+      "frustration": 1.9755414334373718
+    },
+    {
+      "residue_i": [
+        "X",
+        "36"
+      ],
+      "residue_j": [
+        "X",
+        "37"
+      ],
+      "frustration": 2.078828026601353
+    },
+    {
+      "residue_i": [
+        "X",
+        "37"
+      ],
+      "residue_j": [
+        "X",
+        "38"
+      ],
+      "frustration": 1.9849545771276482
+    },
+    {
+      "residue_i": [
+        "X",
+        "38"
+      ],
+      "residue_j": [
+        "X",
+        "39"
+      ],
+      "frustration": 2.3512562876503353
+    },
+    {
+      "residue_i": [
+        "X",
+        "38"
+      ],
+      "residue_j": [
+        "X",
+        "40"
+      ],
+      "frustration": 1.5577126353553552
+    },
+    {
+      "residue_i": [
+        "X",
+        "38"
+      ],
+      "residue_j": [
+        "X",
+        "43"
+      ],
+      "frustration": 2.142232504573822
+    },
+    {
+      "residue_i": [
+        "X",
+        "38"
+      ],
+      "residue_j": [
+        "X",
+        "69"
+      ],
+      "frustration": 2.1541660518602606
+    },
+    {
+      "residue_i": [
+        "X",
+        "38"
+      ],
+      "residue_j": [
+        "X",
+        "70"
+      ],
+      "frustration": 2.1801791167143993
+    },
+    {
+      "residue_i": [
+        "X",
+        "38"
+      ],
+      "residue_j": [
+        "X",
+        "71"
+      ],
+      "frustration": 1.6116596294144692
+    },
+    {
+      "residue_i": [
+        "X",
+        "39"
+      ],
+      "residue_j": [
+        "X",
+        "40"
+      ],
+      "frustration": 1.6722252735524437
+    },
+    {
+      "residue_i": [
+        "X",
+        "39"
+      ],
+      "residue_j": [
+        "X",
+        "43"
+      ],
+      "frustration": 1.9255823201224196
+    },
+    {
+      "residue_i": [
+        "X",
+        "39"
+      ],
+      "residue_j": [
+        "X",
+        "71"
+      ],
+      "frustration": 1.6698216726801336
+    },
+    {
+      "residue_i": [
+        "X",
+        "39"
+      ],
+      "residue_j": [
+        "X",
+        "73"
+      ],
+      "frustration": 2.3103916133477567
+    },
+    {
+      "residue_i": [
+        "X",
+        "40"
+      ],
+      "residue_j": [
+        "X",
+        "41"
+      ],
+      "frustration": 1.285658831734006
+    },
+    {
+      "residue_i": [
+        "X",
+        "40"
+      ],
+      "residue_j": [
+        "X",
+        "42"
+      ],
+      "frustration": -1.1500045662726552
+    },
+    {
+      "residue_i": [
+        "X",
+        "40"
+      ],
+      "residue_j": [
+        "X",
+        "43"
+      ],
+      "frustration": 1.1891174186445237
+    },
+    {
+      "residue_i": [
+        "X",
+        "41"
+      ],
+      "residue_j": [
+        "X",
+        "42"
+      ],
+      "frustration": -0.13938699259272022
+    },
+    {
+      "residue_i": [
+        "X",
+        "41"
+      ],
+      "residue_j": [
+        "X",
+        "48"
+      ],
+      "frustration": 1.9637710888499644
+    },
+    {
+      "residue_i": [
+        "X",
+        "41"
+      ],
+      "residue_j": [
+        "X",
+        "49"
+      ],
+      "frustration": 1.870282751518082
+    },
+    {
+      "residue_i": [
+        "X",
+        "41"
+      ],
+      "residue_j": [
+        "X",
+        "55"
+      ],
+      "frustration": 1.3873612923191954
+    },
+    {
+      "residue_i": [
+        "X",
+        "42"
+      ],
+      "residue_j": [
+        "X",
+        "43"
+      ],
+      "frustration": 0.8114126026444243
+    },
+    {
+      "residue_i": [
+        "X",
+        "42"
+      ],
+      "residue_j": [
+        "X",
+        "47"
+      ],
+      "frustration": 0.5690990408990656
+    },
+    {
+      "residue_i": [
+        "X",
+        "42"
+      ],
+      "residue_j": [
+        "X",
+        "48"
+      ],
+      "frustration": 1.2904755939904575
+    },
+    {
+      "residue_i": [
+        "X",
+        "42"
+      ],
+      "residue_j": [
+        "X",
+        "49"
+      ],
+      "frustration": 1.375236206730236
+    },
+    {
+      "residue_i": [
+        "X",
+        "43"
+      ],
+      "residue_j": [
+        "X",
+        "44"
+      ],
+      "frustration": 1.185030541750118
+    },
+    {
+      "residue_i": [
+        "X",
+        "44"
+      ],
+      "residue_j": [
+        "X",
+        "45"
+      ],
+      "frustration": 1.6836053295274875
+    },
+    {
+      "residue_i": [
+        "X",
+        "44"
+      ],
+      "residue_j": [
+        "X",
+        "46"
+      ],
+      "frustration": -0.516148906605284
+    },
+    {
+      "residue_i": [
+        "X",
+        "44"
+      ],
+      "residue_j": [
+        "X",
+        "47"
+      ],
+      "frustration": 1.4121312219631066
+    },
+    {
+      "residue_i": [
+        "X",
+        "45"
+      ],
+      "residue_j": [
+        "X",
+        "46"
+      ],
+      "frustration": 1.7848545034744874
+    },
+    {
+      "residue_i": [
+        "X",
+        "45"
+      ],
+      "residue_j": [
+        "X",
+        "47"
+      ],
+      "frustration": 2.3050942247497392
+    },
+    {
+      "residue_i": [
+        "X",
+        "45"
+      ],
+      "residue_j": [
+        "X",
+        "48"
+      ],
+      "frustration": 2.4936928716901057
+    },
+    {
+      "residue_i": [
+        "X",
+        "46"
+      ],
+      "residue_j": [
+        "X",
+        "47"
+      ],
+      "frustration": 1.731635724179603
+    },
+    {
+      "residue_i": [
+        "X",
+        "46"
+      ],
+      "residue_j": [
+        "X",
+        "48"
+      ],
+      "frustration": 1.7422074913137244
+    },
+    {
+      "residue_i": [
+        "X",
+        "47"
+      ],
+      "residue_j": [
+        "X",
+        "48"
+      ],
+      "frustration": 2.14131713250715
+    },
+    {
+      "residue_i": [
+        "X",
+        "47"
+      ],
+      "residue_j": [
+        "X",
+        "49"
+      ],
+      "frustration": 2.1125125551171267
+    },
+    {
+      "residue_i": [
+        "X",
+        "48"
+      ],
+      "residue_j": [
+        "X",
+        "49"
+      ],
+      "frustration": 2.423343738153127
+    },
+    {
+      "residue_i": [
+        "X",
+        "48"
+      ],
+      "residue_j": [
+        "X",
+        "50"
+      ],
+      "frustration": 2.2203719057423745
+    },
+    {
+      "residue_i": [
+        "X",
+        "49"
+      ],
+      "residue_j": [
+        "X",
+        "50"
+      ],
+      "frustration": 2.3346985745913913
+    },
+    {
+      "residue_i": [
+        "X",
+        "49"
+      ],
+      "residue_j": [
+        "X",
+        "56"
+      ],
+      "frustration": 2.4361555693342622
+    },
+    {
+      "residue_i": [
+        "X",
+        "50"
+      ],
+      "residue_j": [
+        "X",
+        "51"
+      ],
+      "frustration": 2.1693611293048165
+    },
+    {
+      "residue_i": [
+        "X",
+        "50"
+      ],
+      "residue_j": [
+        "X",
+        "55"
+      ],
+      "frustration": 1.5602029270188251
+    },
+    {
+      "residue_i": [
+        "X",
+        "50"
+      ],
+      "residue_j": [
+        "X",
+        "56"
+      ],
+      "frustration": 2.2390579825696983
+    },
+    {
+      "residue_i": [
+        "X",
+        "50"
+      ],
+      "residue_j": [
+        "X",
+        "84"
+      ],
+      "frustration": 2.238886393987145
+    },
+    {
+      "residue_i": [
+        "X",
+        "51"
+      ],
+      "residue_j": [
+        "X",
+        "52"
+      ],
+      "frustration": 1.3535249726366072
+    },
+    {
+      "residue_i": [
+        "X",
+        "51"
+      ],
+      "residue_j": [
+        "X",
+        "53"
+      ],
+      "frustration": 1.6147247997078593
+    },
+    {
+      "residue_i": [
+        "X",
+        "51"
+      ],
+      "residue_j": [
+        "X",
+        "56"
+      ],
+      "frustration": 2.1892476452783733
+    },
+    {
+      "residue_i": [
+        "X",
+        "51"
+      ],
+      "residue_j": [
+        "X",
+        "84"
+      ],
+      "frustration": 2.0817438924394573
+    },
+    {
+      "residue_i": [
+        "X",
+        "51"
+      ],
+      "residue_j": [
+        "X",
+        "85"
+      ],
+      "frustration": 1.9957245817298663
+    },
+    {
+      "residue_i": [
+        "X",
+        "52"
+      ],
+      "residue_j": [
+        "X",
+        "53"
+      ],
+      "frustration": 0.823172339695899
+    },
+    {
+      "residue_i": [
+        "X",
+        "52"
+      ],
+      "residue_j": [
+        "X",
+        "83"
+      ],
+      "frustration": 1.1727342566628765
+    },
+    {
+      "residue_i": [
+        "X",
+        "52"
+      ],
+      "residue_j": [
+        "X",
+        "84"
+      ],
+      "frustration": 1.5630592827664735
+    },
+    {
+      "residue_i": [
+        "X",
+        "52"
+      ],
+      "residue_j": [
+        "X",
+        "85"
+      ],
+      "frustration": 1.302904281939262
+    },
+    {
+      "residue_i": [
+        "X",
+        "53"
+      ],
+      "residue_j": [
+        "X",
+        "56"
+      ],
+      "frustration": 2.0528804466295325
+    },
+    {
+      "residue_i": [
+        "X",
+        "53"
+      ],
+      "residue_j": [
+        "X",
+        "83"
+      ],
+      "frustration": 1.5834224229717677
+    },
+    {
+      "residue_i": [
+        "X",
+        "53"
+      ],
+      "residue_j": [
+        "X",
+        "84"
+      ],
+      "frustration": 2.1372145358340084
+    },
+    {
+      "residue_i": [
+        "X",
+        "54"
+      ],
+      "residue_j": [
+        "X",
+        "79"
+      ],
+      "frustration": -0.6368126954719716
+    },
+    {
+      "residue_i": [
+        "X",
+        "55"
+      ],
+      "residue_j": [
+        "X",
+        "56"
+      ],
+      "frustration": 1.8213115311602632
+    },
+    {
+      "residue_i": [
+        "X",
+        "56"
+      ],
+      "residue_j": [
+        "X",
+        "57"
+      ],
+      "frustration": 2.500963528315646
+    },
+    {
+      "residue_i": [
+        "X",
+        "56"
+      ],
+      "residue_j": [
+        "X",
+        "58"
+      ],
+      "frustration": 2.3041098011079275
+    },
+    {
+      "residue_i": [
+        "X",
+        "56"
+      ],
+      "residue_j": [
+        "X",
+        "83"
+      ],
+      "frustration": 2.675501469385756
+    },
+    {
+      "residue_i": [
+        "X",
+        "56"
+      ],
+      "residue_j": [
+        "X",
+        "84"
+      ],
+      "frustration": 2.488580367307249
+    },
+    {
+      "residue_i": [
+        "X",
+        "57"
+      ],
+      "residue_j": [
+        "X",
+        "58"
+      ],
+      "frustration": 2.4655403334981347
+    },
+    {
+      "residue_i": [
+        "X",
+        "57"
+      ],
+      "residue_j": [
+        "X",
+        "82"
+      ],
+      "frustration": 2.433489116033559
+    },
+    {
+      "residue_i": [
+        "X",
+        "57"
+      ],
+      "residue_j": [
+        "X",
+        "83"
+      ],
+      "frustration": 2.2969635444954926
+    },
+    {
+      "residue_i": [
+        "X",
+        "57"
+      ],
+      "residue_j": [
+        "X",
+        "84"
+      ],
+      "frustration": 2.4035717171982043
+    },
+    {
+      "residue_i": [
+        "X",
+        "58"
+      ],
+      "residue_j": [
+        "X",
+        "59"
+      ],
+      "frustration": 2.3394818055882687
+    },
+    {
+      "residue_i": [
+        "X",
+        "58"
+      ],
+      "residue_j": [
+        "X",
+        "60"
+      ],
+      "frustration": 1.4752999305351306
+    },
+    {
+      "residue_i": [
+        "X",
+        "58"
+      ],
+      "residue_j": [
+        "X",
+        "81"
+      ],
+      "frustration": 2.511374160523972
+    },
+    {
+      "residue_i": [
+        "X",
+        "58"
+      ],
+      "residue_j": [
+        "X",
+        "82"
+      ],
+      "frustration": 2.251727364486539
+    },
+    {
+      "residue_i": [
+        "X",
+        "58"
+      ],
+      "residue_j": [
+        "X",
+        "83"
+      ],
+      "frustration": 2.084514429375165
+    },
+    {
+      "residue_i": [
+        "X",
+        "59"
+      ],
+      "residue_j": [
+        "X",
+        "60"
+      ],
+      "frustration": 1.3334858693573002
+    },
+    {
+      "residue_i": [
+        "X",
+        "59"
+      ],
+      "residue_j": [
+        "X",
+        "61"
+      ],
+      "frustration": 2.048589152584461
+    },
+    {
+      "residue_i": [
+        "X",
+        "59"
+      ],
+      "residue_j": [
+        "X",
+        "80"
+      ],
+      "frustration": 1.6759176413267252
+    },
+    {
+      "residue_i": [
+        "X",
+        "59"
+      ],
+      "residue_j": [
+        "X",
+        "81"
+      ],
+      "frustration": 2.221601775161323
+    },
+    {
+      "residue_i": [
+        "X",
+        "59"
+      ],
+      "residue_j": [
+        "X",
+        "82"
+      ],
+      "frustration": 2.0273975820555683
+    },
+    {
+      "residue_i": [
+        "X",
+        "60"
+      ],
+      "residue_j": [
+        "X",
+        "61"
+      ],
+      "frustration": 0.7075436694734961
+    },
+    {
+      "residue_i": [
+        "X",
+        "60"
+      ],
+      "residue_j": [
+        "X",
+        "63"
+      ],
+      "frustration": 1.4455957144500646
+    },
+    {
+      "residue_i": [
+        "X",
+        "60"
+      ],
+      "residue_j": [
+        "X",
+        "77"
+      ],
+      "frustration": -1.2087757624432756
+    },
+    {
+      "residue_i": [
+        "X",
+        "60"
+      ],
+      "residue_j": [
+        "X",
+        "80"
+      ],
+      "frustration": 1.005189480210198
+    },
+    {
+      "residue_i": [
+        "X",
+        "60"
+      ],
+      "residue_j": [
+        "X",
+        "81"
+      ],
+      "frustration": 1.2628699643539267
+    },
+    {
+      "residue_i": [
+        "X",
+        "61"
+      ],
+      "residue_j": [
+        "X",
+        "62"
+      ],
+      "frustration": 1.5476160894523219
+    },
+    {
+      "residue_i": [
+        "X",
+        "61"
+      ],
+      "residue_j": [
+        "X",
+        "63"
+      ],
+      "frustration": 2.223192955229718
+    },
+    {
+      "residue_i": [
+        "X",
+        "61"
+      ],
+      "residue_j": [
+        "X",
+        "64"
+      ],
+      "frustration": 1.9998691184699124
+    },
+    {
+      "residue_i": [
+        "X",
+        "61"
+      ],
+      "residue_j": [
+        "X",
+        "77"
+      ],
+      "frustration": 0.8189767474513431
+    },
+    {
+      "residue_i": [
+        "X",
+        "63"
+      ],
+      "residue_j": [
+        "X",
+        "64"
+      ],
+      "frustration": 2.476467385353544
+    },
+    {
+      "residue_i": [
+        "X",
+        "63"
+      ],
+      "residue_j": [
+        "X",
+        "76"
+      ],
+      "frustration": 2.348122221838568
+    },
+    {
+      "residue_i": [
+        "X",
+        "63"
+      ],
+      "residue_j": [
+        "X",
+        "77"
+      ],
+      "frustration": 1.3874046301218586
+    },
+    {
+      "residue_i": [
+        "X",
+        "64"
+      ],
+      "residue_j": [
+        "X",
+        "65"
+      ],
+      "frustration": 2.2247357369814496
+    },
+    {
+      "residue_i": [
+        "X",
+        "64"
+      ],
+      "residue_j": [
+        "X",
+        "66"
+      ],
+      "frustration": 2.110114984316655
+    },
+    {
+      "residue_i": [
+        "X",
+        "64"
+      ],
+      "residue_j": [
+        "X",
+        "75"
+      ],
+      "frustration": 1.676179262484839
+    },
+    {
+      "residue_i": [
+        "X",
+        "64"
+      ],
+      "residue_j": [
+        "X",
+        "76"
+      ],
+      "frustration": 2.1317025327649444
+    },
+    {
+      "residue_i": [
+        "X",
+        "64"
+      ],
+      "residue_j": [
+        "X",
+        "77"
+      ],
+      "frustration": 1.376996014862794
+    },
+    {
+      "residue_i": [
+        "X",
+        "65"
+      ],
+      "residue_j": [
+        "X",
+        "66"
+      ],
+      "frustration": 2.0734634859847803
+    },
+    {
+      "residue_i": [
+        "X",
+        "65"
+      ],
+      "residue_j": [
+        "X",
+        "67"
+      ],
+      "frustration": 1.437224561534654
+    },
+    {
+      "residue_i": [
+        "X",
+        "65"
+      ],
+      "residue_j": [
+        "X",
+        "74"
+      ],
+      "frustration": 2.836171497079534
+    },
+    {
+      "residue_i": [
+        "X",
+        "65"
+      ],
+      "residue_j": [
+        "X",
+        "75"
+      ],
+      "frustration": 1.9555310486318247
+    },
+    {
+      "residue_i": [
+        "X",
+        "65"
+      ],
+      "residue_j": [
+        "X",
+        "76"
+      ],
+      "frustration": 2.020131073771701
+    },
+    {
+      "residue_i": [
+        "X",
+        "66"
+      ],
+      "residue_j": [
+        "X",
+        "67"
+      ],
+      "frustration": 1.4235148236371642
+    },
+    {
+      "residue_i": [
+        "X",
+        "66"
+      ],
+      "residue_j": [
+        "X",
+        "68"
+      ],
+      "frustration": 1.8175972738265616
+    },
+    {
+      "residue_i": [
+        "X",
+        "66"
+      ],
+      "residue_j": [
+        "X",
+        "73"
+      ],
+      "frustration": 2.406151419848462
+    },
+    {
+      "residue_i": [
+        "X",
+        "66"
+      ],
+      "residue_j": [
+        "X",
+        "74"
+      ],
+      "frustration": 2.2555852408354613
+    },
+    {
+      "residue_i": [
+        "X",
+        "66"
+      ],
+      "residue_j": [
+        "X",
+        "75"
+      ],
+      "frustration": 1.896444772041338
+    },
+    {
+      "residue_i": [
+        "X",
+        "67"
+      ],
+      "residue_j": [
+        "X",
+        "68"
+      ],
+      "frustration": 1.2857980557692739
+    },
+    {
+      "residue_i": [
+        "X",
+        "67"
+      ],
+      "residue_j": [
+        "X",
+        "73"
+      ],
+      "frustration": 1.6618776255661922
+    },
+    {
+      "residue_i": [
+        "X",
+        "67"
+      ],
+      "residue_j": [
+        "X",
+        "74"
+      ],
+      "frustration": 1.6652215282971323
+    },
+    {
+      "residue_i": [
+        "X",
+        "68"
+      ],
+      "residue_j": [
+        "X",
+        "69"
+      ],
+      "frustration": 2.3492584915007932
+    },
+    {
+      "residue_i": [
+        "X",
+        "68"
+      ],
+      "residue_j": [
+        "X",
+        "70"
+      ],
+      "frustration": 2.918864999365905
+    },
+    {
+      "residue_i": [
+        "X",
+        "68"
+      ],
+      "residue_j": [
+        "X",
+        "71"
+      ],
+      "frustration": 1.613092420904784
+    },
+    {
+      "residue_i": [
+        "X",
+        "68"
+      ],
+      "residue_j": [
+        "X",
+        "73"
+      ],
+      "frustration": 2.2291791789815503
+    },
+    {
+      "residue_i": [
+        "X",
+        "69"
+      ],
+      "residue_j": [
+        "X",
+        "70"
+      ],
+      "frustration": 2.2913101079676266
+    },
+    {
+      "residue_i": [
+        "X",
+        "69"
+      ],
+      "residue_j": [
+        "X",
+        "71"
+      ],
+      "frustration": 1.571621684680665
+    },
+    {
+      "residue_i": [
+        "X",
+        "70"
+      ],
+      "residue_j": [
+        "X",
+        "71"
+      ],
+      "frustration": 1.7423916230613714
+    },
+    {
+      "residue_i": [
+        "X",
+        "70"
+      ],
+      "residue_j": [
+        "X",
+        "73"
+      ],
+      "frustration": 2.1816580288744882
+    },
+    {
+      "residue_i": [
+        "X",
+        "71"
+      ],
+      "residue_j": [
+        "X",
+        "72"
+      ],
+      "frustration": 0.7876165444848904
+    },
+    {
+      "residue_i": [
+        "X",
+        "71"
+      ],
+      "residue_j": [
+        "X",
+        "73"
+      ],
+      "frustration": 1.7428215103163092
+    },
+    {
+      "residue_i": [
+        "X",
+        "72"
+      ],
+      "residue_j": [
+        "X",
+        "73"
+      ],
+      "frustration": 1.8051677023517807
+    },
+    {
+      "residue_i": [
+        "X",
+        "73"
+      ],
+      "residue_j": [
+        "X",
+        "74"
+      ],
+      "frustration": 2.556218259499601
+    },
+    {
+      "residue_i": [
+        "X",
+        "73"
+      ],
+      "residue_j": [
+        "X",
+        "75"
+      ],
+      "frustration": 2.219571494042345
+    },
+    {
+      "residue_i": [
+        "X",
+        "74"
+      ],
+      "residue_j": [
+        "X",
+        "75"
+      ],
+      "frustration": 2.3231733678121085
+    },
+    {
+      "residue_i": [
+        "X",
+        "74"
+      ],
+      "residue_j": [
+        "X",
+        "76"
+      ],
+      "frustration": 2.190743535933226
+    },
+    {
+      "residue_i": [
+        "X",
+        "75"
+      ],
+      "residue_j": [
+        "X",
+        "76"
+      ],
+      "frustration": 1.887006495479383
+    },
+    {
+      "residue_i": [
+        "X",
+        "75"
+      ],
+      "residue_j": [
+        "X",
+        "77"
+      ],
+      "frustration": 1.027299220608575
+    },
+    {
+      "residue_i": [
+        "X",
+        "76"
+      ],
+      "residue_j": [
+        "X",
+        "77"
+      ],
+      "frustration": 1.1643414083597918
+    },
+    {
+      "residue_i": [
+        "X",
+        "76"
+      ],
+      "residue_j": [
+        "X",
+        "78"
+      ],
+      "frustration": 1.2555794539135152
+    },
+    {
+      "residue_i": [
+        "X",
+        "77"
+      ],
+      "residue_j": [
+        "X",
+        "78"
+      ],
+      "frustration": -1.2637060351178562
+    },
+    {
+      "residue_i": [
+        "X",
+        "77"
+      ],
+      "residue_j": [
+        "X",
+        "80"
+      ],
+      "frustration": 1.0272767556147624
+    },
+    {
+      "residue_i": [
+        "X",
+        "78"
+      ],
+      "residue_j": [
+        "X",
+        "80"
+      ],
+      "frustration": 1.2862977553780466
+    },
+    {
+      "residue_i": [
+        "X",
+        "78"
+      ],
+      "residue_j": [
+        "X",
+        "81"
+      ],
+      "frustration": 1.3049129587199804
+    },
+    {
+      "residue_i": [
+        "X",
+        "80"
+      ],
+      "residue_j": [
+        "X",
+        "81"
+      ],
+      "frustration": 2.010171653488296
+    },
+    {
+      "residue_i": [
+        "X",
+        "80"
+      ],
+      "residue_j": [
+        "X",
+        "82"
+      ],
+      "frustration": 1.864661264997679
+    },
+    {
+      "residue_i": [
+        "X",
+        "81"
+      ],
+      "residue_j": [
+        "X",
+        "82"
+      ],
+      "frustration": 2.028445262724092
+    },
+    {
+      "residue_i": [
+        "X",
+        "81"
+      ],
+      "residue_j": [
+        "X",
+        "83"
+      ],
+      "frustration": 1.9158218137114176
+    },
+    {
+      "residue_i": [
+        "X",
+        "82"
+      ],
+      "residue_j": [
+        "X",
+        "83"
+      ],
+      "frustration": 1.8685890068286157
+    },
+    {
+      "residue_i": [
+        "X",
+        "83"
+      ],
+      "residue_j": [
+        "X",
+        "84"
+      ],
+      "frustration": 2.144359813976298
+    },
+    {
+      "residue_i": [
+        "X",
+        "84"
+      ],
+      "residue_j": [
+        "X",
+        "85"
+      ],
+      "frustration": 2.226024144633658
+    },
+    {
+      "residue_i": [
+        "X",
+        "85"
+      ],
+      "residue_j": [
+        "X",
+        "86"
+      ],
+      "frustration": 2.0997422996881054
+    },
+    {
+      "residue_i": [
+        "X",
+        "85"
+      ],
+      "residue_j": [
+        "X",
+        "87"
+      ],
+      "frustration": 2.2446417200333766
+    },
+    {
+      "residue_i": [
+        "X",
+        "86"
+      ],
+      "residue_j": [
+        "X",
+        "87"
+      ],
+      "frustration": 2.2307166307268114
+    },
+    {
+      "residue_i": [
+        "X",
+        "86"
+      ],
+      "residue_j": [
+        "X",
+        "88"
+      ],
+      "frustration": 2.0450022531593626
+    },
+    {
+      "residue_i": [
+        "X",
+        "87"
+      ],
+      "residue_j": [
+        "X",
+        "88"
+      ],
+      "frustration": 2.2681910151774285
+    },
+    {
+      "residue_i": [
+        "X",
+        "87"
+      ],
+      "residue_j": [
+        "X",
+        "89"
+      ],
+      "frustration": 2.34119861811874
+    },
+    {
+      "residue_i": [
+        "X",
+        "88"
+      ],
+      "residue_j": [
+        "X",
+        "89"
+      ],
+      "frustration": 2.296286994846353
+    },
+    {
+      "residue_i": [
+        "Y",
+        "10"
+      ],
+      "residue_j": [
+        "Y",
+        "11"
+      ],
+      "frustration": 1.9948079134129546
+    },
+    {
+      "residue_i": [
+        "Y",
+        "10"
+      ],
+      "residue_j": [
+        "Y",
+        "89"
+      ],
+      "frustration": 2.607996891358663
+    },
+    {
+      "residue_i": [
+        "Y",
+        "11"
+      ],
+      "residue_j": [
+        "Y",
+        "12"
+      ],
+      "frustration": 1.830422483901107
+    },
+    {
+      "residue_i": [
+        "Y",
+        "11"
+      ],
+      "residue_j": [
+        "Y",
+        "13"
+      ],
+      "frustration": 2.124052337506089
+    },
+    {
+      "residue_i": [
+        "Y",
+        "11"
+      ],
+      "residue_j": [
+        "Y",
+        "88"
+      ],
+      "frustration": 2.264397876437348
+    },
+    {
+      "residue_i": [
+        "Y",
+        "11"
+      ],
+      "residue_j": [
+        "Y",
+        "89"
+      ],
+      "frustration": 2.1485736014069166
+    },
+    {
+      "residue_i": [
+        "Y",
+        "12"
+      ],
+      "residue_j": [
+        "Y",
+        "13"
+      ],
+      "frustration": 2.107721538276066
+    },
+    {
+      "residue_i": [
+        "Y",
+        "12"
+      ],
+      "residue_j": [
+        "Y",
+        "14"
+      ],
+      "frustration": 2.1961632517825276
+    },
+    {
+      "residue_i": [
+        "Y",
+        "12"
+      ],
+      "residue_j": [
+        "Y",
+        "87"
+      ],
+      "frustration": 1.4935585980681239
+    },
+    {
+      "residue_i": [
+        "Y",
+        "12"
+      ],
+      "residue_j": [
+        "Y",
+        "88"
+      ],
+      "frustration": 1.9946089935287228
+    },
+    {
+      "residue_i": [
+        "Y",
+        "12"
+      ],
+      "residue_j": [
+        "Y",
+        "89"
+      ],
+      "frustration": 2.092841512773648
+    },
+    {
+      "residue_i": [
+        "Y",
+        "13"
+      ],
+      "residue_j": [
+        "Y",
+        "14"
+      ],
+      "frustration": 2.518537191573152
+    },
+    {
+      "residue_i": [
+        "Y",
+        "13"
+      ],
+      "residue_j": [
+        "Y",
+        "15"
+      ],
+      "frustration": 2.3494175668567734
+    },
+    {
+      "residue_i": [
+        "Y",
+        "13"
+      ],
+      "residue_j": [
+        "Y",
+        "86"
+      ],
+      "frustration": 2.71317392331023
+    },
+    {
+      "residue_i": [
+        "Y",
+        "13"
+      ],
+      "residue_j": [
+        "Y",
+        "87"
+      ],
+      "frustration": 2.443199636882046
+    },
+    {
+      "residue_i": [
+        "Y",
+        "13"
+      ],
+      "residue_j": [
+        "Y",
+        "88"
+      ],
+      "frustration": 2.2260726757620124
+    },
+    {
+      "residue_i": [
+        "Y",
+        "14"
+      ],
+      "residue_j": [
+        "Y",
+        "15"
+      ],
+      "frustration": 2.3874599094504023
+    },
+    {
+      "residue_i": [
+        "Y",
+        "14"
+      ],
+      "residue_j": [
+        "Y",
+        "16"
+      ],
+      "frustration": 2.261855986223796
+    },
+    {
+      "residue_i": [
+        "Y",
+        "14"
+      ],
+      "residue_j": [
+        "Y",
+        "85"
+      ],
+      "frustration": 1.6794062331438753
+    },
+    {
+      "residue_i": [
+        "Y",
+        "14"
+      ],
+      "residue_j": [
+        "Y",
+        "86"
+      ],
+      "frustration": 2.3576160216960096
+    },
+    {
+      "residue_i": [
+        "Y",
+        "14"
+      ],
+      "residue_j": [
+        "Y",
+        "87"
+      ],
+      "frustration": 2.4313113016530745
+    },
+    {
+      "residue_i": [
+        "Y",
+        "15"
+      ],
+      "residue_j": [
+        "Y",
+        "16"
+      ],
+      "frustration": 2.08211658984683
+    },
+    {
+      "residue_i": [
+        "Y",
+        "15"
+      ],
+      "residue_j": [
+        "Y",
+        "51"
+      ],
+      "frustration": 2.3448570377714573
+    },
+    {
+      "residue_i": [
+        "Y",
+        "15"
+      ],
+      "residue_j": [
+        "Y",
+        "85"
+      ],
+      "frustration": 1.9882903343981368
+    },
+    {
+      "residue_i": [
+        "Y",
+        "15"
+      ],
+      "residue_j": [
+        "Y",
+        "86"
+      ],
+      "frustration": 2.1191404052860356
+    },
+    {
+      "residue_i": [
+        "Y",
+        "16"
+      ],
+      "residue_j": [
+        "Y",
+        "17"
+      ],
+      "frustration": 2.076794527488527
+    },
+    {
+      "residue_i": [
+        "Y",
+        "16"
+      ],
+      "residue_j": [
+        "Y",
+        "50"
+      ],
+      "frustration": 2.430892703363319
+    },
+    {
+      "residue_i": [
+        "Y",
+        "16"
+      ],
+      "residue_j": [
+        "Y",
+        "51"
+      ],
+      "frustration": 2.0763631262946203
+    },
+    {
+      "residue_i": [
+        "Y",
+        "16"
+      ],
+      "residue_j": [
+        "Y",
+        "84"
+      ],
+      "frustration": 2.1010486135557187
+    },
+    {
+      "residue_i": [
+        "Y",
+        "16"
+      ],
+      "residue_j": [
+        "Y",
+        "85"
+      ],
+      "frustration": 1.8744997801294585
+    },
+    {
+      "residue_i": [
+        "Y",
+        "17"
+      ],
+      "residue_j": [
+        "Y",
+        "18"
+      ],
+      "frustration": 2.0711034953102057
+    },
+    {
+      "residue_i": [
+        "Y",
+        "17"
+      ],
+      "residue_j": [
+        "Y",
+        "49"
+      ],
+      "frustration": 2.4367455196168737
+    },
+    {
+      "residue_i": [
+        "Y",
+        "17"
+      ],
+      "residue_j": [
+        "Y",
+        "50"
+      ],
+      "frustration": 2.118111682614291
+    },
+    {
+      "residue_i": [
+        "Y",
+        "17"
+      ],
+      "residue_j": [
+        "Y",
+        "51"
+      ],
+      "frustration": 2.0196996567317522
+    },
+    {
+      "residue_i": [
+        "Y",
+        "17"
+      ],
+      "residue_j": [
+        "Y",
+        "56"
+      ],
+      "frustration": 2.1599644462871397
+    },
+    {
+      "residue_i": [
+        "Y",
+        "17"
+      ],
+      "residue_j": [
+        "Y",
+        "84"
+      ],
+      "frustration": 1.9417144062709903
+    },
+    {
+      "residue_i": [
+        "Y",
+        "18"
+      ],
+      "residue_j": [
+        "Y",
+        "19"
+      ],
+      "frustration": 1.2593563523553735
+    },
+    {
+      "residue_i": [
+        "Y",
+        "18"
+      ],
+      "residue_j": [
+        "Y",
+        "20"
+      ],
+      "frustration": 2.1330325270057067
+    },
+    {
+      "residue_i": [
+        "Y",
+        "18"
+      ],
+      "residue_j": [
+        "Y",
+        "48"
+      ],
+      "frustration": 2.4809591072504094
+    },
+    {
+      "residue_i": [
+        "Y",
+        "18"
+      ],
+      "residue_j": [
+        "Y",
+        "49"
+      ],
+      "frustration": 2.227481790441397
+    },
+    {
+      "residue_i": [
+        "Y",
+        "18"
+      ],
+      "residue_j": [
+        "Y",
+        "50"
+      ],
+      "frustration": 2.104767211991064
+    },
+    {
+      "residue_i": [
+        "Y",
+        "18"
+      ],
+      "residue_j": [
+        "Y",
+        "56"
+      ],
+      "frustration": 2.1078574700260893
+    },
+    {
+      "residue_i": [
+        "Y",
+        "18"
+      ],
+      "residue_j": [
+        "Y",
+        "57"
+      ],
+      "frustration": 2.17445030780828
+    },
+    {
+      "residue_i": [
+        "Y",
+        "18"
+      ],
+      "residue_j": [
+        "Y",
+        "84"
+      ],
+      "frustration": 2.0198327043247306
+    },
+    {
+      "residue_i": [
+        "Y",
+        "19"
+      ],
+      "residue_j": [
+        "Y",
+        "20"
+      ],
+      "frustration": 1.4644177949619497
+    },
+    {
+      "residue_i": [
+        "Y",
+        "19"
+      ],
+      "residue_j": [
+        "Y",
+        "42"
+      ],
+      "frustration": -1.6858614263790805
+    },
+    {
+      "residue_i": [
+        "Y",
+        "19"
+      ],
+      "residue_j": [
+        "Y",
+        "43"
+      ],
+      "frustration": 1.078461436213613
+    },
+    {
+      "residue_i": [
+        "Y",
+        "19"
+      ],
+      "residue_j": [
+        "Y",
+        "44"
+      ],
+      "frustration": -1.0483933396726237
+    },
+    {
+      "residue_i": [
+        "Y",
+        "19"
+      ],
+      "residue_j": [
+        "Y",
+        "48"
+      ],
+      "frustration": 1.4629242306834982
+    },
+    {
+      "residue_i": [
+        "Y",
+        "19"
+      ],
+      "residue_j": [
+        "Y",
+        "49"
+      ],
+      "frustration": 1.4654521258628876
+    },
+    {
+      "residue_i": [
+        "Y",
+        "19"
+      ],
+      "residue_j": [
+        "Y",
+        "57"
+      ],
+      "frustration": 1.5073692266622047
+    },
+    {
+      "residue_i": [
+        "Y",
+        "20"
+      ],
+      "residue_j": [
+        "Y",
+        "21"
+      ],
+      "frustration": 2.296545151782935
+    },
+    {
+      "residue_i": [
+        "Y",
+        "20"
+      ],
+      "residue_j": [
+        "Y",
+        "42"
+      ],
+      "frustration": 1.2743423069195594
+    },
+    {
+      "residue_i": [
+        "Y",
+        "20"
+      ],
+      "residue_j": [
+        "Y",
+        "43"
+      ],
+      "frustration": 2.3460849901422796
+    },
+    {
+      "residue_i": [
+        "Y",
+        "20"
+      ],
+      "residue_j": [
+        "Y",
+        "44"
+      ],
+      "frustration": 1.7462299732553195
+    },
+    {
+      "residue_i": [
+        "Y",
+        "20"
+      ],
+      "residue_j": [
+        "Y",
+        "45"
+      ],
+      "frustration": 2.4485664797913085
+    },
+    {
+      "residue_i": [
+        "Y",
+        "21"
+      ],
+      "residue_j": [
+        "Y",
+        "22"
+      ],
+      "frustration": 2.253141085153069
+    },
+    {
+      "residue_i": [
+        "Y",
+        "21"
+      ],
+      "residue_j": [
+        "Y",
+        "38"
+      ],
+      "frustration": 2.4071033771203982
+    },
+    {
+      "residue_i": [
+        "Y",
+        "21"
+      ],
+      "residue_j": [
+        "Y",
+        "39"
+      ],
+      "frustration": 2.2404445025870063
+    },
+    {
+      "residue_i": [
+        "Y",
+        "21"
+      ],
+      "residue_j": [
+        "Y",
+        "43"
+      ],
+      "frustration": 1.9858621033360102
+    },
+    {
+      "residue_i": [
+        "Y",
+        "21"
+      ],
+      "residue_j": [
+        "Y",
+        "71"
+      ],
+      "frustration": 1.7897581549158565
+    },
+    {
+      "residue_i": [
+        "Y",
+        "21"
+      ],
+      "residue_j": [
+        "Y",
+        "72"
+      ],
+      "frustration": 1.464892504019367
+    },
+    {
+      "residue_i": [
+        "Y",
+        "22"
+      ],
+      "residue_j": [
+        "Y",
+        "23"
+      ],
+      "frustration": 2.4531776642391407
+    },
+    {
+      "residue_i": [
+        "Y",
+        "22"
+      ],
+      "residue_j": [
+        "Y",
+        "37"
+      ],
+      "frustration": 2.447203489864773
+    },
+    {
+      "residue_i": [
+        "Y",
+        "22"
+      ],
+      "residue_j": [
+        "Y",
+        "38"
+      ],
+      "frustration": 2.2004326033519854
+    },
+    {
+      "residue_i": [
+        "Y",
+        "22"
+      ],
+      "residue_j": [
+        "Y",
+        "39"
+      ],
+      "frustration": 2.1997336451908707
+    },
+    {
+      "residue_i": [
+        "Y",
+        "22"
+      ],
+      "residue_j": [
+        "Y",
+        "43"
+      ],
+      "frustration": 2.1597963037810537
+    },
+    {
+      "residue_i": [
+        "Y",
+        "22"
+      ],
+      "residue_j": [
+        "Y",
+        "70"
+      ],
+      "frustration": 2.0999997960365695
+    },
+    {
+      "residue_i": [
+        "Y",
+        "22"
+      ],
+      "residue_j": [
+        "Y",
+        "71"
+      ],
+      "frustration": 1.9236122778002835
+    },
+    {
+      "residue_i": [
+        "Y",
+        "23"
+      ],
+      "residue_j": [
+        "Y",
+        "24"
+      ],
+      "frustration": 1.6429839985658294
+    },
+    {
+      "residue_i": [
+        "Y",
+        "23"
+      ],
+      "residue_j": [
+        "Y",
+        "25"
+      ],
+      "frustration": 2.434455219381318
+    },
+    {
+      "residue_i": [
+        "Y",
+        "23"
+      ],
+      "residue_j": [
+        "Y",
+        "36"
+      ],
+      "frustration": 2.7587674939595157
+    },
+    {
+      "residue_i": [
+        "Y",
+        "23"
+      ],
+      "residue_j": [
+        "Y",
+        "37"
+      ],
+      "frustration": 2.21970780409462
+    },
+    {
+      "residue_i": [
+        "Y",
+        "23"
+      ],
+      "residue_j": [
+        "Y",
+        "38"
+      ],
+      "frustration": 2.3137539887225804
+    },
+    {
+      "residue_i": [
+        "Y",
+        "23"
+      ],
+      "residue_j": [
+        "Y",
+        "69"
+      ],
+      "frustration": 2.2420547683715695
+    },
+    {
+      "residue_i": [
+        "Y",
+        "23"
+      ],
+      "residue_j": [
+        "Y",
+        "70"
+      ],
+      "frustration": 2.1242378272146687
+    },
+    {
+      "residue_i": [
+        "Y",
+        "23"
+      ],
+      "residue_j": [
+        "Y",
+        "71"
+      ],
+      "frustration": 1.9767172532943629
+    },
+    {
+      "residue_i": [
+        "Y",
+        "24"
+      ],
+      "residue_j": [
+        "Y",
+        "25"
+      ],
+      "frustration": 1.7236583315286995
+    },
+    {
+      "residue_i": [
+        "Y",
+        "24"
+      ],
+      "residue_j": [
+        "Y",
+        "37"
+      ],
+      "frustration": 1.44800591423151
+    },
+    {
+      "residue_i": [
+        "Y",
+        "24"
+      ],
+      "residue_j": [
+        "Y",
+        "69"
+      ],
+      "frustration": 1.519241298562044
+    },
+    {
+      "residue_i": [
+        "Y",
+        "24"
+      ],
+      "residue_j": [
+        "Y",
+        "70"
+      ],
+      "frustration": 1.3205092780828538
+    },
+    {
+      "residue_i": [
+        "Y",
+        "25"
+      ],
+      "residue_j": [
+        "Y",
+        "26"
+      ],
+      "frustration": 2.55922238647383
+    },
+    {
+      "residue_i": [
+        "Y",
+        "25"
+      ],
+      "residue_j": [
+        "Y",
+        "35"
+      ],
+      "frustration": 1.7040504501168345
+    },
+    {
+      "residue_i": [
+        "Y",
+        "25"
+      ],
+      "residue_j": [
+        "Y",
+        "36"
+      ],
+      "frustration": 2.2010838298536455
+    },
+    {
+      "residue_i": [
+        "Y",
+        "25"
+      ],
+      "residue_j": [
+        "Y",
+        "37"
+      ],
+      "frustration": 2.0548767809219135
+    },
+    {
+      "residue_i": [
+        "Y",
+        "26"
+      ],
+      "residue_j": [
+        "Y",
+        "27"
+      ],
+      "frustration": 2.515198169076065
+    },
+    {
+      "residue_i": [
+        "Y",
+        "26"
+      ],
+      "residue_j": [
+        "Y",
+        "28"
+      ],
+      "frustration": 2.0460108473464356
+    },
+    {
+      "residue_i": [
+        "Y",
+        "26"
+      ],
+      "residue_j": [
+        "Y",
+        "34"
+      ],
+      "frustration": 1.3781285531977439
+    },
+    {
+      "residue_i": [
+        "Y",
+        "26"
+      ],
+      "residue_j": [
+        "Y",
+        "35"
+      ],
+      "frustration": 2.159596784932335
+    },
+    {
+      "residue_i": [
+        "Y",
+        "26"
+      ],
+      "residue_j": [
+        "Y",
+        "36"
+      ],
+      "frustration": 2.209298259338675
+    },
+    {
+      "residue_i": [
+        "Y",
+        "27"
+      ],
+      "residue_j": [
+        "Y",
+        "28"
+      ],
+      "frustration": 2.0432409480691094
+    },
+    {
+      "residue_i": [
+        "Y",
+        "27"
+      ],
+      "residue_j": [
+        "Y",
+        "33"
+      ],
+      "frustration": 2.917108085452378
+    },
+    {
+      "residue_i": [
+        "Y",
+        "27"
+      ],
+      "residue_j": [
+        "Y",
+        "34"
+      ],
+      "frustration": 2.096305224858516
+    },
+    {
+      "residue_i": [
+        "Y",
+        "27"
+      ],
+      "residue_j": [
+        "Y",
+        "35"
+      ],
+      "frustration": 2.2181508522024425
+    },
+    {
+      "residue_i": [
+        "Y",
+        "28"
+      ],
+      "residue_j": [
+        "Y",
+        "29"
+      ],
+      "frustration": 1.7604162145478353
+    },
+    {
+      "residue_i": [
+        "Y",
+        "28"
+      ],
+      "residue_j": [
+        "Y",
+        "30"
+      ],
+      "frustration": 1.9672817461318224
+    },
+    {
+      "residue_i": [
+        "Y",
+        "28"
+      ],
+      "residue_j": [
+        "Y",
+        "31"
+      ],
+      "frustration": 1.6972576251077092
+    },
+    {
+      "residue_i": [
+        "Y",
+        "28"
+      ],
+      "residue_j": [
+        "Y",
+        "32"
+      ],
+      "frustration": 0.8932398081891351
+    },
+    {
+      "residue_i": [
+        "Y",
+        "28"
+      ],
+      "residue_j": [
+        "Y",
+        "33"
+      ],
+      "frustration": 1.814543274909009
+    },
+    {
+      "residue_i": [
+        "Y",
+        "28"
+      ],
+      "residue_j": [
+        "Y",
+        "34"
+      ],
+      "frustration": 1.4466702679103336
+    },
+    {
+      "residue_i": [
+        "Y",
+        "29"
+      ],
+      "residue_j": [
+        "Y",
+        "30"
+      ],
+      "frustration": 2.1442331645307307
+    },
+    {
+      "residue_i": [
+        "Y",
+        "29"
+      ],
+      "residue_j": [
+        "Y",
+        "31"
+      ],
+      "frustration": 1.7503887896430563
+    },
+    {
+      "residue_i": [
+        "Y",
+        "30"
+      ],
+      "residue_j": [
+        "Y",
+        "31"
+      ],
+      "frustration": 1.9705145218408253
+    },
+    {
+      "residue_i": [
+        "Y",
+        "30"
+      ],
+      "residue_j": [
+        "Y",
+        "32"
+      ],
+      "frustration": 1.7143490342927805
+    },
+    {
+      "residue_i": [
+        "Y",
+        "31"
+      ],
+      "residue_j": [
+        "Y",
+        "32"
+      ],
+      "frustration": 1.0710396404449625
+    },
+    {
+      "residue_i": [
+        "Y",
+        "31"
+      ],
+      "residue_j": [
+        "Y",
+        "33"
+      ],
+      "frustration": 1.7703077087831098
+    },
+    {
+      "residue_i": [
+        "Y",
+        "32"
+      ],
+      "residue_j": [
+        "Y",
+        "33"
+      ],
+      "frustration": 1.589156111804824
+    },
+    {
+      "residue_i": [
+        "Y",
+        "32"
+      ],
+      "residue_j": [
+        "Y",
+        "34"
+      ],
+      "frustration": 1.2363052625374655
+    },
+    {
+      "residue_i": [
+        "Y",
+        "33"
+      ],
+      "residue_j": [
+        "Y",
+        "34"
+      ],
+      "frustration": 1.8643200586753348
+    },
+    {
+      "residue_i": [
+        "Y",
+        "34"
+      ],
+      "residue_j": [
+        "Y",
+        "35"
+      ],
+      "frustration": 1.739551012129109
+    },
+    {
+      "residue_i": [
+        "Y",
+        "34"
+      ],
+      "residue_j": [
+        "Y",
+        "36"
+      ],
+      "frustration": 1.8522190351534469
+    },
+    {
+      "residue_i": [
+        "Y",
+        "35"
+      ],
+      "residue_j": [
+        "Y",
+        "36"
+      ],
+      "frustration": 2.0424528263380943
+    },
+    {
+      "residue_i": [
+        "Y",
+        "35"
+      ],
+      "residue_j": [
+        "Y",
+        "37"
+      ],
+      "frustration": 1.9567374424018646
+    },
+    {
+      "residue_i": [
+        "Y",
+        "36"
+      ],
+      "residue_j": [
+        "Y",
+        "37"
+      ],
+      "frustration": 2.0863743098979377
+    },
+    {
+      "residue_i": [
+        "Y",
+        "37"
+      ],
+      "residue_j": [
+        "Y",
+        "38"
+      ],
+      "frustration": 1.966085243352481
+    },
+    {
+      "residue_i": [
+        "Y",
+        "37"
+      ],
+      "residue_j": [
+        "Y",
+        "69"
+      ],
+      "frustration": 1.8719753253291338
+    },
+    {
+      "residue_i": [
+        "Y",
+        "38"
+      ],
+      "residue_j": [
+        "Y",
+        "39"
+      ],
+      "frustration": 2.454181969974266
+    },
+    {
+      "residue_i": [
+        "Y",
+        "38"
+      ],
+      "residue_j": [
+        "Y",
+        "40"
+      ],
+      "frustration": 1.6408449911218685
+    },
+    {
+      "residue_i": [
+        "Y",
+        "38"
+      ],
+      "residue_j": [
+        "Y",
+        "43"
+      ],
+      "frustration": 2.1806808955016828
+    },
+    {
+      "residue_i": [
+        "Y",
+        "38"
+      ],
+      "residue_j": [
+        "Y",
+        "69"
+      ],
+      "frustration": 2.1344685902687535
+    },
+    {
+      "residue_i": [
+        "Y",
+        "38"
+      ],
+      "residue_j": [
+        "Y",
+        "70"
+      ],
+      "frustration": 2.127227068705723
+    },
+    {
+      "residue_i": [
+        "Y",
+        "38"
+      ],
+      "residue_j": [
+        "Y",
+        "71"
+      ],
+      "frustration": 1.910906910983055
+    },
+    {
+      "residue_i": [
+        "Y",
+        "39"
+      ],
+      "residue_j": [
+        "Y",
+        "40"
+      ],
+      "frustration": 1.7444679830928582
+    },
+    {
+      "residue_i": [
+        "Y",
+        "39"
+      ],
+      "residue_j": [
+        "Y",
+        "43"
+      ],
+      "frustration": 2.271886850625206
+    },
+    {
+      "residue_i": [
+        "Y",
+        "39"
+      ],
+      "residue_j": [
+        "Y",
+        "71"
+      ],
+      "frustration": 1.921861446266737
+    },
+    {
+      "residue_i": [
+        "Y",
+        "39"
+      ],
+      "residue_j": [
+        "Y",
+        "73"
+      ],
+      "frustration": 2.2771545805775877
+    },
+    {
+      "residue_i": [
+        "Y",
+        "40"
+      ],
+      "residue_j": [
+        "Y",
+        "41"
+      ],
+      "frustration": 1.3516637141353927
+    },
+    {
+      "residue_i": [
+        "Y",
+        "40"
+      ],
+      "residue_j": [
+        "Y",
+        "42"
+      ],
+      "frustration": -0.9619559091444649
+    },
+    {
+      "residue_i": [
+        "Y",
+        "40"
+      ],
+      "residue_j": [
+        "Y",
+        "43"
+      ],
+      "frustration": 1.5234988286544255
+    },
+    {
+      "residue_i": [
+        "Y",
+        "41"
+      ],
+      "residue_j": [
+        "Y",
+        "42"
+      ],
+      "frustration": -0.2926578240089922
+    },
+    {
+      "residue_i": [
+        "Y",
+        "41"
+      ],
+      "residue_j": [
+        "Y",
+        "48"
+      ],
+      "frustration": 1.9667209368986516
+    },
+    {
+      "residue_i": [
+        "Y",
+        "41"
+      ],
+      "residue_j": [
+        "Y",
+        "49"
+      ],
+      "frustration": 1.8429681036740417
+    },
+    {
+      "residue_i": [
+        "Y",
+        "41"
+      ],
+      "residue_j": [
+        "Y",
+        "55"
+      ],
+      "frustration": 1.17047306796553
+    },
+    {
+      "residue_i": [
+        "Y",
+        "42"
+      ],
+      "residue_j": [
+        "Y",
+        "43"
+      ],
+      "frustration": 0.8267831477556667
+    },
+    {
+      "residue_i": [
+        "Y",
+        "42"
+      ],
+      "residue_j": [
+        "Y",
+        "47"
+      ],
+      "frustration": 0.5272732599553209
+    },
+    {
+      "residue_i": [
+        "Y",
+        "42"
+      ],
+      "residue_j": [
+        "Y",
+        "48"
+      ],
+      "frustration": 1.2618100039891813
+    },
+    {
+      "residue_i": [
+        "Y",
+        "42"
+      ],
+      "residue_j": [
+        "Y",
+        "49"
+      ],
+      "frustration": 1.3229648284191202
+    },
+    {
+      "residue_i": [
+        "Y",
+        "43"
+      ],
+      "residue_j": [
+        "Y",
+        "44"
+      ],
+      "frustration": 1.3993652946154
+    },
+    {
+      "residue_i": [
+        "Y",
+        "44"
+      ],
+      "residue_j": [
+        "Y",
+        "45"
+      ],
+      "frustration": 1.7140967112368648
+    },
+    {
+      "residue_i": [
+        "Y",
+        "44"
+      ],
+      "residue_j": [
+        "Y",
+        "46"
+      ],
+      "frustration": -1.134068346807777
+    },
+    {
+      "residue_i": [
+        "Y",
+        "44"
+      ],
+      "residue_j": [
+        "Y",
+        "47"
+      ],
+      "frustration": 1.6196940322782223
+    },
+    {
+      "residue_i": [
+        "Y",
+        "45"
+      ],
+      "residue_j": [
+        "Y",
+        "46"
+      ],
+      "frustration": 1.783606390049529
+    },
+    {
+      "residue_i": [
+        "Y",
+        "45"
+      ],
+      "residue_j": [
+        "Y",
+        "47"
+      ],
+      "frustration": 2.4043928075306735
+    },
+    {
+      "residue_i": [
+        "Y",
+        "45"
+      ],
+      "residue_j": [
+        "Y",
+        "48"
+      ],
+      "frustration": 2.494450227043117
+    },
+    {
+      "residue_i": [
+        "Y",
+        "46"
+      ],
+      "residue_j": [
+        "Y",
+        "47"
+      ],
+      "frustration": 1.78614276201901
+    },
+    {
+      "residue_i": [
+        "Y",
+        "47"
+      ],
+      "residue_j": [
+        "Y",
+        "48"
+      ],
+      "frustration": 2.2108172909139
+    },
+    {
+      "residue_i": [
+        "Y",
+        "47"
+      ],
+      "residue_j": [
+        "Y",
+        "49"
+      ],
+      "frustration": 2.1060686379767124
+    },
+    {
+      "residue_i": [
+        "Y",
+        "48"
+      ],
+      "residue_j": [
+        "Y",
+        "49"
+      ],
+      "frustration": 2.447303173779068
+    },
+    {
+      "residue_i": [
+        "Y",
+        "48"
+      ],
+      "residue_j": [
+        "Y",
+        "50"
+      ],
+      "frustration": 2.284471100113619
+    },
+    {
+      "residue_i": [
+        "Y",
+        "49"
+      ],
+      "residue_j": [
+        "Y",
+        "50"
+      ],
+      "frustration": 2.3221566391117547
+    },
+    {
+      "residue_i": [
+        "Y",
+        "49"
+      ],
+      "residue_j": [
+        "Y",
+        "56"
+      ],
+      "frustration": 2.400920247135613
+    },
+    {
+      "residue_i": [
+        "Y",
+        "50"
+      ],
+      "residue_j": [
+        "Y",
+        "51"
+      ],
+      "frustration": 2.1613677096956003
+    },
+    {
+      "residue_i": [
+        "Y",
+        "50"
+      ],
+      "residue_j": [
+        "Y",
+        "56"
+      ],
+      "frustration": 2.28503490730108
+    },
+    {
+      "residue_i": [
+        "Y",
+        "50"
+      ],
+      "residue_j": [
+        "Y",
+        "57"
+      ],
+      "frustration": 2.320989128148229
+    },
+    {
+      "residue_i": [
+        "Y",
+        "50"
+      ],
+      "residue_j": [
+        "Y",
+        "84"
+      ],
+      "frustration": 2.2603737525735186
+    },
+    {
+      "residue_i": [
+        "Y",
+        "51"
+      ],
+      "residue_j": [
+        "Y",
+        "52"
+      ],
+      "frustration": 1.3022007703817216
+    },
+    {
+      "residue_i": [
+        "Y",
+        "51"
+      ],
+      "residue_j": [
+        "Y",
+        "53"
+      ],
+      "frustration": 1.8106602738128206
+    },
+    {
+      "residue_i": [
+        "Y",
+        "51"
+      ],
+      "residue_j": [
+        "Y",
+        "56"
+      ],
+      "frustration": 2.156230183583903
+    },
+    {
+      "residue_i": [
+        "Y",
+        "51"
+      ],
+      "residue_j": [
+        "Y",
+        "84"
+      ],
+      "frustration": 2.060960056166692
+    },
+    {
+      "residue_i": [
+        "Y",
+        "51"
+      ],
+      "residue_j": [
+        "Y",
+        "85"
+      ],
+      "frustration": 1.8879002761598835
+    },
+    {
+      "residue_i": [
+        "Y",
+        "52"
+      ],
+      "residue_j": [
+        "Y",
+        "53"
+      ],
+      "frustration": 1.221261890445121
+    },
+    {
+      "residue_i": [
+        "Y",
+        "52"
+      ],
+      "residue_j": [
+        "Y",
+        "83"
+      ],
+      "frustration": 0.9776011905670167
+    },
+    {
+      "residue_i": [
+        "Y",
+        "52"
+      ],
+      "residue_j": [
+        "Y",
+        "84"
+      ],
+      "frustration": 1.4724904733782798
+    },
+    {
+      "residue_i": [
+        "Y",
+        "53"
+      ],
+      "residue_j": [
+        "Y",
+        "56"
+      ],
+      "frustration": 2.359308224216671
+    },
+    {
+      "residue_i": [
+        "Y",
+        "53"
+      ],
+      "residue_j": [
+        "Y",
+        "82"
+      ],
+      "frustration": 1.7130392545661712
+    },
+    {
+      "residue_i": [
+        "Y",
+        "53"
+      ],
+      "residue_j": [
+        "Y",
+        "83"
+      ],
+      "frustration": 1.7888553555343536
+    },
+    {
+      "residue_i": [
+        "Y",
+        "53"
+      ],
+      "residue_j": [
+        "Y",
+        "84"
+      ],
+      "frustration": 2.804616368339261
+    },
+    {
+      "residue_i": [
+        "Y",
+        "54"
+      ],
+      "residue_j": [
+        "Y",
+        "79"
+      ],
+      "frustration": null
+    },
+    {
+      "residue_i": [
+        "Y",
+        "55"
+      ],
+      "residue_j": [
+        "Y",
+        "56"
+      ],
+      "frustration": 1.8256851817429134
+    },
+    {
+      "residue_i": [
+        "Y",
+        "56"
+      ],
+      "residue_j": [
+        "Y",
+        "57"
+      ],
+      "frustration": 2.5376193086742074
+    },
+    {
+      "residue_i": [
+        "Y",
+        "56"
+      ],
+      "residue_j": [
+        "Y",
+        "58"
+      ],
+      "frustration": 2.340772807960603
+    },
+    {
+      "residue_i": [
+        "Y",
+        "56"
+      ],
+      "residue_j": [
+        "Y",
+        "83"
+      ],
+      "frustration": 2.6839893922023994
+    },
+    {
+      "residue_i": [
+        "Y",
+        "56"
+      ],
+      "residue_j": [
+        "Y",
+        "84"
+      ],
+      "frustration": 2.5178463798112185
+    },
+    {
+      "residue_i": [
+        "Y",
+        "57"
+      ],
+      "residue_j": [
+        "Y",
+        "58"
+      ],
+      "frustration": 2.4639800430942835
+    },
+    {
+      "residue_i": [
+        "Y",
+        "57"
+      ],
+      "residue_j": [
+        "Y",
+        "59"
+      ],
+      "frustration": 2.439206947855842
+    },
+    {
+      "residue_i": [
+        "Y",
+        "57"
+      ],
+      "residue_j": [
+        "Y",
+        "82"
+      ],
+      "frustration": 2.404784461391394
+    },
+    {
+      "residue_i": [
+        "Y",
+        "57"
+      ],
+      "residue_j": [
+        "Y",
+        "83"
+      ],
+      "frustration": 2.2243052732108106
+    },
+    {
+      "residue_i": [
+        "Y",
+        "57"
+      ],
+      "residue_j": [
+        "Y",
+        "84"
+      ],
+      "frustration": 2.4586930879065747
+    },
+    {
+      "residue_i": [
+        "Y",
+        "58"
+      ],
+      "residue_j": [
+        "Y",
+        "59"
+      ],
+      "frustration": 2.390837828547996
+    },
+    {
+      "residue_i": [
+        "Y",
+        "58"
+      ],
+      "residue_j": [
+        "Y",
+        "60"
+      ],
+      "frustration": 1.422109554722145
+    },
+    {
+      "residue_i": [
+        "Y",
+        "58"
+      ],
+      "residue_j": [
+        "Y",
+        "81"
+      ],
+      "frustration": 2.5065386028998815
+    },
+    {
+      "residue_i": [
+        "Y",
+        "58"
+      ],
+      "residue_j": [
+        "Y",
+        "82"
+      ],
+      "frustration": 2.2239017805019734
+    },
+    {
+      "residue_i": [
+        "Y",
+        "58"
+      ],
+      "residue_j": [
+        "Y",
+        "83"
+      ],
+      "frustration": 2.0470781011341894
+    },
+    {
+      "residue_i": [
+        "Y",
+        "59"
+      ],
+      "residue_j": [
+        "Y",
+        "60"
+      ],
+      "frustration": 1.270799516582049
+    },
+    {
+      "residue_i": [
+        "Y",
+        "59"
+      ],
+      "residue_j": [
+        "Y",
+        "61"
+      ],
+      "frustration": 2.159510845181837
+    },
+    {
+      "residue_i": [
+        "Y",
+        "59"
+      ],
+      "residue_j": [
+        "Y",
+        "80"
+      ],
+      "frustration": 1.6077692608529097
+    },
+    {
+      "residue_i": [
+        "Y",
+        "59"
+      ],
+      "residue_j": [
+        "Y",
+        "81"
+      ],
+      "frustration": 2.116311060629943
+    },
+    {
+      "residue_i": [
+        "Y",
+        "59"
+      ],
+      "residue_j": [
+        "Y",
+        "82"
+      ],
+      "frustration": 2.025582960238957
+    },
+    {
+      "residue_i": [
+        "Y",
+        "60"
+      ],
+      "residue_j": [
+        "Y",
+        "61"
+      ],
+      "frustration": 0.5888816411965403
+    },
+    {
+      "residue_i": [
+        "Y",
+        "60"
+      ],
+      "residue_j": [
+        "Y",
+        "63"
+      ],
+      "frustration": 1.3388158518912574
+    },
+    {
+      "residue_i": [
+        "Y",
+        "60"
+      ],
+      "residue_j": [
+        "Y",
+        "77"
+      ],
+      "frustration": -1.1714467066454655
+    },
+    {
+      "residue_i": [
+        "Y",
+        "60"
+      ],
+      "residue_j": [
+        "Y",
+        "80"
+      ],
+      "frustration": 0.960952004117271
+    },
+    {
+      "residue_i": [
+        "Y",
+        "60"
+      ],
+      "residue_j": [
+        "Y",
+        "81"
+      ],
+      "frustration": 1.231674933869559
+    },
+    {
+      "residue_i": [
+        "Y",
+        "61"
+      ],
+      "residue_j": [
+        "Y",
+        "62"
+      ],
+      "frustration": 1.5258294772473293
+    },
+    {
+      "residue_i": [
+        "Y",
+        "61"
+      ],
+      "residue_j": [
+        "Y",
+        "63"
+      ],
+      "frustration": 2.248929671746494
+    },
+    {
+      "residue_i": [
+        "Y",
+        "61"
+      ],
+      "residue_j": [
+        "Y",
+        "64"
+      ],
+      "frustration": 1.9875350487534733
+    },
+    {
+      "residue_i": [
+        "Y",
+        "63"
+      ],
+      "residue_j": [
+        "Y",
+        "64"
+      ],
+      "frustration": 2.3971132706010607
+    },
+    {
+      "residue_i": [
+        "Y",
+        "63"
+      ],
+      "residue_j": [
+        "Y",
+        "65"
+      ],
+      "frustration": 2.1499242274722388
+    },
+    {
+      "residue_i": [
+        "Y",
+        "63"
+      ],
+      "residue_j": [
+        "Y",
+        "76"
+      ],
+      "frustration": 2.3479264191381857
+    },
+    {
+      "residue_i": [
+        "Y",
+        "63"
+      ],
+      "residue_j": [
+        "Y",
+        "77"
+      ],
+      "frustration": 1.492790600892788
+    },
+    {
+      "residue_i": [
+        "Y",
+        "64"
+      ],
+      "residue_j": [
+        "Y",
+        "65"
+      ],
+      "frustration": 2.171471603396984
+    },
+    {
+      "residue_i": [
+        "Y",
+        "64"
+      ],
+      "residue_j": [
+        "Y",
+        "66"
+      ],
+      "frustration": 2.0982145935470857
+    },
+    {
+      "residue_i": [
+        "Y",
+        "64"
+      ],
+      "residue_j": [
+        "Y",
+        "75"
+      ],
+      "frustration": 1.6259831298980074
+    },
+    {
+      "residue_i": [
+        "Y",
+        "64"
+      ],
+      "residue_j": [
+        "Y",
+        "76"
+      ],
+      "frustration": 2.1343502422226055
+    },
+    {
+      "residue_i": [
+        "Y",
+        "64"
+      ],
+      "residue_j": [
+        "Y",
+        "77"
+      ],
+      "frustration": 1.395750912789008
+    },
+    {
+      "residue_i": [
+        "Y",
+        "65"
+      ],
+      "residue_j": [
+        "Y",
+        "66"
+      ],
+      "frustration": 2.1055051516296217
+    },
+    {
+      "residue_i": [
+        "Y",
+        "65"
+      ],
+      "residue_j": [
+        "Y",
+        "67"
+      ],
+      "frustration": 1.6624337676875538
+    },
+    {
+      "residue_i": [
+        "Y",
+        "65"
+      ],
+      "residue_j": [
+        "Y",
+        "74"
+      ],
+      "frustration": 2.7468960846629686
+    },
+    {
+      "residue_i": [
+        "Y",
+        "65"
+      ],
+      "residue_j": [
+        "Y",
+        "75"
+      ],
+      "frustration": 2.0302316504106885
+    },
+    {
+      "residue_i": [
+        "Y",
+        "65"
+      ],
+      "residue_j": [
+        "Y",
+        "76"
+      ],
+      "frustration": 2.0391712018017882
+    },
+    {
+      "residue_i": [
+        "Y",
+        "66"
+      ],
+      "residue_j": [
+        "Y",
+        "67"
+      ],
+      "frustration": 1.672904979337711
+    },
+    {
+      "residue_i": [
+        "Y",
+        "66"
+      ],
+      "residue_j": [
+        "Y",
+        "68"
+      ],
+      "frustration": 1.8376434927929597
+    },
+    {
+      "residue_i": [
+        "Y",
+        "66"
+      ],
+      "residue_j": [
+        "Y",
+        "73"
+      ],
+      "frustration": 2.5442092482876317
+    },
+    {
+      "residue_i": [
+        "Y",
+        "66"
+      ],
+      "residue_j": [
+        "Y",
+        "74"
+      ],
+      "frustration": 2.294272150406673
+    },
+    {
+      "residue_i": [
+        "Y",
+        "66"
+      ],
+      "residue_j": [
+        "Y",
+        "75"
+      ],
+      "frustration": 1.9808442797690469
+    },
+    {
+      "residue_i": [
+        "Y",
+        "67"
+      ],
+      "residue_j": [
+        "Y",
+        "68"
+      ],
+      "frustration": 1.4921846674792947
+    },
+    {
+      "residue_i": [
+        "Y",
+        "67"
+      ],
+      "residue_j": [
+        "Y",
+        "73"
+      ],
+      "frustration": 1.888027157888812
+    },
+    {
+      "residue_i": [
+        "Y",
+        "67"
+      ],
+      "residue_j": [
+        "Y",
+        "74"
+      ],
+      "frustration": 1.8502621661754586
+    },
+    {
+      "residue_i": [
+        "Y",
+        "68"
+      ],
+      "residue_j": [
+        "Y",
+        "69"
+      ],
+      "frustration": 2.3440470525960255
+    },
+    {
+      "residue_i": [
+        "Y",
+        "68"
+      ],
+      "residue_j": [
+        "Y",
+        "70"
+      ],
+      "frustration": 2.835220158331627
+    },
+    {
+      "residue_i": [
+        "Y",
+        "68"
+      ],
+      "residue_j": [
+        "Y",
+        "71"
+      ],
+      "frustration": 1.8715883958534147
+    },
+    {
+      "residue_i": [
+        "Y",
+        "68"
+      ],
+      "residue_j": [
+        "Y",
+        "73"
+      ],
+      "frustration": 2.234780953161145
+    },
+    {
+      "residue_i": [
+        "Y",
+        "69"
+      ],
+      "residue_j": [
+        "Y",
+        "70"
+      ],
+      "frustration": 2.1900673740662397
+    },
+    {
+      "residue_i": [
+        "Y",
+        "69"
+      ],
+      "residue_j": [
+        "Y",
+        "71"
+      ],
+      "frustration": 1.8595158945028658
+    },
+    {
+      "residue_i": [
+        "Y",
+        "70"
+      ],
+      "residue_j": [
+        "Y",
+        "71"
+      ],
+      "frustration": 1.9079961169866015
+    },
+    {
+      "residue_i": [
+        "Y",
+        "70"
+      ],
+      "residue_j": [
+        "Y",
+        "73"
+      ],
+      "frustration": 2.1378209201056246
+    },
+    {
+      "residue_i": [
+        "Y",
+        "71"
+      ],
+      "residue_j": [
+        "Y",
+        "72"
+      ],
+      "frustration": 1.0278629284757075
+    },
+    {
+      "residue_i": [
+        "Y",
+        "71"
+      ],
+      "residue_j": [
+        "Y",
+        "73"
+      ],
+      "frustration": 2.0006227782658152
+    },
+    {
+      "residue_i": [
+        "Y",
+        "72"
+      ],
+      "residue_j": [
+        "Y",
+        "73"
+      ],
+      "frustration": 1.6955964492899862
+    },
+    {
+      "residue_i": [
+        "Y",
+        "73"
+      ],
+      "residue_j": [
+        "Y",
+        "74"
+      ],
+      "frustration": 2.519079451997882
+    },
+    {
+      "residue_i": [
+        "Y",
+        "73"
+      ],
+      "residue_j": [
+        "Y",
+        "75"
+      ],
+      "frustration": 2.272330545376725
+    },
+    {
+      "residue_i": [
+        "Y",
+        "74"
+      ],
+      "residue_j": [
+        "Y",
+        "75"
+      ],
+      "frustration": 2.2504504770027802
+    },
+    {
+      "residue_i": [
+        "Y",
+        "74"
+      ],
+      "residue_j": [
+        "Y",
+        "76"
+      ],
+      "frustration": 2.189456222752147
+    },
+    {
+      "residue_i": [
+        "Y",
+        "75"
+      ],
+      "residue_j": [
+        "Y",
+        "76"
+      ],
+      "frustration": 1.9519853881871587
+    },
+    {
+      "residue_i": [
+        "Y",
+        "75"
+      ],
+      "residue_j": [
+        "Y",
+        "77"
+      ],
+      "frustration": 1.2481893048313921
+    },
+    {
+      "residue_i": [
+        "Y",
+        "76"
+      ],
+      "residue_j": [
+        "Y",
+        "77"
+      ],
+      "frustration": 1.2593447322996676
+    },
+    {
+      "residue_i": [
+        "Y",
+        "76"
+      ],
+      "residue_j": [
+        "Y",
+        "78"
+      ],
+      "frustration": 1.3366177308216123
+    },
+    {
+      "residue_i": [
+        "Y",
+        "77"
+      ],
+      "residue_j": [
+        "Y",
+        "78"
+      ],
+      "frustration": -0.9490154396788076
+    },
+    {
+      "residue_i": [
+        "Y",
+        "77"
+      ],
+      "residue_j": [
+        "Y",
+        "80"
+      ],
+      "frustration": 1.3400780565227473
+    },
+    {
+      "residue_i": [
+        "Y",
+        "78"
+      ],
+      "residue_j": [
+        "Y",
+        "80"
+      ],
+      "frustration": 1.5035635052005534
+    },
+    {
+      "residue_i": [
+        "Y",
+        "78"
+      ],
+      "residue_j": [
+        "Y",
+        "81"
+      ],
+      "frustration": 1.3632618165458699
+    },
+    {
+      "residue_i": [
+        "Y",
+        "80"
+      ],
+      "residue_j": [
+        "Y",
+        "81"
+      ],
+      "frustration": 1.9572783050515996
+    },
+    {
+      "residue_i": [
+        "Y",
+        "80"
+      ],
+      "residue_j": [
+        "Y",
+        "82"
+      ],
+      "frustration": 1.8796294764369248
+    },
+    {
+      "residue_i": [
+        "Y",
+        "81"
+      ],
+      "residue_j": [
+        "Y",
+        "82"
+      ],
+      "frustration": 2.057891613385962
+    },
+    {
+      "residue_i": [
+        "Y",
+        "81"
+      ],
+      "residue_j": [
+        "Y",
+        "83"
+      ],
+      "frustration": 1.822626229898514
+    },
+    {
+      "residue_i": [
+        "Y",
+        "82"
+      ],
+      "residue_j": [
+        "Y",
+        "83"
+      ],
+      "frustration": 1.78507198824016
+    },
+    {
+      "residue_i": [
+        "Y",
+        "83"
+      ],
+      "residue_j": [
+        "Y",
+        "84"
+      ],
+      "frustration": 2.108634164078642
+    },
+    {
+      "residue_i": [
+        "Y",
+        "84"
+      ],
+      "residue_j": [
+        "Y",
+        "85"
+      ],
+      "frustration": 1.912526326764696
+    },
+    {
+      "residue_i": [
+        "Y",
+        "85"
+      ],
+      "residue_j": [
+        "Y",
+        "86"
+      ],
+      "frustration": 1.9267225751626222
+    },
+    {
+      "residue_i": [
+        "Y",
+        "85"
+      ],
+      "residue_j": [
+        "Y",
+        "87"
+      ],
+      "frustration": 1.9945527375105354
+    },
+    {
+      "residue_i": [
+        "Y",
+        "86"
+      ],
+      "residue_j": [
+        "Y",
+        "87"
+      ],
+      "frustration": 2.2539228352367977
+    },
+    {
+      "residue_i": [
+        "Y",
+        "86"
+      ],
+      "residue_j": [
+        "Y",
+        "88"
+      ],
+      "frustration": 2.0248825166684146
+    },
+    {
+      "residue_i": [
+        "Y",
+        "87"
+      ],
+      "residue_j": [
+        "Y",
+        "88"
+      ],
+      "frustration": 2.2461253840954085
+    },
+    {
+      "residue_i": [
+        "Y",
+        "87"
+      ],
+      "residue_j": [
+        "Y",
+        "89"
+      ],
+      "frustration": 2.3298399541762533
+    },
+    {
+      "residue_i": [
+        "Y",
+        "88"
+      ],
+      "residue_j": [
+        "Y",
+        "89"
+      ],
+      "frustration": 2.2191331517000616
+    }
+  ]
+}
