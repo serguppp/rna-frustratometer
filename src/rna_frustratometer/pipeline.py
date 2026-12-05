@@ -1,11 +1,10 @@
-from collections.abc import Callable
 from dataclasses import dataclass
 from pathlib import Path
 
-from gemmi import Structure
-
 from .frustration import MutationalFrustration, MutationalWeights
+from .potentials.simrna import scan_simrna
 from .scan import StructureScan
+from .settings import SIMRNA_PATH
 from .structures import load_structure_from_file_path
 
 
@@ -21,16 +20,29 @@ class RNAfrustratometer:
 
     def run_mutational(
         self,
-        scan_structure: Callable[[Structure], StructureScan],
         weights: MutationalWeights | None = None,
+        engine_dir: Path = SIMRNA_PATH,
+        work_dir: Path | None = None,
+        cutoff: float = 9.5,
+        model_id: int = 0,
+        workers: int = 4,
     ) -> AnalysisResult:
         structure = load_structure_from_file_path(self.input_path)
-        scan = scan_structure(structure)
+
+        scan = scan_simrna(
+            structure,
+            engine_dir,
+            work_dir,
+            cutoff,
+            model_id,
+            workers,
+        )
 
         if weights is None:
             weights = MutationalWeights.proportional(scan.rna_sequence)
 
         frustration = MutationalFrustration.calculate(scan, weights)
+
         return AnalysisResult(scan, frustration)
 
     def run_configurational(self) -> None: ...

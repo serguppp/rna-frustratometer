@@ -58,7 +58,6 @@ def retain_rna_only(structure: Structure) -> None:
                 info = find_tabulated_residue(residue.name)
 
                 if info.kind != ResidueKind.RNA:
-                    print(f"Removed: {chain.name}:{residue.seqid} ({residue.name})")
                     del chain[index]
 
     structure.remove_empty_chains()

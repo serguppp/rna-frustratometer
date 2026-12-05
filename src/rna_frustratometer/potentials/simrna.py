@@ -1,4 +1,9 @@
+import os
+import subprocess
+from concurrent.futures import ThreadPoolExecutor
+from math import isclose, isfinite
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 from gemmi import Structure
 
@@ -26,8 +31,70 @@ SIMRNA_BEADS = {
 }
 
 
-def score_structure(structure: Structure, engine: Path) -> float:
-    return 0.0
+def score_structure(
+    structure: Structure,
+    engine_dir: Path,
+    work_dir: Path | None = None,
+) -> float:
+    simrna_path = engine_dir.resolve()
+
+    executable = simrna_path / "SimRNA"
+    config = simrna_path / "config_n0.dat"
+    data = simrna_path / "data"
+
+    with TemporaryDirectory(dir=work_dir) as directory:
+        work = Path(directory)
+
+        (work / "data").symlink_to(data, target_is_directory=True)
+
+        structure.write_pdb(str(work / "input.pdb"))
+
+        command = [
+            str(executable),
+            "-p",
+            "input.pdb",
+            "-c",
+            str(config),
+            "-n",
+            "0",
+            "-R",
+            "1",
+            "-o",
+            "score",
+        ]
+
+        subprocess.run(
+            command,
+            cwd=work,
+            env=dict(os.environ, OMP_NUM_THREADS="1"),
+            capture_output=True,
+            text=True,
+            timeout=120,
+            check=True,
+        )
+
+        lines = (work / "score.trafl").read_text().splitlines()
+
+        if len(lines) != 2 or len(lines[0].split()) != 5:
+            raise ValueError("Unexpected SimRNA trajectory format.")
+
+        header = lines[0].split()
+
+        energy_with_restraints = float(header[2])
+        energy = float(header[3])
+
+        if not isfinite(energy):
+            raise ValueError("Invalid SimRNA energy.")
+
+        if not isclose(
+            energy_with_restraints,
+            energy,
+            rel_tol=0.0,
+            abs_tol=1e-5,
+        ):
+            raise ValueError("Unexpected restraint energy.")
+
+        return energy
 
 
 def apply_mutations(input_structure: Structure, mutations: Mutations) -> Structure:
@@ -48,13 +115,22 @@ def apply_mutations(input_structure: Structure, mutations: Mutations) -> Structu
 
 
 def score_mutants(
-    input_structure: Structure, unique_mutations: set[Mutations], engine_dir: Path
+    input_structure: Structure,
+    unique_mutations: set[Mutations],
+    workers: int,
+    engine_dir: Path,
+    work_dir: Path | None = None,
 ) -> dict[Mutations, float | None]:
     mutations_energies: dict[Mutations, float | None] = {}
-    for mutations in unique_mutations:
-        mutant = apply_mutations(input_structure, mutations)
-        mutant_energy = score_structure(mutant, engine_dir)
-        mutations_energies[mutations] = mutant_energy
+    with ThreadPoolExecutor(max_workers=workers) as executor:
+        futures = {}
+        for mutations in unique_mutations:
+            mutant = apply_mutations(input_structure, mutations)
+            future = executor.submit(score_structure, mutant, engine_dir, work_dir)
+            futures[mutations] = future
+
+        for mutations, future in futures.items():
+            mutations_energies[mutations] = future.result()
 
     return mutations_energies
 
@@ -62,6 +138,7 @@ def score_mutants(
 def scan_simrna(
     structure: Structure,
     engine_dir: Path,
+    work_dir: Path | None = None,
     cutoff: float = 9.5,
     model_id: int = 0,
     workers: int = 4,
@@ -77,7 +154,13 @@ def scan_simrna(
     contacts_unique_mutations = get_unique_mutations(contact_mutations)
     contacts_unique_mutations.add(())
 
-    mutations_energies = score_mutants(reference, contacts_unique_mutations, engine_dir)
+    mutations_energies = score_mutants(
+        reference,
+        contacts_unique_mutations,
+        workers,
+        engine_dir,
+        work_dir,
+    )
     native_energy = mutations_energies[()]
     if native_energy is None:
         raise ValueError("Failed to calculate native energy.")
@@ -97,5 +180,6 @@ def scan_simrna(
             "contact_definition": "N1_N9",
             "contact_cutoff_angstrom": cutoff,
             "engine_calls": len(contacts_unique_mutations),
+            "workers": workers,
         },
     )
