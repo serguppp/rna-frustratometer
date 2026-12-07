@@ -3,6 +3,7 @@ import subprocess
 from concurrent.futures import ThreadPoolExecutor
 from math import isclose, isfinite
 from pathlib import Path
+from string import ascii_uppercase
 from tempfile import TemporaryDirectory
 
 from gemmi import Structure
@@ -31,10 +32,71 @@ SIMRNA_BEADS = {
 }
 
 
+def _write_simrna_dbn(
+    structure: Structure,
+    ss_path: Path,
+    dbn_path: Path,
+) -> None:
+    sequences = ["".join(residue.name for residue in chain) for chain in structure[0] if len(chain)]
+    lengths = [len(sequence) for sequence in sequences]
+
+    lines = ss_path.read_text(encoding="utf-8").splitlines()
+    layers = [line.split() for line in lines if line.strip()]
+    if not layers:
+        raise ValueError(f"No secondary structure in {ss_path.name}.")
+
+    brackets = [("(", ")"), ("[", "]"), ("{", "}"), ("<", ">")]
+    brackets.extend((base, base.lower()) for base in ascii_uppercase)
+    if len(layers) > len(brackets):
+        raise ValueError("Too many dot-bracket layers.")
+
+    notation = ["."] * sum(lengths)
+    for level, layer in enumerate(layers):
+        if [len(segment) for segment in layer] != lengths:
+            raise ValueError("SimRNA secondary structure does not match the RNA chains.")
+
+        opening, closing = brackets[level]
+        depth = 0
+
+        for index, symbol in enumerate("".join(layer)):
+            if symbol == ".":
+                continue
+            if symbol not in "()" or notation[index] != ".":
+                raise ValueError("Invalid or overlapping SimRNA dot-bracket pairs.")
+
+            if symbol == "(":
+                notation[index] = opening
+                depth += 1
+            else:
+                notation[index] = closing
+                depth -= 1
+                if depth < 0:
+                    raise ValueError("Unbalanced SimRNA dot-bracket notation.")
+
+        if depth != 0:
+            raise ValueError("Unbalanced SimRNA dot-bracket notation.")
+
+    segments: list[str] = []
+    start = 0
+    for length in lengths:
+        end = start + length
+        segments.append("".join(notation[start:end]))
+        start = end
+
+    sequence_line = "&".join(sequences)
+    notation_line = "&".join(segments)
+    dbn_path.parent.mkdir(parents=True, exist_ok=True)
+    dbn_path.write_text(
+        f">{structure.name} SimRNA\n{sequence_line}\n{notation_line}\n",
+        encoding="utf-8",
+    )
+
+
 def score_structure(
     structure: Structure,
     engine_dir: Path,
     work_dir: Path | None = None,
+    dbn_path: Path | None = None,
 ) -> float:
     simrna_path = engine_dir.resolve()
 
@@ -63,15 +125,22 @@ def score_structure(
             "score",
         ]
 
-        subprocess.run(
+        run = subprocess.run(
             command,
             cwd=work,
             env=dict(os.environ, OMP_NUM_THREADS="1"),
             capture_output=True,
             text=True,
             timeout=120,
-            check=True,
         )
+        if run.returncode:
+            output = "\n".join(
+                stream.strip() for stream in (run.stderr, run.stdout) if stream.strip()
+            )
+            raise RuntimeError(
+                f"SimRNA exited with status {run.returncode}.\n"
+                f"{output or 'SimRNA produced no diagnostic output.'}"
+            )
 
         lines = (work / "score.trafl").read_text().splitlines()
 
@@ -93,6 +162,9 @@ def score_structure(
             abs_tol=1e-5,
         ):
             raise ValueError("Unexpected restraint energy.")
+
+        if dbn_path is not None:
+            _write_simrna_dbn(structure, work / "score-000001.ss_detected", dbn_path)
 
         return energy
 
@@ -120,17 +192,35 @@ def score_mutants(
     workers: int,
     engine_dir: Path,
     work_dir: Path | None = None,
+    dbn_path: Path | None = None,
 ) -> dict[Mutations, float | None]:
-    mutations_energies: dict[Mutations, float | None] = {}
+    try:
+        native_energy = score_structure(input_structure, engine_dir, work_dir, dbn_path)
+    except RuntimeError as error:
+        raise RuntimeError(f"Native structure: {error}") from error
+    mutations_energies: dict[Mutations, float | None] = {(): native_energy}
+    residue_ids = get_residue_ids(input_structure)
     with ThreadPoolExecutor(max_workers=workers) as executor:
         futures = {}
-        for mutations in unique_mutations:
+        for mutations in unique_mutations - {()}:
             mutant = apply_mutations(input_structure, mutations)
-            future = executor.submit(score_structure, mutant, engine_dir, work_dir)
+            future = executor.submit(
+                score_structure,
+                mutant,
+                engine_dir,
+                work_dir,
+            )
             futures[mutations] = future
 
         for mutations, future in futures.items():
-            mutations_energies[mutations] = future.result()
+            try:
+                mutations_energies[mutations] = future.result()
+            except RuntimeError as error:
+                variant = ", ".join(
+                    f"{residue_ids[index][0]}:{residue_ids[index][1]}→{base}"
+                    for index, base in mutations
+                )
+                raise RuntimeError(f"Variant {variant}: {error}") from error
 
     return mutations_energies
 
@@ -139,6 +229,7 @@ def scan_simrna(
     structure: Structure,
     engine_dir: Path,
     work_dir: Path | None = None,
+    dbn_path: Path | None = None,
     cutoff: float = 9.5,
     model_id: int = 0,
     workers: int = 4,
@@ -155,11 +246,7 @@ def scan_simrna(
     contacts_unique_mutations.add(())
 
     mutations_energies = score_mutants(
-        reference,
-        contacts_unique_mutations,
-        workers,
-        engine_dir,
-        work_dir,
+        reference, contacts_unique_mutations, workers, engine_dir, work_dir, dbn_path
     )
     native_energy = mutations_energies[()]
     if native_energy is None:

@@ -13,7 +13,7 @@ from gemmi import (
 RNAGRAINY_URL = "https://rnagrainy.cs.put.poznan.pl"
 
 
-NTP_NAMES = {"ATP", "GTP", "CTP", "UTP"}
+NUCLEOSIDE_PHOSPHATE_NAMES = {"ADP", "ATP", "CDP", "CTP", "GDP", "GTP", "UDP", "UTP"}
 
 
 def complete_terminal_phosphates(structure: Structure) -> Structure:
@@ -27,7 +27,7 @@ def complete_terminal_phosphates(structure: Structure) -> Structure:
                     for r in chain
                     if r.entity_type != EntityType.NonPolymer
                     and (
-                        r.name in NTP_NAMES
+                        r.name in NUCLEOSIDE_PHOSPHATE_NAMES
                         or find_tabulated_residue(r.name).kind == ResidueKind.RNA
                     )
                 ),
@@ -40,7 +40,7 @@ def complete_terminal_phosphates(structure: Structure) -> Structure:
             if residue.find_atom("P", "*") is not None:
                 continue
 
-            if residue.name in NTP_NAMES:
+            if residue.name in NUCLEOSIDE_PHOSPHATE_NAMES:
                 pa = residue.find_atom("PA", "*")
 
                 if pa is not None:

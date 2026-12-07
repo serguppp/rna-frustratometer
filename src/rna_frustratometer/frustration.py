@@ -81,7 +81,7 @@ class MutationalFrustration:
             frustration = cls._score_contact(
                 contact.variant_energies, structure_scan.native_energy, weights
             )
-            frustration_classification = cls._classify(frustration, low_threshold, high_threshold)
+            frustration_classification = cls.classify(frustration, low_threshold, high_threshold)
             contact_frustration = ContactFrustration(
                 contact.residue_i, contact.residue_j, frustration, frustration_classification
             )
@@ -89,7 +89,7 @@ class MutationalFrustration:
         return cls(weights, contact_frustrations, low_threshold, high_threshold)
 
     @staticmethod
-    def _classify(
+    def classify(
         frustration: float | None,
         low_threshold: float,
         high_threshold: float,
