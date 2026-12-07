@@ -11,6 +11,7 @@
     "engine_calls": 5161,
     "workers": 8
   },
+  "classification_thresholds": "-1.0 --- 1.0",
   "weights": {
     "AA": 0.050625,
     "AC": 0.0534375,
@@ -39,7 +40,8 @@
         "X",
         "11"
       ],
-      "frustration": 2.012485512938752
+      "frustration": 2.012485512938752,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -50,7 +52,8 @@
         "X",
         "12"
       ],
-      "frustration": 2.0243260905047187
+      "frustration": 2.0243260905047187,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -61,7 +64,8 @@
         "X",
         "89"
       ],
-      "frustration": 2.4969592819562174
+      "frustration": 2.4969592819562174,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -72,7 +76,8 @@
         "X",
         "12"
       ],
-      "frustration": 1.9075466443185967
+      "frustration": 1.9075466443185967,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -83,7 +88,8 @@
         "X",
         "13"
       ],
-      "frustration": 2.2009740787584664
+      "frustration": 2.2009740787584664,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -94,7 +100,8 @@
         "X",
         "88"
       ],
-      "frustration": 2.28145574888408
+      "frustration": 2.28145574888408,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -105,7 +112,8 @@
         "X",
         "89"
       ],
-      "frustration": 2.183652368527338
+      "frustration": 2.183652368527338,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -116,7 +124,8 @@
         "X",
         "13"
       ],
-      "frustration": 2.18163758858316
+      "frustration": 2.18163758858316,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -127,7 +136,8 @@
         "X",
         "14"
       ],
-      "frustration": 2.293308608502541
+      "frustration": 2.293308608502541,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -138,7 +148,8 @@
         "X",
         "87"
       ],
-      "frustration": 1.6662118360723142
+      "frustration": 1.6662118360723142,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -149,7 +160,8 @@
         "X",
         "88"
       ],
-      "frustration": 2.0754093918627365
+      "frustration": 2.0754093918627365,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -160,7 +172,8 @@
         "X",
         "89"
       ],
-      "frustration": 2.1407335409454324
+      "frustration": 2.1407335409454324,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -171,7 +184,8 @@
         "X",
         "14"
       ],
-      "frustration": 2.599648479871073
+      "frustration": 2.599648479871073,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -182,7 +196,8 @@
         "X",
         "15"
       ],
-      "frustration": 2.4558229796015927
+      "frustration": 2.4558229796015927,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -193,7 +208,8 @@
         "X",
         "86"
       ],
-      "frustration": 2.659252819543079
+      "frustration": 2.659252819543079,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -204,7 +220,8 @@
         "X",
         "87"
       ],
-      "frustration": 2.4947971891918646
+      "frustration": 2.4947971891918646,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -215,7 +232,8 @@
         "X",
         "88"
       ],
-      "frustration": 2.266729476730724
+      "frustration": 2.266729476730724,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -226,7 +244,8 @@
         "X",
         "15"
       ],
-      "frustration": 2.5346628174625696
+      "frustration": 2.5346628174625696,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -237,7 +256,8 @@
         "X",
         "16"
       ],
-      "frustration": 2.2667773616985083
+      "frustration": 2.2667773616985083,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -248,7 +268,8 @@
         "X",
         "85"
       ],
-      "frustration": 2.101303801509682
+      "frustration": 2.101303801509682,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -259,7 +280,8 @@
         "X",
         "86"
       ],
-      "frustration": 2.3388417909532158
+      "frustration": 2.3388417909532158,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -270,7 +292,8 @@
         "X",
         "87"
       ],
-      "frustration": 2.4984379907760417
+      "frustration": 2.4984379907760417,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -281,7 +304,8 @@
         "X",
         "16"
       ],
-      "frustration": 2.161030375286349
+      "frustration": 2.161030375286349,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -292,7 +316,8 @@
         "X",
         "51"
       ],
-      "frustration": 2.7171207648462645
+      "frustration": 2.7171207648462645,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -303,7 +328,8 @@
         "X",
         "85"
       ],
-      "frustration": 2.262307608809275
+      "frustration": 2.262307608809275,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -314,7 +340,8 @@
         "X",
         "86"
       ],
-      "frustration": 2.1649095892044867
+      "frustration": 2.1649095892044867,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -325,7 +352,8 @@
         "X",
         "17"
       ],
-      "frustration": 2.072685125271124
+      "frustration": 2.072685125271124,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -336,7 +364,8 @@
         "X",
         "50"
       ],
-      "frustration": 2.4288730766326108
+      "frustration": 2.4288730766326108,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -347,7 +376,8 @@
         "X",
         "51"
       ],
-      "frustration": 2.075511707559252
+      "frustration": 2.075511707559252,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -358,7 +388,8 @@
         "X",
         "84"
       ],
-      "frustration": 2.079139733422434
+      "frustration": 2.079139733422434,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -369,7 +400,8 @@
         "X",
         "85"
       ],
-      "frustration": 1.988148731476858
+      "frustration": 1.988148731476858,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -380,7 +412,8 @@
         "X",
         "18"
       ],
-      "frustration": 2.069245888894202
+      "frustration": 2.069245888894202,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -391,7 +424,8 @@
         "X",
         "49"
       ],
-      "frustration": 2.398769344222697
+      "frustration": 2.398769344222697,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -402,7 +436,8 @@
         "X",
         "50"
       ],
-      "frustration": 2.132952640753955
+      "frustration": 2.132952640753955,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -413,7 +448,8 @@
         "X",
         "51"
       ],
-      "frustration": 2.0041361710930405
+      "frustration": 2.0041361710930405,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -424,7 +460,8 @@
         "X",
         "56"
       ],
-      "frustration": 2.128786557049338
+      "frustration": 2.128786557049338,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -435,7 +472,8 @@
         "X",
         "84"
       ],
-      "frustration": 1.910106055698142
+      "frustration": 1.910106055698142,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -446,7 +484,8 @@
         "X",
         "19"
       ],
-      "frustration": 1.317066277335054
+      "frustration": 1.317066277335054,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -457,7 +496,8 @@
         "X",
         "20"
       ],
-      "frustration": 2.1455651441533528
+      "frustration": 2.1455651441533528,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -468,7 +508,8 @@
         "X",
         "48"
       ],
-      "frustration": 2.40659219139907
+      "frustration": 2.40659219139907,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -479,7 +520,8 @@
         "X",
         "49"
       ],
-      "frustration": 2.239968357547774
+      "frustration": 2.239968357547774,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -490,7 +532,8 @@
         "X",
         "50"
       ],
-      "frustration": 2.118597698408969
+      "frustration": 2.118597698408969,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -501,7 +544,8 @@
         "X",
         "56"
       ],
-      "frustration": 2.1150849091206725
+      "frustration": 2.1150849091206725,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -512,7 +556,8 @@
         "X",
         "57"
       ],
-      "frustration": 2.2037993758193752
+      "frustration": 2.2037993758193752,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -523,7 +568,8 @@
         "X",
         "84"
       ],
-      "frustration": 2.0075910614005763
+      "frustration": 2.0075910614005763,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -534,7 +580,8 @@
         "X",
         "20"
       ],
-      "frustration": 1.5426953505820389
+      "frustration": 1.5426953505820389,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -545,7 +592,8 @@
         "X",
         "42"
       ],
-      "frustration": -1.3110502054084647
+      "frustration": -1.3110502054084647,
+      "classification": "highly_frustrated"
     },
     {
       "residue_i": [
@@ -556,7 +604,8 @@
         "X",
         "43"
       ],
-      "frustration": 1.049668562328813
+      "frustration": 1.049668562328813,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -567,7 +616,8 @@
         "X",
         "44"
       ],
-      "frustration": -0.717336188504008
+      "frustration": -0.717336188504008,
+      "classification": "neutral"
     },
     {
       "residue_i": [
@@ -578,7 +628,8 @@
         "X",
         "48"
       ],
-      "frustration": 1.5292325958328232
+      "frustration": 1.5292325958328232,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -589,7 +640,8 @@
         "X",
         "49"
       ],
-      "frustration": 1.5398628888741608
+      "frustration": 1.5398628888741608,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -600,7 +652,8 @@
         "X",
         "57"
       ],
-      "frustration": 1.5990000718378194
+      "frustration": 1.5990000718378194,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -611,7 +664,8 @@
         "X",
         "21"
       ],
-      "frustration": 2.304913231304774
+      "frustration": 2.304913231304774,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -622,7 +676,8 @@
         "X",
         "42"
       ],
-      "frustration": 1.3677903007025918
+      "frustration": 1.3677903007025918,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -633,7 +688,8 @@
         "X",
         "43"
       ],
-      "frustration": 2.208045077450975
+      "frustration": 2.208045077450975,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -644,7 +700,8 @@
         "X",
         "44"
       ],
-      "frustration": 1.7252720835104018
+      "frustration": 1.7252720835104018,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -655,7 +712,8 @@
         "X",
         "45"
       ],
-      "frustration": 2.4395765922824277
+      "frustration": 2.4395765922824277,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -666,7 +724,8 @@
         "X",
         "22"
       ],
-      "frustration": 2.21775209563866
+      "frustration": 2.21775209563866,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -677,7 +736,8 @@
         "X",
         "38"
       ],
-      "frustration": 2.3128858082282697
+      "frustration": 2.3128858082282697,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -688,7 +748,8 @@
         "X",
         "39"
       ],
-      "frustration": 2.2489703763624704
+      "frustration": 2.2489703763624704,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -699,7 +760,8 @@
         "X",
         "43"
       ],
-      "frustration": 1.8674856428590005
+      "frustration": 1.8674856428590005,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -710,7 +772,8 @@
         "X",
         "71"
       ],
-      "frustration": 1.5350277193636244
+      "frustration": 1.5350277193636244,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -721,7 +784,8 @@
         "X",
         "72"
       ],
-      "frustration": 1.6178919887050693
+      "frustration": 1.6178919887050693,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -732,7 +796,8 @@
         "X",
         "23"
       ],
-      "frustration": 2.3843039600352722
+      "frustration": 2.3843039600352722,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -743,7 +808,8 @@
         "X",
         "37"
       ],
-      "frustration": 2.3552302162987315
+      "frustration": 2.3552302162987315,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -754,7 +820,8 @@
         "X",
         "38"
       ],
-      "frustration": 2.1605019468551028
+      "frustration": 2.1605019468551028,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -765,7 +832,8 @@
         "X",
         "39"
       ],
-      "frustration": 2.2087486321217042
+      "frustration": 2.2087486321217042,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -776,7 +844,8 @@
         "X",
         "43"
       ],
-      "frustration": 2.0239048784408773
+      "frustration": 2.0239048784408773,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -787,7 +856,8 @@
         "X",
         "70"
       ],
-      "frustration": 2.1204728596969735
+      "frustration": 2.1204728596969735,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -798,7 +868,8 @@
         "X",
         "71"
       ],
-      "frustration": 1.636529099108501
+      "frustration": 1.636529099108501,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -809,7 +880,8 @@
         "X",
         "72"
       ],
-      "frustration": 1.6960404355277894
+      "frustration": 1.6960404355277894,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -820,7 +892,8 @@
         "X",
         "24"
       ],
-      "frustration": 1.589916042469395
+      "frustration": 1.589916042469395,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -831,7 +904,8 @@
         "X",
         "25"
       ],
-      "frustration": 2.413879411424716
+      "frustration": 2.413879411424716,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -842,7 +916,8 @@
         "X",
         "36"
       ],
-      "frustration": 2.722414851789093
+      "frustration": 2.722414851789093,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -853,7 +928,8 @@
         "X",
         "37"
       ],
-      "frustration": 2.2181080964309783
+      "frustration": 2.2181080964309783,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -864,7 +940,8 @@
         "X",
         "38"
       ],
-      "frustration": 2.2868115871711856
+      "frustration": 2.2868115871711856,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -875,7 +952,8 @@
         "X",
         "69"
       ],
-      "frustration": 2.2627718041157996
+      "frustration": 2.2627718041157996,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -886,7 +964,8 @@
         "X",
         "70"
       ],
-      "frustration": 2.16013537543266
+      "frustration": 2.16013537543266,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -897,7 +976,8 @@
         "X",
         "71"
       ],
-      "frustration": 1.7208442552184107
+      "frustration": 1.7208442552184107,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -908,7 +988,8 @@
         "X",
         "25"
       ],
-      "frustration": 1.6834061751051033
+      "frustration": 1.6834061751051033,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -919,7 +1000,8 @@
         "X",
         "37"
       ],
-      "frustration": 1.423108843112843
+      "frustration": 1.423108843112843,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -930,7 +1012,8 @@
         "X",
         "69"
       ],
-      "frustration": 1.5286132503226337
+      "frustration": 1.5286132503226337,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -941,7 +1024,8 @@
         "X",
         "70"
       ],
-      "frustration": 1.4164689637789085
+      "frustration": 1.4164689637789085,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -952,7 +1036,8 @@
         "X",
         "26"
       ],
-      "frustration": 2.4922022877028343
+      "frustration": 2.4922022877028343,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -963,7 +1048,8 @@
         "X",
         "35"
       ],
-      "frustration": 1.738750456502542
+      "frustration": 1.738750456502542,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -974,7 +1060,8 @@
         "X",
         "36"
       ],
-      "frustration": 2.251762558701853
+      "frustration": 2.251762558701853,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -985,7 +1072,8 @@
         "X",
         "37"
       ],
-      "frustration": 2.085073826565816
+      "frustration": 2.085073826565816,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -996,7 +1084,8 @@
         "X",
         "27"
       ],
-      "frustration": 2.426586446561391
+      "frustration": 2.426586446561391,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1007,7 +1096,8 @@
         "X",
         "28"
       ],
-      "frustration": 1.9784232101908983
+      "frustration": 1.9784232101908983,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1018,7 +1108,8 @@
         "X",
         "34"
       ],
-      "frustration": 1.4183744670557314
+      "frustration": 1.4183744670557314,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1029,7 +1120,8 @@
         "X",
         "35"
       ],
-      "frustration": 2.1351049001587223
+      "frustration": 2.1351049001587223,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1040,7 +1132,8 @@
         "X",
         "36"
       ],
-      "frustration": 2.179929746470891
+      "frustration": 2.179929746470891,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1051,7 +1144,8 @@
         "X",
         "28"
       ],
-      "frustration": 2.0050638174060116
+      "frustration": 2.0050638174060116,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1062,7 +1156,8 @@
         "X",
         "33"
       ],
-      "frustration": 2.768883974289936
+      "frustration": 2.768883974289936,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1073,7 +1168,8 @@
         "X",
         "34"
       ],
-      "frustration": 2.2052834222262425
+      "frustration": 2.2052834222262425,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1084,7 +1180,8 @@
         "X",
         "35"
       ],
-      "frustration": 2.2076403893683096
+      "frustration": 2.2076403893683096,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1095,7 +1192,8 @@
         "X",
         "29"
       ],
-      "frustration": 1.7782934466115172
+      "frustration": 1.7782934466115172,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1106,7 +1204,8 @@
         "X",
         "30"
       ],
-      "frustration": 2.0369399449714143
+      "frustration": 2.0369399449714143,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1117,7 +1216,8 @@
         "X",
         "31"
       ],
-      "frustration": 1.6430028597003739
+      "frustration": 1.6430028597003739,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1128,7 +1228,8 @@
         "X",
         "32"
       ],
-      "frustration": 1.6535381453737454
+      "frustration": 1.6535381453737454,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1139,7 +1240,8 @@
         "X",
         "33"
       ],
-      "frustration": 1.8327058659516149
+      "frustration": 1.8327058659516149,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1150,7 +1252,8 @@
         "X",
         "30"
       ],
-      "frustration": 2.1978486683917744
+      "frustration": 2.1978486683917744,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1161,7 +1264,8 @@
         "X",
         "31"
       ],
-      "frustration": 1.7586609261820587
+      "frustration": 1.7586609261820587,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1172,7 +1276,8 @@
         "Y",
         "30"
       ],
-      "frustration": 2.642857687008759
+      "frustration": 2.642857687008759,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1183,7 +1288,8 @@
         "Y",
         "31"
       ],
-      "frustration": 1.724584520024305
+      "frustration": 1.724584520024305,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1194,7 +1300,8 @@
         "Y",
         "32"
       ],
-      "frustration": 1.5759568340169354
+      "frustration": 1.5759568340169354,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1205,7 +1312,8 @@
         "X",
         "31"
       ],
-      "frustration": 2.0266568891929015
+      "frustration": 2.0266568891929015,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1216,7 +1324,8 @@
         "X",
         "32"
       ],
-      "frustration": 1.8592608738234346
+      "frustration": 1.8592608738234346,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1227,7 +1336,8 @@
         "Y",
         "29"
       ],
-      "frustration": 2.8092698032376537
+      "frustration": 2.8092698032376537,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1238,7 +1348,8 @@
         "Y",
         "30"
       ],
-      "frustration": 2.2937703882609557
+      "frustration": 2.2937703882609557,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1249,7 +1360,8 @@
         "Y",
         "31"
       ],
-      "frustration": 1.9540880082690342
+      "frustration": 1.9540880082690342,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1260,7 +1372,8 @@
         "X",
         "32"
       ],
-      "frustration": 1.211298811745982
+      "frustration": 1.211298811745982,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1271,7 +1384,8 @@
         "X",
         "33"
       ],
-      "frustration": 1.7657774293016777
+      "frustration": 1.7657774293016777,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1282,7 +1396,8 @@
         "Y",
         "29"
       ],
-      "frustration": 1.739977638952219
+      "frustration": 1.739977638952219,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1293,7 +1408,8 @@
         "Y",
         "30"
       ],
-      "frustration": 1.8971689111664793
+      "frustration": 1.8971689111664793,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1304,7 +1420,8 @@
         "X",
         "33"
       ],
-      "frustration": 1.6372282662216378
+      "frustration": 1.6372282662216378,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1315,7 +1432,8 @@
         "X",
         "34"
       ],
-      "frustration": 1.477200516708925
+      "frustration": 1.477200516708925,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1326,7 +1444,8 @@
         "Y",
         "29"
       ],
-      "frustration": 1.6327609880964333
+      "frustration": 1.6327609880964333,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1337,7 +1456,8 @@
         "X",
         "34"
       ],
-      "frustration": 1.9669946578761068
+      "frustration": 1.9669946578761068,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1348,7 +1468,8 @@
         "X",
         "35"
       ],
-      "frustration": 2.0356429159204517
+      "frustration": 2.0356429159204517,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1359,7 +1480,8 @@
         "X",
         "35"
       ],
-      "frustration": 1.8542408187701749
+      "frustration": 1.8542408187701749,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1370,7 +1492,8 @@
         "X",
         "36"
       ],
-      "frustration": 1.9537323421447998
+      "frustration": 1.9537323421447998,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1381,7 +1504,8 @@
         "X",
         "36"
       ],
-      "frustration": 2.031129870118027
+      "frustration": 2.031129870118027,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1392,7 +1516,8 @@
         "X",
         "37"
       ],
-      "frustration": 1.9755414334373718
+      "frustration": 1.9755414334373718,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1403,7 +1528,8 @@
         "X",
         "37"
       ],
-      "frustration": 2.078828026601353
+      "frustration": 2.078828026601353,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1414,7 +1540,8 @@
         "X",
         "38"
       ],
-      "frustration": 1.9849545771276482
+      "frustration": 1.9849545771276482,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1425,7 +1552,8 @@
         "X",
         "39"
       ],
-      "frustration": 2.3512562876503353
+      "frustration": 2.3512562876503353,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1436,7 +1564,8 @@
         "X",
         "40"
       ],
-      "frustration": 1.5577126353553552
+      "frustration": 1.5577126353553552,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1447,7 +1576,8 @@
         "X",
         "43"
       ],
-      "frustration": 2.142232504573822
+      "frustration": 2.142232504573822,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1458,7 +1588,8 @@
         "X",
         "69"
       ],
-      "frustration": 2.1541660518602606
+      "frustration": 2.1541660518602606,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1469,7 +1600,8 @@
         "X",
         "70"
       ],
-      "frustration": 2.1801791167143993
+      "frustration": 2.1801791167143993,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1480,7 +1612,8 @@
         "X",
         "71"
       ],
-      "frustration": 1.6116596294144692
+      "frustration": 1.6116596294144692,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1491,7 +1624,8 @@
         "X",
         "40"
       ],
-      "frustration": 1.6722252735524437
+      "frustration": 1.6722252735524437,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1502,7 +1636,8 @@
         "X",
         "43"
       ],
-      "frustration": 1.9255823201224196
+      "frustration": 1.9255823201224196,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1513,7 +1648,8 @@
         "X",
         "71"
       ],
-      "frustration": 1.6698216726801336
+      "frustration": 1.6698216726801336,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1524,7 +1660,8 @@
         "X",
         "73"
       ],
-      "frustration": 2.3103916133477567
+      "frustration": 2.3103916133477567,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1535,7 +1672,8 @@
         "X",
         "41"
       ],
-      "frustration": 1.285658831734006
+      "frustration": 1.285658831734006,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1546,7 +1684,8 @@
         "X",
         "42"
       ],
-      "frustration": -1.1500045662726552
+      "frustration": -1.1500045662726552,
+      "classification": "highly_frustrated"
     },
     {
       "residue_i": [
@@ -1557,7 +1696,8 @@
         "X",
         "43"
       ],
-      "frustration": 1.1891174186445237
+      "frustration": 1.1891174186445237,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1568,7 +1708,8 @@
         "X",
         "42"
       ],
-      "frustration": -0.13938699259272022
+      "frustration": -0.13938699259272022,
+      "classification": "neutral"
     },
     {
       "residue_i": [
@@ -1579,7 +1720,8 @@
         "X",
         "48"
       ],
-      "frustration": 1.9637710888499644
+      "frustration": 1.9637710888499644,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1590,7 +1732,8 @@
         "X",
         "49"
       ],
-      "frustration": 1.870282751518082
+      "frustration": 1.870282751518082,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1601,7 +1744,8 @@
         "X",
         "55"
       ],
-      "frustration": 1.3873612923191954
+      "frustration": 1.3873612923191954,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1612,7 +1756,8 @@
         "X",
         "43"
       ],
-      "frustration": 0.8114126026444243
+      "frustration": 0.8114126026444243,
+      "classification": "neutral"
     },
     {
       "residue_i": [
@@ -1623,7 +1768,8 @@
         "X",
         "47"
       ],
-      "frustration": 0.5690990408990656
+      "frustration": 0.5690990408990656,
+      "classification": "neutral"
     },
     {
       "residue_i": [
@@ -1634,7 +1780,8 @@
         "X",
         "48"
       ],
-      "frustration": 1.2904755939904575
+      "frustration": 1.2904755939904575,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1645,7 +1792,8 @@
         "X",
         "49"
       ],
-      "frustration": 1.375236206730236
+      "frustration": 1.375236206730236,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1656,7 +1804,8 @@
         "X",
         "44"
       ],
-      "frustration": 1.185030541750118
+      "frustration": 1.185030541750118,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1667,7 +1816,8 @@
         "X",
         "45"
       ],
-      "frustration": 1.6836053295274875
+      "frustration": 1.6836053295274875,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1678,7 +1828,8 @@
         "X",
         "46"
       ],
-      "frustration": -0.516148906605284
+      "frustration": -0.516148906605284,
+      "classification": "neutral"
     },
     {
       "residue_i": [
@@ -1689,7 +1840,8 @@
         "X",
         "47"
       ],
-      "frustration": 1.4121312219631066
+      "frustration": 1.4121312219631066,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1700,7 +1852,8 @@
         "X",
         "46"
       ],
-      "frustration": 1.7848545034744874
+      "frustration": 1.7848545034744874,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1711,7 +1864,8 @@
         "X",
         "47"
       ],
-      "frustration": 2.3050942247497392
+      "frustration": 2.3050942247497392,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1722,7 +1876,8 @@
         "X",
         "48"
       ],
-      "frustration": 2.4936928716901057
+      "frustration": 2.4936928716901057,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1733,7 +1888,8 @@
         "X",
         "47"
       ],
-      "frustration": 1.731635724179603
+      "frustration": 1.731635724179603,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1744,7 +1900,8 @@
         "X",
         "48"
       ],
-      "frustration": 1.7422074913137244
+      "frustration": 1.7422074913137244,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1755,7 +1912,8 @@
         "X",
         "48"
       ],
-      "frustration": 2.14131713250715
+      "frustration": 2.14131713250715,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1766,7 +1924,8 @@
         "X",
         "49"
       ],
-      "frustration": 2.1125125551171267
+      "frustration": 2.1125125551171267,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1777,7 +1936,8 @@
         "X",
         "49"
       ],
-      "frustration": 2.423343738153127
+      "frustration": 2.423343738153127,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1788,7 +1948,8 @@
         "X",
         "50"
       ],
-      "frustration": 2.2203719057423745
+      "frustration": 2.2203719057423745,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1799,7 +1960,8 @@
         "X",
         "50"
       ],
-      "frustration": 2.3346985745913913
+      "frustration": 2.3346985745913913,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1810,7 +1972,8 @@
         "X",
         "56"
       ],
-      "frustration": 2.4361555693342622
+      "frustration": 2.4361555693342622,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1821,7 +1984,8 @@
         "X",
         "51"
       ],
-      "frustration": 2.1693611293048165
+      "frustration": 2.1693611293048165,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1832,7 +1996,8 @@
         "X",
         "55"
       ],
-      "frustration": 1.5602029270188251
+      "frustration": 1.5602029270188251,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1843,7 +2008,8 @@
         "X",
         "56"
       ],
-      "frustration": 2.2390579825696983
+      "frustration": 2.2390579825696983,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1854,7 +2020,8 @@
         "X",
         "84"
       ],
-      "frustration": 2.238886393987145
+      "frustration": 2.238886393987145,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1865,7 +2032,8 @@
         "X",
         "52"
       ],
-      "frustration": 1.3535249726366072
+      "frustration": 1.3535249726366072,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1876,7 +2044,8 @@
         "X",
         "53"
       ],
-      "frustration": 1.6147247997078593
+      "frustration": 1.6147247997078593,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1887,7 +2056,8 @@
         "X",
         "56"
       ],
-      "frustration": 2.1892476452783733
+      "frustration": 2.1892476452783733,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1898,7 +2068,8 @@
         "X",
         "84"
       ],
-      "frustration": 2.0817438924394573
+      "frustration": 2.0817438924394573,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1909,7 +2080,8 @@
         "X",
         "85"
       ],
-      "frustration": 1.9957245817298663
+      "frustration": 1.9957245817298663,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1920,7 +2092,8 @@
         "X",
         "53"
       ],
-      "frustration": 0.823172339695899
+      "frustration": 0.823172339695899,
+      "classification": "neutral"
     },
     {
       "residue_i": [
@@ -1931,7 +2104,8 @@
         "X",
         "83"
       ],
-      "frustration": 1.1727342566628765
+      "frustration": 1.1727342566628765,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1942,7 +2116,8 @@
         "X",
         "84"
       ],
-      "frustration": 1.5630592827664735
+      "frustration": 1.5630592827664735,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1953,7 +2128,8 @@
         "X",
         "85"
       ],
-      "frustration": 1.302904281939262
+      "frustration": 1.302904281939262,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1964,7 +2140,8 @@
         "X",
         "56"
       ],
-      "frustration": 2.0528804466295325
+      "frustration": 2.0528804466295325,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1975,7 +2152,8 @@
         "X",
         "83"
       ],
-      "frustration": 1.5834224229717677
+      "frustration": 1.5834224229717677,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1986,7 +2164,8 @@
         "X",
         "84"
       ],
-      "frustration": 2.1372145358340084
+      "frustration": 2.1372145358340084,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -1997,7 +2176,8 @@
         "X",
         "79"
       ],
-      "frustration": -0.6368126954719716
+      "frustration": -0.6368126954719716,
+      "classification": "neutral"
     },
     {
       "residue_i": [
@@ -2008,7 +2188,8 @@
         "X",
         "56"
       ],
-      "frustration": 1.8213115311602632
+      "frustration": 1.8213115311602632,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2019,7 +2200,8 @@
         "X",
         "57"
       ],
-      "frustration": 2.500963528315646
+      "frustration": 2.500963528315646,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2030,7 +2212,8 @@
         "X",
         "58"
       ],
-      "frustration": 2.3041098011079275
+      "frustration": 2.3041098011079275,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2041,7 +2224,8 @@
         "X",
         "83"
       ],
-      "frustration": 2.675501469385756
+      "frustration": 2.675501469385756,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2052,7 +2236,8 @@
         "X",
         "84"
       ],
-      "frustration": 2.488580367307249
+      "frustration": 2.488580367307249,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2063,7 +2248,8 @@
         "X",
         "58"
       ],
-      "frustration": 2.4655403334981347
+      "frustration": 2.4655403334981347,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2074,7 +2260,8 @@
         "X",
         "82"
       ],
-      "frustration": 2.433489116033559
+      "frustration": 2.433489116033559,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2085,7 +2272,8 @@
         "X",
         "83"
       ],
-      "frustration": 2.2969635444954926
+      "frustration": 2.2969635444954926,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2096,7 +2284,8 @@
         "X",
         "84"
       ],
-      "frustration": 2.4035717171982043
+      "frustration": 2.4035717171982043,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2107,7 +2296,8 @@
         "X",
         "59"
       ],
-      "frustration": 2.3394818055882687
+      "frustration": 2.3394818055882687,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2118,7 +2308,8 @@
         "X",
         "60"
       ],
-      "frustration": 1.4752999305351306
+      "frustration": 1.4752999305351306,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2129,7 +2320,8 @@
         "X",
         "81"
       ],
-      "frustration": 2.511374160523972
+      "frustration": 2.511374160523972,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2140,7 +2332,8 @@
         "X",
         "82"
       ],
-      "frustration": 2.251727364486539
+      "frustration": 2.251727364486539,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2151,7 +2344,8 @@
         "X",
         "83"
       ],
-      "frustration": 2.084514429375165
+      "frustration": 2.084514429375165,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2162,7 +2356,8 @@
         "X",
         "60"
       ],
-      "frustration": 1.3334858693573002
+      "frustration": 1.3334858693573002,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2173,7 +2368,8 @@
         "X",
         "61"
       ],
-      "frustration": 2.048589152584461
+      "frustration": 2.048589152584461,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2184,7 +2380,8 @@
         "X",
         "80"
       ],
-      "frustration": 1.6759176413267252
+      "frustration": 1.6759176413267252,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2195,7 +2392,8 @@
         "X",
         "81"
       ],
-      "frustration": 2.221601775161323
+      "frustration": 2.221601775161323,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2206,7 +2404,8 @@
         "X",
         "82"
       ],
-      "frustration": 2.0273975820555683
+      "frustration": 2.0273975820555683,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2217,7 +2416,8 @@
         "X",
         "61"
       ],
-      "frustration": 0.7075436694734961
+      "frustration": 0.7075436694734961,
+      "classification": "neutral"
     },
     {
       "residue_i": [
@@ -2228,7 +2428,8 @@
         "X",
         "63"
       ],
-      "frustration": 1.4455957144500646
+      "frustration": 1.4455957144500646,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2239,7 +2440,8 @@
         "X",
         "77"
       ],
-      "frustration": -1.2087757624432756
+      "frustration": -1.2087757624432756,
+      "classification": "highly_frustrated"
     },
     {
       "residue_i": [
@@ -2250,7 +2452,8 @@
         "X",
         "80"
       ],
-      "frustration": 1.005189480210198
+      "frustration": 1.005189480210198,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2261,7 +2464,8 @@
         "X",
         "81"
       ],
-      "frustration": 1.2628699643539267
+      "frustration": 1.2628699643539267,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2272,7 +2476,8 @@
         "X",
         "62"
       ],
-      "frustration": 1.5476160894523219
+      "frustration": 1.5476160894523219,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2283,7 +2488,8 @@
         "X",
         "63"
       ],
-      "frustration": 2.223192955229718
+      "frustration": 2.223192955229718,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2294,7 +2500,8 @@
         "X",
         "64"
       ],
-      "frustration": 1.9998691184699124
+      "frustration": 1.9998691184699124,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2305,7 +2512,8 @@
         "X",
         "77"
       ],
-      "frustration": 0.8189767474513431
+      "frustration": 0.8189767474513431,
+      "classification": "neutral"
     },
     {
       "residue_i": [
@@ -2316,7 +2524,8 @@
         "X",
         "64"
       ],
-      "frustration": 2.476467385353544
+      "frustration": 2.476467385353544,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2327,7 +2536,8 @@
         "X",
         "76"
       ],
-      "frustration": 2.348122221838568
+      "frustration": 2.348122221838568,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2338,7 +2548,8 @@
         "X",
         "77"
       ],
-      "frustration": 1.3874046301218586
+      "frustration": 1.3874046301218586,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2349,7 +2560,8 @@
         "X",
         "65"
       ],
-      "frustration": 2.2247357369814496
+      "frustration": 2.2247357369814496,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2360,7 +2572,8 @@
         "X",
         "66"
       ],
-      "frustration": 2.110114984316655
+      "frustration": 2.110114984316655,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2371,7 +2584,8 @@
         "X",
         "75"
       ],
-      "frustration": 1.676179262484839
+      "frustration": 1.676179262484839,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2382,7 +2596,8 @@
         "X",
         "76"
       ],
-      "frustration": 2.1317025327649444
+      "frustration": 2.1317025327649444,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2393,7 +2608,8 @@
         "X",
         "77"
       ],
-      "frustration": 1.376996014862794
+      "frustration": 1.376996014862794,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2404,7 +2620,8 @@
         "X",
         "66"
       ],
-      "frustration": 2.0734634859847803
+      "frustration": 2.0734634859847803,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2415,7 +2632,8 @@
         "X",
         "67"
       ],
-      "frustration": 1.437224561534654
+      "frustration": 1.437224561534654,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2426,7 +2644,8 @@
         "X",
         "74"
       ],
-      "frustration": 2.836171497079534
+      "frustration": 2.836171497079534,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2437,7 +2656,8 @@
         "X",
         "75"
       ],
-      "frustration": 1.9555310486318247
+      "frustration": 1.9555310486318247,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2448,7 +2668,8 @@
         "X",
         "76"
       ],
-      "frustration": 2.020131073771701
+      "frustration": 2.020131073771701,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2459,7 +2680,8 @@
         "X",
         "67"
       ],
-      "frustration": 1.4235148236371642
+      "frustration": 1.4235148236371642,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2470,7 +2692,8 @@
         "X",
         "68"
       ],
-      "frustration": 1.8175972738265616
+      "frustration": 1.8175972738265616,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2481,7 +2704,8 @@
         "X",
         "73"
       ],
-      "frustration": 2.406151419848462
+      "frustration": 2.406151419848462,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2492,7 +2716,8 @@
         "X",
         "74"
       ],
-      "frustration": 2.2555852408354613
+      "frustration": 2.2555852408354613,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2503,7 +2728,8 @@
         "X",
         "75"
       ],
-      "frustration": 1.896444772041338
+      "frustration": 1.896444772041338,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2514,7 +2740,8 @@
         "X",
         "68"
       ],
-      "frustration": 1.2857980557692739
+      "frustration": 1.2857980557692739,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2525,7 +2752,8 @@
         "X",
         "73"
       ],
-      "frustration": 1.6618776255661922
+      "frustration": 1.6618776255661922,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2536,7 +2764,8 @@
         "X",
         "74"
       ],
-      "frustration": 1.6652215282971323
+      "frustration": 1.6652215282971323,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2547,7 +2776,8 @@
         "X",
         "69"
       ],
-      "frustration": 2.3492584915007932
+      "frustration": 2.3492584915007932,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2558,7 +2788,8 @@
         "X",
         "70"
       ],
-      "frustration": 2.918864999365905
+      "frustration": 2.918864999365905,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2569,7 +2800,8 @@
         "X",
         "71"
       ],
-      "frustration": 1.613092420904784
+      "frustration": 1.613092420904784,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2580,7 +2812,8 @@
         "X",
         "73"
       ],
-      "frustration": 2.2291791789815503
+      "frustration": 2.2291791789815503,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2591,7 +2824,8 @@
         "X",
         "70"
       ],
-      "frustration": 2.2913101079676266
+      "frustration": 2.2913101079676266,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2602,7 +2836,8 @@
         "X",
         "71"
       ],
-      "frustration": 1.571621684680665
+      "frustration": 1.571621684680665,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2613,7 +2848,8 @@
         "X",
         "71"
       ],
-      "frustration": 1.7423916230613714
+      "frustration": 1.7423916230613714,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2624,7 +2860,8 @@
         "X",
         "73"
       ],
-      "frustration": 2.1816580288744882
+      "frustration": 2.1816580288744882,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2635,7 +2872,8 @@
         "X",
         "72"
       ],
-      "frustration": 0.7876165444848904
+      "frustration": 0.7876165444848904,
+      "classification": "neutral"
     },
     {
       "residue_i": [
@@ -2646,7 +2884,8 @@
         "X",
         "73"
       ],
-      "frustration": 1.7428215103163092
+      "frustration": 1.7428215103163092,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2657,7 +2896,8 @@
         "X",
         "73"
       ],
-      "frustration": 1.8051677023517807
+      "frustration": 1.8051677023517807,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2668,7 +2908,8 @@
         "X",
         "74"
       ],
-      "frustration": 2.556218259499601
+      "frustration": 2.556218259499601,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2679,7 +2920,8 @@
         "X",
         "75"
       ],
-      "frustration": 2.219571494042345
+      "frustration": 2.219571494042345,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2690,7 +2932,8 @@
         "X",
         "75"
       ],
-      "frustration": 2.3231733678121085
+      "frustration": 2.3231733678121085,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2701,7 +2944,8 @@
         "X",
         "76"
       ],
-      "frustration": 2.190743535933226
+      "frustration": 2.190743535933226,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2712,7 +2956,8 @@
         "X",
         "76"
       ],
-      "frustration": 1.887006495479383
+      "frustration": 1.887006495479383,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2723,7 +2968,8 @@
         "X",
         "77"
       ],
-      "frustration": 1.027299220608575
+      "frustration": 1.027299220608575,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2734,7 +2980,8 @@
         "X",
         "77"
       ],
-      "frustration": 1.1643414083597918
+      "frustration": 1.1643414083597918,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2745,7 +2992,8 @@
         "X",
         "78"
       ],
-      "frustration": 1.2555794539135152
+      "frustration": 1.2555794539135152,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2756,7 +3004,8 @@
         "X",
         "78"
       ],
-      "frustration": -1.2637060351178562
+      "frustration": -1.2637060351178562,
+      "classification": "highly_frustrated"
     },
     {
       "residue_i": [
@@ -2767,7 +3016,8 @@
         "X",
         "80"
       ],
-      "frustration": 1.0272767556147624
+      "frustration": 1.0272767556147624,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2778,7 +3028,8 @@
         "X",
         "80"
       ],
-      "frustration": 1.2862977553780466
+      "frustration": 1.2862977553780466,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2789,7 +3040,8 @@
         "X",
         "81"
       ],
-      "frustration": 1.3049129587199804
+      "frustration": 1.3049129587199804,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2800,7 +3052,8 @@
         "X",
         "81"
       ],
-      "frustration": 2.010171653488296
+      "frustration": 2.010171653488296,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2811,7 +3064,8 @@
         "X",
         "82"
       ],
-      "frustration": 1.864661264997679
+      "frustration": 1.864661264997679,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2822,7 +3076,8 @@
         "X",
         "82"
       ],
-      "frustration": 2.028445262724092
+      "frustration": 2.028445262724092,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2833,7 +3088,8 @@
         "X",
         "83"
       ],
-      "frustration": 1.9158218137114176
+      "frustration": 1.9158218137114176,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2844,7 +3100,8 @@
         "X",
         "83"
       ],
-      "frustration": 1.8685890068286157
+      "frustration": 1.8685890068286157,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2855,7 +3112,8 @@
         "X",
         "84"
       ],
-      "frustration": 2.144359813976298
+      "frustration": 2.144359813976298,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2866,7 +3124,8 @@
         "X",
         "85"
       ],
-      "frustration": 2.226024144633658
+      "frustration": 2.226024144633658,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2877,7 +3136,8 @@
         "X",
         "86"
       ],
-      "frustration": 2.0997422996881054
+      "frustration": 2.0997422996881054,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2888,7 +3148,8 @@
         "X",
         "87"
       ],
-      "frustration": 2.2446417200333766
+      "frustration": 2.2446417200333766,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2899,7 +3160,8 @@
         "X",
         "87"
       ],
-      "frustration": 2.2307166307268114
+      "frustration": 2.2307166307268114,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2910,7 +3172,8 @@
         "X",
         "88"
       ],
-      "frustration": 2.0450022531593626
+      "frustration": 2.0450022531593626,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2921,7 +3184,8 @@
         "X",
         "88"
       ],
-      "frustration": 2.2681910151774285
+      "frustration": 2.2681910151774285,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2932,7 +3196,8 @@
         "X",
         "89"
       ],
-      "frustration": 2.34119861811874
+      "frustration": 2.34119861811874,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2943,7 +3208,8 @@
         "X",
         "89"
       ],
-      "frustration": 2.296286994846353
+      "frustration": 2.296286994846353,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2954,7 +3220,8 @@
         "Y",
         "11"
       ],
-      "frustration": 1.9948079134129546
+      "frustration": 1.9948079134129546,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2965,7 +3232,8 @@
         "Y",
         "89"
       ],
-      "frustration": 2.607996891358663
+      "frustration": 2.607996891358663,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2976,7 +3244,8 @@
         "Y",
         "12"
       ],
-      "frustration": 1.830422483901107
+      "frustration": 1.830422483901107,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2987,7 +3256,8 @@
         "Y",
         "13"
       ],
-      "frustration": 2.124052337506089
+      "frustration": 2.124052337506089,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -2998,7 +3268,8 @@
         "Y",
         "88"
       ],
-      "frustration": 2.264397876437348
+      "frustration": 2.264397876437348,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3009,7 +3280,8 @@
         "Y",
         "89"
       ],
-      "frustration": 2.1485736014069166
+      "frustration": 2.1485736014069166,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3020,7 +3292,8 @@
         "Y",
         "13"
       ],
-      "frustration": 2.107721538276066
+      "frustration": 2.107721538276066,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3031,7 +3304,8 @@
         "Y",
         "14"
       ],
-      "frustration": 2.1961632517825276
+      "frustration": 2.1961632517825276,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3042,7 +3316,8 @@
         "Y",
         "87"
       ],
-      "frustration": 1.4935585980681239
+      "frustration": 1.4935585980681239,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3053,7 +3328,8 @@
         "Y",
         "88"
       ],
-      "frustration": 1.9946089935287228
+      "frustration": 1.9946089935287228,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3064,7 +3340,8 @@
         "Y",
         "89"
       ],
-      "frustration": 2.092841512773648
+      "frustration": 2.092841512773648,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3075,7 +3352,8 @@
         "Y",
         "14"
       ],
-      "frustration": 2.518537191573152
+      "frustration": 2.518537191573152,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3086,7 +3364,8 @@
         "Y",
         "15"
       ],
-      "frustration": 2.3494175668567734
+      "frustration": 2.3494175668567734,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3097,7 +3376,8 @@
         "Y",
         "86"
       ],
-      "frustration": 2.71317392331023
+      "frustration": 2.71317392331023,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3108,7 +3388,8 @@
         "Y",
         "87"
       ],
-      "frustration": 2.443199636882046
+      "frustration": 2.443199636882046,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3119,7 +3400,8 @@
         "Y",
         "88"
       ],
-      "frustration": 2.2260726757620124
+      "frustration": 2.2260726757620124,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3130,7 +3412,8 @@
         "Y",
         "15"
       ],
-      "frustration": 2.3874599094504023
+      "frustration": 2.3874599094504023,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3141,7 +3424,8 @@
         "Y",
         "16"
       ],
-      "frustration": 2.261855986223796
+      "frustration": 2.261855986223796,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3152,7 +3436,8 @@
         "Y",
         "85"
       ],
-      "frustration": 1.6794062331438753
+      "frustration": 1.6794062331438753,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3163,7 +3448,8 @@
         "Y",
         "86"
       ],
-      "frustration": 2.3576160216960096
+      "frustration": 2.3576160216960096,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3174,7 +3460,8 @@
         "Y",
         "87"
       ],
-      "frustration": 2.4313113016530745
+      "frustration": 2.4313113016530745,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3185,7 +3472,8 @@
         "Y",
         "16"
       ],
-      "frustration": 2.08211658984683
+      "frustration": 2.08211658984683,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3196,7 +3484,8 @@
         "Y",
         "51"
       ],
-      "frustration": 2.3448570377714573
+      "frustration": 2.3448570377714573,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3207,7 +3496,8 @@
         "Y",
         "85"
       ],
-      "frustration": 1.9882903343981368
+      "frustration": 1.9882903343981368,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3218,7 +3508,8 @@
         "Y",
         "86"
       ],
-      "frustration": 2.1191404052860356
+      "frustration": 2.1191404052860356,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3229,7 +3520,8 @@
         "Y",
         "17"
       ],
-      "frustration": 2.076794527488527
+      "frustration": 2.076794527488527,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3240,7 +3532,8 @@
         "Y",
         "50"
       ],
-      "frustration": 2.430892703363319
+      "frustration": 2.430892703363319,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3251,7 +3544,8 @@
         "Y",
         "51"
       ],
-      "frustration": 2.0763631262946203
+      "frustration": 2.0763631262946203,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3262,7 +3556,8 @@
         "Y",
         "84"
       ],
-      "frustration": 2.1010486135557187
+      "frustration": 2.1010486135557187,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3273,7 +3568,8 @@
         "Y",
         "85"
       ],
-      "frustration": 1.8744997801294585
+      "frustration": 1.8744997801294585,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3284,7 +3580,8 @@
         "Y",
         "18"
       ],
-      "frustration": 2.0711034953102057
+      "frustration": 2.0711034953102057,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3295,7 +3592,8 @@
         "Y",
         "49"
       ],
-      "frustration": 2.4367455196168737
+      "frustration": 2.4367455196168737,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3306,7 +3604,8 @@
         "Y",
         "50"
       ],
-      "frustration": 2.118111682614291
+      "frustration": 2.118111682614291,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3317,7 +3616,8 @@
         "Y",
         "51"
       ],
-      "frustration": 2.0196996567317522
+      "frustration": 2.0196996567317522,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3328,7 +3628,8 @@
         "Y",
         "56"
       ],
-      "frustration": 2.1599644462871397
+      "frustration": 2.1599644462871397,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3339,7 +3640,8 @@
         "Y",
         "84"
       ],
-      "frustration": 1.9417144062709903
+      "frustration": 1.9417144062709903,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3350,7 +3652,8 @@
         "Y",
         "19"
       ],
-      "frustration": 1.2593563523553735
+      "frustration": 1.2593563523553735,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3361,7 +3664,8 @@
         "Y",
         "20"
       ],
-      "frustration": 2.1330325270057067
+      "frustration": 2.1330325270057067,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3372,7 +3676,8 @@
         "Y",
         "48"
       ],
-      "frustration": 2.4809591072504094
+      "frustration": 2.4809591072504094,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3383,7 +3688,8 @@
         "Y",
         "49"
       ],
-      "frustration": 2.227481790441397
+      "frustration": 2.227481790441397,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3394,7 +3700,8 @@
         "Y",
         "50"
       ],
-      "frustration": 2.104767211991064
+      "frustration": 2.104767211991064,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3405,7 +3712,8 @@
         "Y",
         "56"
       ],
-      "frustration": 2.1078574700260893
+      "frustration": 2.1078574700260893,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3416,7 +3724,8 @@
         "Y",
         "57"
       ],
-      "frustration": 2.17445030780828
+      "frustration": 2.17445030780828,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3427,7 +3736,8 @@
         "Y",
         "84"
       ],
-      "frustration": 2.0198327043247306
+      "frustration": 2.0198327043247306,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3438,7 +3748,8 @@
         "Y",
         "20"
       ],
-      "frustration": 1.4644177949619497
+      "frustration": 1.4644177949619497,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3449,7 +3760,8 @@
         "Y",
         "42"
       ],
-      "frustration": -1.6858614263790805
+      "frustration": -1.6858614263790805,
+      "classification": "highly_frustrated"
     },
     {
       "residue_i": [
@@ -3460,7 +3772,8 @@
         "Y",
         "43"
       ],
-      "frustration": 1.078461436213613
+      "frustration": 1.078461436213613,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3471,7 +3784,8 @@
         "Y",
         "44"
       ],
-      "frustration": -1.0483933396726237
+      "frustration": -1.0483933396726237,
+      "classification": "highly_frustrated"
     },
     {
       "residue_i": [
@@ -3482,7 +3796,8 @@
         "Y",
         "48"
       ],
-      "frustration": 1.4629242306834982
+      "frustration": 1.4629242306834982,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3493,7 +3808,8 @@
         "Y",
         "49"
       ],
-      "frustration": 1.4654521258628876
+      "frustration": 1.4654521258628876,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3504,7 +3820,8 @@
         "Y",
         "57"
       ],
-      "frustration": 1.5073692266622047
+      "frustration": 1.5073692266622047,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3515,7 +3832,8 @@
         "Y",
         "21"
       ],
-      "frustration": 2.296545151782935
+      "frustration": 2.296545151782935,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3526,7 +3844,8 @@
         "Y",
         "42"
       ],
-      "frustration": 1.2743423069195594
+      "frustration": 1.2743423069195594,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3537,7 +3856,8 @@
         "Y",
         "43"
       ],
-      "frustration": 2.3460849901422796
+      "frustration": 2.3460849901422796,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3548,7 +3868,8 @@
         "Y",
         "44"
       ],
-      "frustration": 1.7462299732553195
+      "frustration": 1.7462299732553195,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3559,7 +3880,8 @@
         "Y",
         "45"
       ],
-      "frustration": 2.4485664797913085
+      "frustration": 2.4485664797913085,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3570,7 +3892,8 @@
         "Y",
         "22"
       ],
-      "frustration": 2.253141085153069
+      "frustration": 2.253141085153069,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3581,7 +3904,8 @@
         "Y",
         "38"
       ],
-      "frustration": 2.4071033771203982
+      "frustration": 2.4071033771203982,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3592,7 +3916,8 @@
         "Y",
         "39"
       ],
-      "frustration": 2.2404445025870063
+      "frustration": 2.2404445025870063,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3603,7 +3928,8 @@
         "Y",
         "43"
       ],
-      "frustration": 1.9858621033360102
+      "frustration": 1.9858621033360102,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3614,7 +3940,8 @@
         "Y",
         "71"
       ],
-      "frustration": 1.7897581549158565
+      "frustration": 1.7897581549158565,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3625,7 +3952,8 @@
         "Y",
         "72"
       ],
-      "frustration": 1.464892504019367
+      "frustration": 1.464892504019367,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3636,7 +3964,8 @@
         "Y",
         "23"
       ],
-      "frustration": 2.4531776642391407
+      "frustration": 2.4531776642391407,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3647,7 +3976,8 @@
         "Y",
         "37"
       ],
-      "frustration": 2.447203489864773
+      "frustration": 2.447203489864773,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3658,7 +3988,8 @@
         "Y",
         "38"
       ],
-      "frustration": 2.2004326033519854
+      "frustration": 2.2004326033519854,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3669,7 +4000,8 @@
         "Y",
         "39"
       ],
-      "frustration": 2.1997336451908707
+      "frustration": 2.1997336451908707,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3680,7 +4012,8 @@
         "Y",
         "43"
       ],
-      "frustration": 2.1597963037810537
+      "frustration": 2.1597963037810537,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3691,7 +4024,8 @@
         "Y",
         "70"
       ],
-      "frustration": 2.0999997960365695
+      "frustration": 2.0999997960365695,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3702,7 +4036,8 @@
         "Y",
         "71"
       ],
-      "frustration": 1.9236122778002835
+      "frustration": 1.9236122778002835,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3713,7 +4048,8 @@
         "Y",
         "24"
       ],
-      "frustration": 1.6429839985658294
+      "frustration": 1.6429839985658294,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3724,7 +4060,8 @@
         "Y",
         "25"
       ],
-      "frustration": 2.434455219381318
+      "frustration": 2.434455219381318,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3735,7 +4072,8 @@
         "Y",
         "36"
       ],
-      "frustration": 2.7587674939595157
+      "frustration": 2.7587674939595157,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3746,7 +4084,8 @@
         "Y",
         "37"
       ],
-      "frustration": 2.21970780409462
+      "frustration": 2.21970780409462,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3757,7 +4096,8 @@
         "Y",
         "38"
       ],
-      "frustration": 2.3137539887225804
+      "frustration": 2.3137539887225804,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3768,7 +4108,8 @@
         "Y",
         "69"
       ],
-      "frustration": 2.2420547683715695
+      "frustration": 2.2420547683715695,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3779,7 +4120,8 @@
         "Y",
         "70"
       ],
-      "frustration": 2.1242378272146687
+      "frustration": 2.1242378272146687,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3790,7 +4132,8 @@
         "Y",
         "71"
       ],
-      "frustration": 1.9767172532943629
+      "frustration": 1.9767172532943629,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3801,7 +4144,8 @@
         "Y",
         "25"
       ],
-      "frustration": 1.7236583315286995
+      "frustration": 1.7236583315286995,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3812,7 +4156,8 @@
         "Y",
         "37"
       ],
-      "frustration": 1.44800591423151
+      "frustration": 1.44800591423151,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3823,7 +4168,8 @@
         "Y",
         "69"
       ],
-      "frustration": 1.519241298562044
+      "frustration": 1.519241298562044,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3834,7 +4180,8 @@
         "Y",
         "70"
       ],
-      "frustration": 1.3205092780828538
+      "frustration": 1.3205092780828538,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3845,7 +4192,8 @@
         "Y",
         "26"
       ],
-      "frustration": 2.55922238647383
+      "frustration": 2.55922238647383,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3856,7 +4204,8 @@
         "Y",
         "35"
       ],
-      "frustration": 1.7040504501168345
+      "frustration": 1.7040504501168345,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3867,7 +4216,8 @@
         "Y",
         "36"
       ],
-      "frustration": 2.2010838298536455
+      "frustration": 2.2010838298536455,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3878,7 +4228,8 @@
         "Y",
         "37"
       ],
-      "frustration": 2.0548767809219135
+      "frustration": 2.0548767809219135,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3889,7 +4240,8 @@
         "Y",
         "27"
       ],
-      "frustration": 2.515198169076065
+      "frustration": 2.515198169076065,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3900,7 +4252,8 @@
         "Y",
         "28"
       ],
-      "frustration": 2.0460108473464356
+      "frustration": 2.0460108473464356,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3911,7 +4264,8 @@
         "Y",
         "34"
       ],
-      "frustration": 1.3781285531977439
+      "frustration": 1.3781285531977439,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3922,7 +4276,8 @@
         "Y",
         "35"
       ],
-      "frustration": 2.159596784932335
+      "frustration": 2.159596784932335,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3933,7 +4288,8 @@
         "Y",
         "36"
       ],
-      "frustration": 2.209298259338675
+      "frustration": 2.209298259338675,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3944,7 +4300,8 @@
         "Y",
         "28"
       ],
-      "frustration": 2.0432409480691094
+      "frustration": 2.0432409480691094,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3955,7 +4312,8 @@
         "Y",
         "33"
       ],
-      "frustration": 2.917108085452378
+      "frustration": 2.917108085452378,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3966,7 +4324,8 @@
         "Y",
         "34"
       ],
-      "frustration": 2.096305224858516
+      "frustration": 2.096305224858516,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3977,7 +4336,8 @@
         "Y",
         "35"
       ],
-      "frustration": 2.2181508522024425
+      "frustration": 2.2181508522024425,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3988,7 +4348,8 @@
         "Y",
         "29"
       ],
-      "frustration": 1.7604162145478353
+      "frustration": 1.7604162145478353,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -3999,7 +4360,8 @@
         "Y",
         "30"
       ],
-      "frustration": 1.9672817461318224
+      "frustration": 1.9672817461318224,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4010,7 +4372,8 @@
         "Y",
         "31"
       ],
-      "frustration": 1.6972576251077092
+      "frustration": 1.6972576251077092,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4021,7 +4384,8 @@
         "Y",
         "32"
       ],
-      "frustration": 0.8932398081891351
+      "frustration": 0.8932398081891351,
+      "classification": "neutral"
     },
     {
       "residue_i": [
@@ -4032,7 +4396,8 @@
         "Y",
         "33"
       ],
-      "frustration": 1.814543274909009
+      "frustration": 1.814543274909009,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4043,7 +4408,8 @@
         "Y",
         "34"
       ],
-      "frustration": 1.4466702679103336
+      "frustration": 1.4466702679103336,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4054,7 +4420,8 @@
         "Y",
         "30"
       ],
-      "frustration": 2.1442331645307307
+      "frustration": 2.1442331645307307,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4065,7 +4432,8 @@
         "Y",
         "31"
       ],
-      "frustration": 1.7503887896430563
+      "frustration": 1.7503887896430563,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4076,7 +4444,8 @@
         "Y",
         "31"
       ],
-      "frustration": 1.9705145218408253
+      "frustration": 1.9705145218408253,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4087,7 +4456,8 @@
         "Y",
         "32"
       ],
-      "frustration": 1.7143490342927805
+      "frustration": 1.7143490342927805,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4098,7 +4468,8 @@
         "Y",
         "32"
       ],
-      "frustration": 1.0710396404449625
+      "frustration": 1.0710396404449625,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4109,7 +4480,8 @@
         "Y",
         "33"
       ],
-      "frustration": 1.7703077087831098
+      "frustration": 1.7703077087831098,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4120,7 +4492,8 @@
         "Y",
         "33"
       ],
-      "frustration": 1.589156111804824
+      "frustration": 1.589156111804824,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4131,7 +4504,8 @@
         "Y",
         "34"
       ],
-      "frustration": 1.2363052625374655
+      "frustration": 1.2363052625374655,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4142,7 +4516,8 @@
         "Y",
         "34"
       ],
-      "frustration": 1.8643200586753348
+      "frustration": 1.8643200586753348,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4153,7 +4528,8 @@
         "Y",
         "35"
       ],
-      "frustration": 1.739551012129109
+      "frustration": 1.739551012129109,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4164,7 +4540,8 @@
         "Y",
         "36"
       ],
-      "frustration": 1.8522190351534469
+      "frustration": 1.8522190351534469,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4175,7 +4552,8 @@
         "Y",
         "36"
       ],
-      "frustration": 2.0424528263380943
+      "frustration": 2.0424528263380943,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4186,7 +4564,8 @@
         "Y",
         "37"
       ],
-      "frustration": 1.9567374424018646
+      "frustration": 1.9567374424018646,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4197,7 +4576,8 @@
         "Y",
         "37"
       ],
-      "frustration": 2.0863743098979377
+      "frustration": 2.0863743098979377,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4208,7 +4588,8 @@
         "Y",
         "38"
       ],
-      "frustration": 1.966085243352481
+      "frustration": 1.966085243352481,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4219,7 +4600,8 @@
         "Y",
         "69"
       ],
-      "frustration": 1.8719753253291338
+      "frustration": 1.8719753253291338,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4230,7 +4612,8 @@
         "Y",
         "39"
       ],
-      "frustration": 2.454181969974266
+      "frustration": 2.454181969974266,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4241,7 +4624,8 @@
         "Y",
         "40"
       ],
-      "frustration": 1.6408449911218685
+      "frustration": 1.6408449911218685,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4252,7 +4636,8 @@
         "Y",
         "43"
       ],
-      "frustration": 2.1806808955016828
+      "frustration": 2.1806808955016828,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4263,7 +4648,8 @@
         "Y",
         "69"
       ],
-      "frustration": 2.1344685902687535
+      "frustration": 2.1344685902687535,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4274,7 +4660,8 @@
         "Y",
         "70"
       ],
-      "frustration": 2.127227068705723
+      "frustration": 2.127227068705723,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4285,7 +4672,8 @@
         "Y",
         "71"
       ],
-      "frustration": 1.910906910983055
+      "frustration": 1.910906910983055,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4296,7 +4684,8 @@
         "Y",
         "40"
       ],
-      "frustration": 1.7444679830928582
+      "frustration": 1.7444679830928582,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4307,7 +4696,8 @@
         "Y",
         "43"
       ],
-      "frustration": 2.271886850625206
+      "frustration": 2.271886850625206,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4318,7 +4708,8 @@
         "Y",
         "71"
       ],
-      "frustration": 1.921861446266737
+      "frustration": 1.921861446266737,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4329,7 +4720,8 @@
         "Y",
         "73"
       ],
-      "frustration": 2.2771545805775877
+      "frustration": 2.2771545805775877,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4340,7 +4732,8 @@
         "Y",
         "41"
       ],
-      "frustration": 1.3516637141353927
+      "frustration": 1.3516637141353927,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4351,7 +4744,8 @@
         "Y",
         "42"
       ],
-      "frustration": -0.9619559091444649
+      "frustration": -0.9619559091444649,
+      "classification": "neutral"
     },
     {
       "residue_i": [
@@ -4362,7 +4756,8 @@
         "Y",
         "43"
       ],
-      "frustration": 1.5234988286544255
+      "frustration": 1.5234988286544255,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4373,7 +4768,8 @@
         "Y",
         "42"
       ],
-      "frustration": -0.2926578240089922
+      "frustration": -0.2926578240089922,
+      "classification": "neutral"
     },
     {
       "residue_i": [
@@ -4384,7 +4780,8 @@
         "Y",
         "48"
       ],
-      "frustration": 1.9667209368986516
+      "frustration": 1.9667209368986516,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4395,7 +4792,8 @@
         "Y",
         "49"
       ],
-      "frustration": 1.8429681036740417
+      "frustration": 1.8429681036740417,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4406,7 +4804,8 @@
         "Y",
         "55"
       ],
-      "frustration": 1.17047306796553
+      "frustration": 1.17047306796553,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4417,7 +4816,8 @@
         "Y",
         "43"
       ],
-      "frustration": 0.8267831477556667
+      "frustration": 0.8267831477556667,
+      "classification": "neutral"
     },
     {
       "residue_i": [
@@ -4428,7 +4828,8 @@
         "Y",
         "47"
       ],
-      "frustration": 0.5272732599553209
+      "frustration": 0.5272732599553209,
+      "classification": "neutral"
     },
     {
       "residue_i": [
@@ -4439,7 +4840,8 @@
         "Y",
         "48"
       ],
-      "frustration": 1.2618100039891813
+      "frustration": 1.2618100039891813,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4450,7 +4852,8 @@
         "Y",
         "49"
       ],
-      "frustration": 1.3229648284191202
+      "frustration": 1.3229648284191202,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4461,7 +4864,8 @@
         "Y",
         "44"
       ],
-      "frustration": 1.3993652946154
+      "frustration": 1.3993652946154,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4472,7 +4876,8 @@
         "Y",
         "45"
       ],
-      "frustration": 1.7140967112368648
+      "frustration": 1.7140967112368648,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4483,7 +4888,8 @@
         "Y",
         "46"
       ],
-      "frustration": -1.134068346807777
+      "frustration": -1.134068346807777,
+      "classification": "highly_frustrated"
     },
     {
       "residue_i": [
@@ -4494,7 +4900,8 @@
         "Y",
         "47"
       ],
-      "frustration": 1.6196940322782223
+      "frustration": 1.6196940322782223,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4505,7 +4912,8 @@
         "Y",
         "46"
       ],
-      "frustration": 1.783606390049529
+      "frustration": 1.783606390049529,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4516,7 +4924,8 @@
         "Y",
         "47"
       ],
-      "frustration": 2.4043928075306735
+      "frustration": 2.4043928075306735,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4527,7 +4936,8 @@
         "Y",
         "48"
       ],
-      "frustration": 2.494450227043117
+      "frustration": 2.494450227043117,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4538,7 +4948,8 @@
         "Y",
         "47"
       ],
-      "frustration": 1.78614276201901
+      "frustration": 1.78614276201901,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4549,7 +4960,8 @@
         "Y",
         "48"
       ],
-      "frustration": 2.2108172909139
+      "frustration": 2.2108172909139,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4560,7 +4972,8 @@
         "Y",
         "49"
       ],
-      "frustration": 2.1060686379767124
+      "frustration": 2.1060686379767124,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4571,7 +4984,8 @@
         "Y",
         "49"
       ],
-      "frustration": 2.447303173779068
+      "frustration": 2.447303173779068,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4582,7 +4996,8 @@
         "Y",
         "50"
       ],
-      "frustration": 2.284471100113619
+      "frustration": 2.284471100113619,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4593,7 +5008,8 @@
         "Y",
         "50"
       ],
-      "frustration": 2.3221566391117547
+      "frustration": 2.3221566391117547,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4604,7 +5020,8 @@
         "Y",
         "56"
       ],
-      "frustration": 2.400920247135613
+      "frustration": 2.400920247135613,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4615,7 +5032,8 @@
         "Y",
         "51"
       ],
-      "frustration": 2.1613677096956003
+      "frustration": 2.1613677096956003,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4626,7 +5044,8 @@
         "Y",
         "56"
       ],
-      "frustration": 2.28503490730108
+      "frustration": 2.28503490730108,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4637,7 +5056,8 @@
         "Y",
         "57"
       ],
-      "frustration": 2.320989128148229
+      "frustration": 2.320989128148229,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4648,7 +5068,8 @@
         "Y",
         "84"
       ],
-      "frustration": 2.2603737525735186
+      "frustration": 2.2603737525735186,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4659,7 +5080,8 @@
         "Y",
         "52"
       ],
-      "frustration": 1.3022007703817216
+      "frustration": 1.3022007703817216,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4670,7 +5092,8 @@
         "Y",
         "53"
       ],
-      "frustration": 1.8106602738128206
+      "frustration": 1.8106602738128206,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4681,7 +5104,8 @@
         "Y",
         "56"
       ],
-      "frustration": 2.156230183583903
+      "frustration": 2.156230183583903,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4692,7 +5116,8 @@
         "Y",
         "84"
       ],
-      "frustration": 2.060960056166692
+      "frustration": 2.060960056166692,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4703,7 +5128,8 @@
         "Y",
         "85"
       ],
-      "frustration": 1.8879002761598835
+      "frustration": 1.8879002761598835,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4714,7 +5140,8 @@
         "Y",
         "53"
       ],
-      "frustration": 1.221261890445121
+      "frustration": 1.221261890445121,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4725,7 +5152,8 @@
         "Y",
         "83"
       ],
-      "frustration": 0.9776011905670167
+      "frustration": 0.9776011905670167,
+      "classification": "neutral"
     },
     {
       "residue_i": [
@@ -4736,7 +5164,8 @@
         "Y",
         "84"
       ],
-      "frustration": 1.4724904733782798
+      "frustration": 1.4724904733782798,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4747,7 +5176,8 @@
         "Y",
         "56"
       ],
-      "frustration": 2.359308224216671
+      "frustration": 2.359308224216671,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4758,7 +5188,8 @@
         "Y",
         "82"
       ],
-      "frustration": 1.7130392545661712
+      "frustration": 1.7130392545661712,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4769,7 +5200,8 @@
         "Y",
         "83"
       ],
-      "frustration": 1.7888553555343536
+      "frustration": 1.7888553555343536,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4780,7 +5212,8 @@
         "Y",
         "84"
       ],
-      "frustration": 2.804616368339261
+      "frustration": 2.804616368339261,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4791,7 +5224,8 @@
         "Y",
         "79"
       ],
-      "frustration": null
+      "frustration": null,
+      "classification": "undefined"
     },
     {
       "residue_i": [
@@ -4802,7 +5236,8 @@
         "Y",
         "56"
       ],
-      "frustration": 1.8256851817429134
+      "frustration": 1.8256851817429134,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4813,7 +5248,8 @@
         "Y",
         "57"
       ],
-      "frustration": 2.5376193086742074
+      "frustration": 2.5376193086742074,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4824,7 +5260,8 @@
         "Y",
         "58"
       ],
-      "frustration": 2.340772807960603
+      "frustration": 2.340772807960603,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4835,7 +5272,8 @@
         "Y",
         "83"
       ],
-      "frustration": 2.6839893922023994
+      "frustration": 2.6839893922023994,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4846,7 +5284,8 @@
         "Y",
         "84"
       ],
-      "frustration": 2.5178463798112185
+      "frustration": 2.5178463798112185,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4857,7 +5296,8 @@
         "Y",
         "58"
       ],
-      "frustration": 2.4639800430942835
+      "frustration": 2.4639800430942835,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4868,7 +5308,8 @@
         "Y",
         "59"
       ],
-      "frustration": 2.439206947855842
+      "frustration": 2.439206947855842,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4879,7 +5320,8 @@
         "Y",
         "82"
       ],
-      "frustration": 2.404784461391394
+      "frustration": 2.404784461391394,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4890,7 +5332,8 @@
         "Y",
         "83"
       ],
-      "frustration": 2.2243052732108106
+      "frustration": 2.2243052732108106,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4901,7 +5344,8 @@
         "Y",
         "84"
       ],
-      "frustration": 2.4586930879065747
+      "frustration": 2.4586930879065747,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4912,7 +5356,8 @@
         "Y",
         "59"
       ],
-      "frustration": 2.390837828547996
+      "frustration": 2.390837828547996,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4923,7 +5368,8 @@
         "Y",
         "60"
       ],
-      "frustration": 1.422109554722145
+      "frustration": 1.422109554722145,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4934,7 +5380,8 @@
         "Y",
         "81"
       ],
-      "frustration": 2.5065386028998815
+      "frustration": 2.5065386028998815,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4945,7 +5392,8 @@
         "Y",
         "82"
       ],
-      "frustration": 2.2239017805019734
+      "frustration": 2.2239017805019734,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4956,7 +5404,8 @@
         "Y",
         "83"
       ],
-      "frustration": 2.0470781011341894
+      "frustration": 2.0470781011341894,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4967,7 +5416,8 @@
         "Y",
         "60"
       ],
-      "frustration": 1.270799516582049
+      "frustration": 1.270799516582049,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4978,7 +5428,8 @@
         "Y",
         "61"
       ],
-      "frustration": 2.159510845181837
+      "frustration": 2.159510845181837,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -4989,7 +5440,8 @@
         "Y",
         "80"
       ],
-      "frustration": 1.6077692608529097
+      "frustration": 1.6077692608529097,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5000,7 +5452,8 @@
         "Y",
         "81"
       ],
-      "frustration": 2.116311060629943
+      "frustration": 2.116311060629943,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5011,7 +5464,8 @@
         "Y",
         "82"
       ],
-      "frustration": 2.025582960238957
+      "frustration": 2.025582960238957,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5022,7 +5476,8 @@
         "Y",
         "61"
       ],
-      "frustration": 0.5888816411965403
+      "frustration": 0.5888816411965403,
+      "classification": "neutral"
     },
     {
       "residue_i": [
@@ -5033,7 +5488,8 @@
         "Y",
         "63"
       ],
-      "frustration": 1.3388158518912574
+      "frustration": 1.3388158518912574,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5044,7 +5500,8 @@
         "Y",
         "77"
       ],
-      "frustration": -1.1714467066454655
+      "frustration": -1.1714467066454655,
+      "classification": "highly_frustrated"
     },
     {
       "residue_i": [
@@ -5055,7 +5512,8 @@
         "Y",
         "80"
       ],
-      "frustration": 0.960952004117271
+      "frustration": 0.960952004117271,
+      "classification": "neutral"
     },
     {
       "residue_i": [
@@ -5066,7 +5524,8 @@
         "Y",
         "81"
       ],
-      "frustration": 1.231674933869559
+      "frustration": 1.231674933869559,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5077,7 +5536,8 @@
         "Y",
         "62"
       ],
-      "frustration": 1.5258294772473293
+      "frustration": 1.5258294772473293,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5088,7 +5548,8 @@
         "Y",
         "63"
       ],
-      "frustration": 2.248929671746494
+      "frustration": 2.248929671746494,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5099,7 +5560,8 @@
         "Y",
         "64"
       ],
-      "frustration": 1.9875350487534733
+      "frustration": 1.9875350487534733,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5110,7 +5572,8 @@
         "Y",
         "64"
       ],
-      "frustration": 2.3971132706010607
+      "frustration": 2.3971132706010607,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5121,7 +5584,8 @@
         "Y",
         "65"
       ],
-      "frustration": 2.1499242274722388
+      "frustration": 2.1499242274722388,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5132,7 +5596,8 @@
         "Y",
         "76"
       ],
-      "frustration": 2.3479264191381857
+      "frustration": 2.3479264191381857,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5143,7 +5608,8 @@
         "Y",
         "77"
       ],
-      "frustration": 1.492790600892788
+      "frustration": 1.492790600892788,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5154,7 +5620,8 @@
         "Y",
         "65"
       ],
-      "frustration": 2.171471603396984
+      "frustration": 2.171471603396984,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5165,7 +5632,8 @@
         "Y",
         "66"
       ],
-      "frustration": 2.0982145935470857
+      "frustration": 2.0982145935470857,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5176,7 +5644,8 @@
         "Y",
         "75"
       ],
-      "frustration": 1.6259831298980074
+      "frustration": 1.6259831298980074,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5187,7 +5656,8 @@
         "Y",
         "76"
       ],
-      "frustration": 2.1343502422226055
+      "frustration": 2.1343502422226055,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5198,7 +5668,8 @@
         "Y",
         "77"
       ],
-      "frustration": 1.395750912789008
+      "frustration": 1.395750912789008,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5209,7 +5680,8 @@
         "Y",
         "66"
       ],
-      "frustration": 2.1055051516296217
+      "frustration": 2.1055051516296217,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5220,7 +5692,8 @@
         "Y",
         "67"
       ],
-      "frustration": 1.6624337676875538
+      "frustration": 1.6624337676875538,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5231,7 +5704,8 @@
         "Y",
         "74"
       ],
-      "frustration": 2.7468960846629686
+      "frustration": 2.7468960846629686,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5242,7 +5716,8 @@
         "Y",
         "75"
       ],
-      "frustration": 2.0302316504106885
+      "frustration": 2.0302316504106885,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5253,7 +5728,8 @@
         "Y",
         "76"
       ],
-      "frustration": 2.0391712018017882
+      "frustration": 2.0391712018017882,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5264,7 +5740,8 @@
         "Y",
         "67"
       ],
-      "frustration": 1.672904979337711
+      "frustration": 1.672904979337711,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5275,7 +5752,8 @@
         "Y",
         "68"
       ],
-      "frustration": 1.8376434927929597
+      "frustration": 1.8376434927929597,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5286,7 +5764,8 @@
         "Y",
         "73"
       ],
-      "frustration": 2.5442092482876317
+      "frustration": 2.5442092482876317,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5297,7 +5776,8 @@
         "Y",
         "74"
       ],
-      "frustration": 2.294272150406673
+      "frustration": 2.294272150406673,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5308,7 +5788,8 @@
         "Y",
         "75"
       ],
-      "frustration": 1.9808442797690469
+      "frustration": 1.9808442797690469,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5319,7 +5800,8 @@
         "Y",
         "68"
       ],
-      "frustration": 1.4921846674792947
+      "frustration": 1.4921846674792947,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5330,7 +5812,8 @@
         "Y",
         "73"
       ],
-      "frustration": 1.888027157888812
+      "frustration": 1.888027157888812,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5341,7 +5824,8 @@
         "Y",
         "74"
       ],
-      "frustration": 1.8502621661754586
+      "frustration": 1.8502621661754586,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5352,7 +5836,8 @@
         "Y",
         "69"
       ],
-      "frustration": 2.3440470525960255
+      "frustration": 2.3440470525960255,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5363,7 +5848,8 @@
         "Y",
         "70"
       ],
-      "frustration": 2.835220158331627
+      "frustration": 2.835220158331627,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5374,7 +5860,8 @@
         "Y",
         "71"
       ],
-      "frustration": 1.8715883958534147
+      "frustration": 1.8715883958534147,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5385,7 +5872,8 @@
         "Y",
         "73"
       ],
-      "frustration": 2.234780953161145
+      "frustration": 2.234780953161145,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5396,7 +5884,8 @@
         "Y",
         "70"
       ],
-      "frustration": 2.1900673740662397
+      "frustration": 2.1900673740662397,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5407,7 +5896,8 @@
         "Y",
         "71"
       ],
-      "frustration": 1.8595158945028658
+      "frustration": 1.8595158945028658,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5418,7 +5908,8 @@
         "Y",
         "71"
       ],
-      "frustration": 1.9079961169866015
+      "frustration": 1.9079961169866015,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5429,7 +5920,8 @@
         "Y",
         "73"
       ],
-      "frustration": 2.1378209201056246
+      "frustration": 2.1378209201056246,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5440,7 +5932,8 @@
         "Y",
         "72"
       ],
-      "frustration": 1.0278629284757075
+      "frustration": 1.0278629284757075,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5451,7 +5944,8 @@
         "Y",
         "73"
       ],
-      "frustration": 2.0006227782658152
+      "frustration": 2.0006227782658152,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5462,7 +5956,8 @@
         "Y",
         "73"
       ],
-      "frustration": 1.6955964492899862
+      "frustration": 1.6955964492899862,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5473,7 +5968,8 @@
         "Y",
         "74"
       ],
-      "frustration": 2.519079451997882
+      "frustration": 2.519079451997882,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5484,7 +5980,8 @@
         "Y",
         "75"
       ],
-      "frustration": 2.272330545376725
+      "frustration": 2.272330545376725,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5495,7 +5992,8 @@
         "Y",
         "75"
       ],
-      "frustration": 2.2504504770027802
+      "frustration": 2.2504504770027802,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5506,7 +6004,8 @@
         "Y",
         "76"
       ],
-      "frustration": 2.189456222752147
+      "frustration": 2.189456222752147,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5517,7 +6016,8 @@
         "Y",
         "76"
       ],
-      "frustration": 1.9519853881871587
+      "frustration": 1.9519853881871587,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5528,7 +6028,8 @@
         "Y",
         "77"
       ],
-      "frustration": 1.2481893048313921
+      "frustration": 1.2481893048313921,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5539,7 +6040,8 @@
         "Y",
         "77"
       ],
-      "frustration": 1.2593447322996676
+      "frustration": 1.2593447322996676,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5550,7 +6052,8 @@
         "Y",
         "78"
       ],
-      "frustration": 1.3366177308216123
+      "frustration": 1.3366177308216123,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5561,7 +6064,8 @@
         "Y",
         "78"
       ],
-      "frustration": -0.9490154396788076
+      "frustration": -0.9490154396788076,
+      "classification": "neutral"
     },
     {
       "residue_i": [
@@ -5572,7 +6076,8 @@
         "Y",
         "80"
       ],
-      "frustration": 1.3400780565227473
+      "frustration": 1.3400780565227473,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5583,7 +6088,8 @@
         "Y",
         "80"
       ],
-      "frustration": 1.5035635052005534
+      "frustration": 1.5035635052005534,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5594,7 +6100,8 @@
         "Y",
         "81"
       ],
-      "frustration": 1.3632618165458699
+      "frustration": 1.3632618165458699,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5605,7 +6112,8 @@
         "Y",
         "81"
       ],
-      "frustration": 1.9572783050515996
+      "frustration": 1.9572783050515996,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5616,7 +6124,8 @@
         "Y",
         "82"
       ],
-      "frustration": 1.8796294764369248
+      "frustration": 1.8796294764369248,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5627,7 +6136,8 @@
         "Y",
         "82"
       ],
-      "frustration": 2.057891613385962
+      "frustration": 2.057891613385962,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5638,7 +6148,8 @@
         "Y",
         "83"
       ],
-      "frustration": 1.822626229898514
+      "frustration": 1.822626229898514,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5649,7 +6160,8 @@
         "Y",
         "83"
       ],
-      "frustration": 1.78507198824016
+      "frustration": 1.78507198824016,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5660,7 +6172,8 @@
         "Y",
         "84"
       ],
-      "frustration": 2.108634164078642
+      "frustration": 2.108634164078642,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5671,7 +6184,8 @@
         "Y",
         "85"
       ],
-      "frustration": 1.912526326764696
+      "frustration": 1.912526326764696,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5682,7 +6196,8 @@
         "Y",
         "86"
       ],
-      "frustration": 1.9267225751626222
+      "frustration": 1.9267225751626222,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5693,7 +6208,8 @@
         "Y",
         "87"
       ],
-      "frustration": 1.9945527375105354
+      "frustration": 1.9945527375105354,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5704,7 +6220,8 @@
         "Y",
         "87"
       ],
-      "frustration": 2.2539228352367977
+      "frustration": 2.2539228352367977,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5715,7 +6232,8 @@
         "Y",
         "88"
       ],
-      "frustration": 2.0248825166684146
+      "frustration": 2.0248825166684146,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5726,7 +6244,8 @@
         "Y",
         "88"
       ],
-      "frustration": 2.2461253840954085
+      "frustration": 2.2461253840954085,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5737,7 +6256,8 @@
         "Y",
         "89"
       ],
-      "frustration": 2.3298399541762533
+      "frustration": 2.3298399541762533,
+      "classification": "minimally_frustrated"
     },
     {
       "residue_i": [
@@ -5748,7 +6268,8 @@
         "Y",
         "89"
       ],
-      "frustration": 2.2191331517000616
+      "frustration": 2.2191331517000616,
+      "classification": "minimally_frustrated"
     }
   ]
 }

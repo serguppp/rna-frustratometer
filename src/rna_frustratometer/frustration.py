@@ -2,10 +2,21 @@ from __future__ import annotations
 
 from collections import Counter
 from dataclasses import dataclass
+from enum import StrEnum
 from math import fsum, sqrt
 
 from .contacts import BASES, EXPECTED_VARIANTS, ResidueId, Variant
 from .scan import StructureScan
+
+SIMRNA_LOW_THRESHOLD = -1.0
+SIMRNA_HIGH_THRESHOLD = 1.0
+
+
+class FrustrationClass(StrEnum):
+    HIGHLY_FRUSTRATED = "highly_frustrated"
+    NEUTRAL = "neutral"
+    MINIMALLY_FRUSTRATED = "minimally_frustrated"
+    UNDEFINED = "undefined"
 
 
 @dataclass(frozen=True)
@@ -13,6 +24,7 @@ class ContactFrustration:
     residue_i: ResidueId
     residue_j: ResidueId
     frustration: float | None
+    classification: FrustrationClass
 
 
 @dataclass(frozen=True)
@@ -53,21 +65,45 @@ class MutationalWeights:
 class MutationalFrustration:
     weights: MutationalWeights
     contact_frustrations: list[ContactFrustration]
+    low_threshold: float
+    high_threshold: float
 
     @classmethod
     def calculate(
-        cls, structure_scan: StructureScan, weights: MutationalWeights
+        cls,
+        structure_scan: StructureScan,
+        weights: MutationalWeights,
+        low_threshold: float = SIMRNA_LOW_THRESHOLD,
+        high_threshold: float = SIMRNA_HIGH_THRESHOLD,
     ) -> MutationalFrustration:
         contact_frustrations: list[ContactFrustration] = []
         for contact in structure_scan.contacts:
             frustration = cls._score_contact(
                 contact.variant_energies, structure_scan.native_energy, weights
             )
+            frustration_classification = cls._classify(frustration, low_threshold, high_threshold)
             contact_frustration = ContactFrustration(
-                contact.residue_i, contact.residue_j, frustration
+                contact.residue_i, contact.residue_j, frustration, frustration_classification
             )
             contact_frustrations.append(contact_frustration)
-        return cls(weights, contact_frustrations)
+        return cls(weights, contact_frustrations, low_threshold, high_threshold)
+
+    @staticmethod
+    def _classify(
+        frustration: float | None,
+        low_threshold: float,
+        high_threshold: float,
+    ) -> FrustrationClass:
+        if frustration is None:
+            return FrustrationClass.UNDEFINED
+
+        if frustration <= low_threshold:
+            return FrustrationClass.HIGHLY_FRUSTRATED
+
+        if frustration >= high_threshold:
+            return FrustrationClass.MINIMALLY_FRUSTRATED
+
+        return FrustrationClass.NEUTRAL
 
     @staticmethod
     def _score_contact(

@@ -59,6 +59,7 @@ def main() -> None:
         "rna_sequence": result.scan.rna_sequence,
         "native_energy": result.scan.native_energy,
         "metadata": result.scan.metadata,
+        "classification_thresholds": f"{result.frustration.low_threshold} --- {result.frustration.high_threshold}",
         "weights": {
             a + b: weight for (a, b), weight in result.frustration.weights.variant_weights.items()
         },

@@ -25,7 +25,7 @@ class RNAfrustratometer:
         work_dir: Path | None = None,
         cutoff: float = 9.5,
         model_id: int = 0,
-        workers: int = 4,
+        workers: int = 0,
     ) -> AnalysisResult:
         structure = load_structure_from_file_path(self.input_path)
 
