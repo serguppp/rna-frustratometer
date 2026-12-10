@@ -23,6 +23,7 @@ class FrustrationClass(StrEnum):
 class ContactFrustration:
     residue_i: ResidueId
     residue_j: ResidueId
+    energy_gap: float | None
     frustration: float | None
     classification: FrustrationClass
 
@@ -78,12 +79,18 @@ class MutationalFrustration:
     ) -> MutationalFrustration:
         contact_frustrations: list[ContactFrustration] = []
         for contact in structure_scan.contacts:
-            frustration = cls._score_contact(
+            score = cls._score_contact(
                 contact.variant_energies, structure_scan.native_energy, weights
             )
+            energy_gap, frustration = score if score is not None else (None, None)
+
             frustration_classification = cls.classify(frustration, low_threshold, high_threshold)
             contact_frustration = ContactFrustration(
-                contact.residue_i, contact.residue_j, frustration, frustration_classification
+                contact.residue_i,
+                contact.residue_j,
+                energy_gap,
+                frustration,
+                frustration_classification,
             )
             contact_frustrations.append(contact_frustration)
         return cls(weights, contact_frustrations, low_threshold, high_threshold)
@@ -108,7 +115,7 @@ class MutationalFrustration:
     @staticmethod
     def _score_contact(
         energies: dict[Variant, float | None], native_energy: float, weights: MutationalWeights
-    ) -> float | None:
+    ) -> tuple[float, float] | tuple[float, None] | None:
         if energies.keys() != EXPECTED_VARIANTS:
             raise ValueError("Expected all 16 A/C/G/U variants.")
         variant_energies: dict[Variant, float] = {}
@@ -121,6 +128,8 @@ class MutationalFrustration:
             weights[variant] * energy for variant, energy in variant_energies.items()
         )
 
+        energy_gap = mean_energy - native_energy
+
         variance = fsum(
             weights[variant] * (energy - mean_energy) ** 2
             for variant, energy in variant_energies.items()
@@ -128,6 +137,8 @@ class MutationalFrustration:
         standard_deviation = sqrt(variance)
 
         if standard_deviation == 0:
-            return None
+            return (energy_gap, None)
 
-        return (mean_energy - native_energy) / standard_deviation
+        frustration = energy_gap / standard_deviation
+
+        return (energy_gap, frustration)
