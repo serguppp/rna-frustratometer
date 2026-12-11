@@ -1,37 +1,40 @@
 from __future__ import annotations
 
 import json
+from collections.abc import Sequence
 from importlib import import_module
 from importlib.resources import files
+from itertools import combinations, groupby
 from math import isfinite
 from pathlib import Path
 from string import ascii_letters
+from typing import TypedDict, cast
 
+import numpy as np
 from gemmi import Structure, find_tabulated_residue
 
 from ..contacts import ContactIndices, ResidueId
-from ..frustration import FrustrationClass, MutationalFrustration
 from ..pipeline import AnalysisResult
 from ..structures import BASE_REFERENCE_ATOMS, load_structure_from_file_path, select_model
 
 Point2D = tuple[float, float]
-ContactScore = tuple[ResidueId, ResidueId, float | None]
+ContactScore = tuple[ResidueId, ResidueId, float | None, float | None, str | None]
 
-_VIEW_GROUP = {
-    FrustrationClass.HIGHLY_FRUSTRATED: "low",
-    FrustrationClass.NEUTRAL: "neutral",
-    FrustrationClass.MINIMALLY_FRUSTRATED: "high",
-    FrustrationClass.UNDEFINED: "undefined",
-}
+
+class ViewerNode(TypedDict):
+    id: ResidueId
+    xyz: list[float]
 
 
 def _read_thresholds(saved: object) -> tuple[float, float]:
+    if saved is None:
+        return -1.0, 1.0
     if isinstance(saved, str):
         low, high = saved.split("---")
     elif isinstance(saved, dict):
         low, high = saved["low"], saved["high"]
     else:
-        raise ValueError("No saved thresholds. Pass thresholds=(low, high).")
+        raise ValueError("Invalid saved thresholds.")
     return float(low), float(high)
 
 
@@ -157,15 +160,13 @@ def _layout_secondary_structure(
     return positions, pairs
 
 
-def visualize_frustration(
+def _viewer_data(
     result: AnalysisResult | Path,
     structure_path: Path,
     dbn_path: Path,
-    html_path: Path,
     *,
     thresholds: tuple[float, float] | None = None,
-) -> Path:
-    """Write a combined 3D and secondary-structure frustration map."""
+) -> dict[str, object]:
     scores: list[ContactScore] = []
 
     if isinstance(result, Path):
@@ -180,7 +181,18 @@ def visualize_frustration(
         for row in saved["contact_frustrations"]:
             chain_i, seqid_i = row["residue_i"]
             chain_j, seqid_j = row["residue_j"]
-            scores.append(((chain_i, seqid_i), (chain_j, seqid_j), row["frustration"]))
+            interaction = row.get("interaction")
+            if interaction is not None and not isinstance(interaction, str):
+                raise ValueError("Expected a text label for the contact interaction.")
+            scores.append(
+                (
+                    (chain_i, seqid_i),
+                    (chain_j, seqid_j),
+                    row["frustration"],
+                    row.get("energy_gap"),
+                    interaction,
+                )
+            )
     else:
         rna_model_id = result.scan.rna_model_id
         rna_sequence = result.scan.rna_sequence
@@ -190,15 +202,31 @@ def visualize_frustration(
             thresholds = (result.frustration.low_threshold, result.frustration.high_threshold)
 
         for contact in result.frustration.contact_frustrations:
-            scores.append((contact.residue_i, contact.residue_j, contact.frustration))
+            scores.append(
+                (
+                    contact.residue_i,
+                    contact.residue_j,
+                    contact.frustration,
+                    contact.energy_gap,
+                    None,
+                )
+            )
 
     low, high = thresholds
     if not isfinite(low) or not isfinite(high) or low >= high:
         raise ValueError("Expected finite thresholds with low < high.")
 
     model_id = metadata.get("model_id", 0)
-    if not isinstance(model_id, int):
-        raise ValueError("Expected an integer model index.")
+    if isinstance(model_id, bool) or not isinstance(model_id, int) or model_id < 0:
+        raise ValueError("Expected a nonnegative integer model index.")
+    scoring_cutoff = metadata.get("contact_cutoff_angstrom")
+    if scoring_cutoff is not None and (
+        isinstance(scoring_cutoff, bool)
+        or not isinstance(scoring_cutoff, (int, float))
+        or not isfinite(scoring_cutoff)
+        or scoring_cutoff < 0
+    ):
+        raise ValueError("Invalid N1/N9 cutoff.")
 
     dbn_sequences, dbn_segments = _read_dbn(dbn_path)
     if "".join(dbn_sequences) != rna_sequence:
@@ -216,28 +244,113 @@ def visualize_frustration(
     ]
 
     contacts = []
-    for a, b, score in scores:
+    seen: set[ContactIndices] = set()
+    for a, b, frustration, energy_gap, interaction in scores:
+        if a == b:
+            raise ValueError(f"Contact {a} must connect two different residues.")
         if a not in index or b not in index:
             raise ValueError(f"Contact {a}–{b} is missing from the selected model.")
 
-        classification = MutationalFrustration.classify(score, low, high)
+        i, j = index[a], index[b]
+        pair = min(i, j), max(i, j)
+        if pair in seen:
+            raise ValueError(f"Duplicate contact {a}–{b}.")
+        seen.add(pair)
         contacts.append(
-            {"i": index[a], "j": index[b], "f": score, "group": _VIEW_GROUP[classification]}
+            {
+                "i": i,
+                "j": j,
+                "f": frustration,
+                "g": energy_gap,
+                "interaction": interaction,
+            }
         )
 
-    data = {
+    return {
         "title": f"{rna_model_id} · {metadata.get('engine', 'F_total')}",
+        "modelId": rna_model_id,
+        "sequence": rna_sequence,
+        "modelIndex": model_id,
         "low": low,
         "high": high,
-        "scoringCutoff": metadata.get("contact_cutoff_angstrom"),
+        "scoringCutoff": scoring_cutoff,
         "nodes": nodes,
         "pairs": pairs,
         "contacts": contacts,
         "cif": structure.make_mmcif_document().as_string(),
     }
 
-    template = files(__package__).joinpath("viewer.html").read_text(encoding="utf-8-sig")
+
+def _viewer_alignments(datasets: list[dict[str, object]]) -> dict[str, dict[str, object]]:
+    """Fit matching nucleotide anchors in sequence order using a proper rigid rotation."""
+    nodes = [cast(list[ViewerNode], data["nodes"]) for data in datasets]
+    chain_lengths = [
+        tuple(sum(1 for _ in chain) for _, chain in groupby(rows, key=lambda row: row["id"][0]))
+        for rows in nodes
+    ]
+    alignments: dict[str, dict[str, object]] = {}
+    for i, j in combinations(range(len(datasets)), 2):
+        if (
+            datasets[i]["sequence"] != datasets[j]["sequence"]
+            or chain_lengths[i] != chain_lengths[j]
+            or len(nodes[i]) < 3
+        ):
+            continue
+        a = np.array([row["xyz"] for row in nodes[i]], dtype=float)
+        b = np.array([row["xyz"] for row in nodes[j]], dtype=float)
+        center_a, center_b = a.mean(axis=0), b.mean(axis=0)
+        cov = (b - center_b).T @ (a - center_a)
+        if np.linalg.matrix_rank(cov) < 2:
+            continue
+        u, _, vt = np.linalg.svd(cov)
+        if np.linalg.det(u @ vt) < 0:
+            u[:, -1] *= -1
+        rotation = u @ vt
+        translation = center_a - center_b @ rotation
+        differences = b @ rotation + translation - a
+        rmsd = float(np.sqrt(np.mean(np.sum(differences**2, axis=1))))
+        alignments[f"{i}:{j}"] = {
+            "rotation": rotation.tolist(),
+            "translation": translation.tolist(),
+            "rmsd": rmsd,
+            "count": len(a),
+        }
+    return alignments
+
+
+def _write_viewer(datasets: list[dict[str, object]], html_path: Path) -> Path:
+    resources = files(__package__)
+    template = resources.joinpath("viewer.html").read_text(encoding="utf-8-sig")
+    for marker, filename in (("__VIEWER_CSS__", "viewer.css"), ("__VIEWER_JS__", "viewer.js")):
+        template = template.replace(
+            marker, resources.joinpath(filename).read_text(encoding="utf-8"), 1
+        )
+    data = {"datasets": datasets, "alignments": _viewer_alignments(datasets)}
     payload = json.dumps(data, allow_nan=False).replace("<", "\\u003c")
     html_path.parent.mkdir(parents=True, exist_ok=True)
     html_path.write_text(template.replace("__FRUSTRATION_DATA__", payload, 1), encoding="utf-8")
     return html_path
+
+
+def visualize_frustration(
+    result: AnalysisResult | Path,
+    structure_path: Path,
+    dbn_path: Path,
+    html_path: Path,
+    *,
+    thresholds: tuple[float, float] | None = None,
+) -> Path:
+    """Write a combined 3D and secondary-structure frustration map."""
+    data = _viewer_data(result, structure_path, dbn_path, thresholds=thresholds)
+    return _write_viewer([data], html_path)
+
+
+def visualize_comparison(
+    inputs: Sequence[tuple[AnalysisResult | Path, Path, Path]], html_path: Path
+) -> Path:
+    """Bundle results, their coordinate files, and their DBNs into one viewer."""
+    if not inputs:
+        raise ValueError("Provide at least one result with its structure and DBN.")
+    return _write_viewer(
+        [_viewer_data(result, structure, dbn) for result, structure, dbn in inputs], html_path
+    )
